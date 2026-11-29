@@ -80,9 +80,9 @@ def ctsiz(tip, m):
     return {"adim": "bitti", "u": u}
 
 
-dene("story_orta", lambda: ctsiz("STORIES", "videos/story_sahada6_aksam.mp4"))
-dene("reel_ctsiz", lambda: ctsiz("REELS", reel))
-dene("reel_parcali_4mb", lambda: parcali("REELS", reel, 4 * 1024 * 1024))
+dene("reel_orta_story_dosyasi", lambda: ctsiz("REELS", "videos/story_sahada6_aksam.mp4"))
+dene("reel_ucak_yayinlanmis", lambda: ctsiz("REELS", "videos/paydos_sahada2_ucak_v2.mp4"))
+dene("story_ucret", lambda: ctsiz("STORIES", reel))
 
 metin = json.dumps(sonuc, ensure_ascii=False, indent=1)
 if Y.TOKEN:
