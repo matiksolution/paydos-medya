@@ -57,17 +57,22 @@ def main():
     bitis = dt.datetime.now(dt.timezone.utc) + PENCERE
     while True:
         zs = bekleyenler(bitis)
+        # Takvim iş sürerken değişebilir (yeni onay, saat değişikliği): en fazla 5 dakikada bir yeniden okunur.
+        YOKLAMA = 300
         if not zs:
             kalan = (bitis - dt.datetime.now(dt.timezone.utc)).total_seconds()
-            print(f"Bu pencerede bekleyen paylaşım yok; pencere sonuna kadar {int(max(kalan,0))} sn bekleniyor.", flush=True)
-            if kalan > 0:
-                time.sleep(kalan)
-            return
+            if kalan <= 0:
+                return
+            print(f"Şu an bekleyen paylaşım yok; {int(min(kalan, YOKLAMA))} sn sonra takvim yeniden okunacak.", flush=True)
+            time.sleep(min(kalan, YOKLAMA))
+            continue
         z = zs[0]
         bekle = (z - dt.datetime.now(dt.timezone.utc)).total_seconds() - 20
         if bekle > 0:
             print(f"{z.isoformat()} için {int(bekle)} sn bekleniyor", flush=True)
-            time.sleep(bekle)
+            time.sleep(min(bekle, YOKLAMA))
+            if bekle > YOKLAMA:
+                continue
         r = sh(sys.executable, os.path.join(KOK, "yayinla.py"))
         print(r.stdout[-3000:], r.stderr[-2000:], flush=True)
         uyar()
