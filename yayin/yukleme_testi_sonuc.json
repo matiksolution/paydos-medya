@@ -1,27 +1,18 @@
 {
- "zaman": "2026-11-29T20:43:10.946961+00:00",
- "reel_orta_story_dosyasi": {
+ "zaman": "2026-11-29T20:46:28.062719+00:00",
+ "reel_ucret_curl": {
+  "ok": true,
+  "veri": {
+   "adim": "isleme",
+   "curl": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+   "hata": "Instagram video işleme zaman aşımı"
+  }
+ },
+ "reel_ucak_curl": {
   "ok": true,
   "veri": {
    "adim": "bitti",
-   "u": {
-    "success": true,
-    "message": "Upload Successful."
-   }
-  }
- },
- "reel_ucak_yayinlanmis": {
-  "ok": true,
-  "veri": {
-   "adim": "yukleme",
-   "hata": "400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  }
- },
- "story_ucret": {
-  "ok": true,
-  "veri": {
-   "adim": "yukleme",
-   "hata": "400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+   "curl": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  }
 }
