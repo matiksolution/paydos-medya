@@ -117,7 +117,8 @@
   "zaman": "2026-11-29T13:51:43.209166+00:00"
  },
  "s2-ucak-sabah:facebook": {
-  "durum": "atlandi",
-  "neden": "zamanı 6 saatten fazla geçmişti"
+  "durum": "isleniyor",
+  "zaman": "2026-11-29T13:51:44.571342+00:00",
+  "deneme": 0
  }
 }
