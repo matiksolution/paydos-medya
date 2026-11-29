@@ -7,3 +7,11 @@
 2. **26 Kasım, 10:30 story kaçtı.** GitHub zamanlayıcısı saatlerce çalışmadı. Düzeltme: kendini yeniden başlatan bekçi.
 3. **26 Kasım, 18:00 kaçtı.** Meta API erişimini engelledi. Düzeltme: paylaşım hatasında GitHub konusu açılıyor, sahibine bildirim gidiyor.
 4. **Her paylaşımdan sonra** son paylaşımlar listelenip mükerrer olup olmadığına bakılır (temizlik.py).
+
+## İzlenme dersleri (29 Kasım 2026)
+Rakamlar: 32 milyon (rail, açık) 19K · Yıkım (Sahada) 9,1K · Uçak (Sahada) birkaç saatte 2,1K · Robot (Teknoloji) 524 · İşgücü (rail, koyu) 187.
+- Kapak karesi boş kutu ya da koyu zemin olmasın. İşgücü kapağı boş bir çerçeveydi, en az izlenen o oldu. Kapakta büyük bir rakam ya da merak sorusu ve somut bir nesne olmalı (NASIL İNECEK, FRENE BASMAZ, 32 MİLYON).
+- Somut "nasıl çalışır" anlatımı (makine, araç, şantiye) tutuyor. Kartlarla anlatım slayt gibi kalıyor.
+- Tartışma sorusu ("yerini alacak mı?") ve soyut konu, somut bir sahneyle açılmazsa zayıf kalıyor.
+- Büyük, herkesi ilgilendiren bir rakam (32 milyon) kartlı videoyu bile taşıyabiliyor.
+- Bundan sonra: her videoda ilk saniyede somut sahne + soru, kapakta büyük yazı; kart videolar sahne ve yakın çekim düzenine çevrilecek.
