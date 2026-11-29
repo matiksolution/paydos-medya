@@ -1,5 +1,5 @@
 """Paydos yayın robotu: yayin/takvim.json'daki zamanı gelmiş paylaşımları
-Meta'nın resmi API'si ile Instagram ve Facebook'a gönderir. GitHub Actions her 15 dakikada çalıştırır.
+Meta'nın resmi API'si ile Instagram ve Facebook'a gönderir. Medya dosyaları Meta'ya doğrudan yüklenir; depo gizli olabilir.
 
 Gerekli GitHub Secrets (Ayarlar > Secrets and variables > Actions):
   META_TOKEN   : Facebook sayfasının uzun ömürlü erişim anahtarı (asla sohbete yapıştırma)
@@ -17,11 +17,11 @@ def _temiz(ad):
 
 
 API = "https://graph.facebook.com/v25.0"
-RAW = "https://raw.githubusercontent.com/matiksolution/paydos-medya/main/"
 TOKEN = _temiz("META_TOKEN")
 IG = _temiz("IG_USER_ID")
 PAGE = _temiz("FB_PAGE_ID")
 HERE = os.path.dirname(os.path.abspath(__file__))
+KOK_DEPO_ = os.path.dirname(HERE)
 TAKVIM = os.path.join(HERE, "takvim.json")
 KAYIT = os.path.join(HERE, "kayit.json")
 GEC_KALMA_SINIRI = dt.timedelta(hours=6)  # 6 saatten eski kaçmış paylaşımı atla, kendiliğinden geç gönderme
@@ -48,28 +48,54 @@ def ig_bekle(cid):
     raise RuntimeError("Instagram video işleme zaman aşımı")
 
 
-def ig_reel(p):
-    c = req("POST", f"{API}/{IG}/media", {
-        "media_type": "REELS", "video_url": RAW + p["medya"], "caption": p.get("metin", ""),
-        "share_to_feed": "true", "thumb_offset": str(p.get("kapak_ms", 0)),
-        "is_ai_generated": "true" if p.get("ai_etiketi", True) else "false", "access_token": TOKEN})
+def _yol(m):
+    return os.path.join(KOK_DEPO_, m)
+
+
+def _yukle(url, m, auth):
+    """Dosyayı Meta sunucusuna doğrudan gönderir; herkese açık bağlantı gerekmez (depo gizli kalabilir)."""
+    veri = open(_yol(m), "rb").read()
+    return req("POST", url, veri, {"Authorization": f"OAuth {TOKEN}", "offset": "0",
+                                   "file_size": str(len(veri)), "Content-Type": "application/octet-stream"})
+
+
+def _video_mu(m):
+    if not m.lower().endswith(".mp4"):
+        raise RuntimeError(f"Gizli depoda yalnızca video (mp4) gönderilebilir: {m}")
+
+
+def ig_video(p, tip, ekstra=None):
+    m = _liste(p)[0]
+    _video_mu(m)
+    alan = {"media_type": tip, "upload_type": "resumable", "access_token": TOKEN}
+    alan.update(ekstra or {})
+    c = req("POST", f"{API}/{IG}/media", alan)
+    _yukle(c.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{API.rsplit('/',1)[1]}/{c['id']}", m, True)
     ig_bekle(c["id"])
-    return req("POST", f"{API}/{IG}/media_publish", {"creation_id": c["id"], "access_token": TOKEN})
+    return c["id"]
+
+
+def ig_reel(p):
+    cid = ig_video(p, "REELS", {"caption": p.get("metin", ""), "share_to_feed": "true",
+                                "thumb_offset": str(p.get("kapak_ms", 0)),
+                                "is_ai_generated": "true" if p.get("ai_etiketi", True) else "false"})
+    return req("POST", f"{API}/{IG}/media_publish", {"creation_id": cid, "access_token": TOKEN})
 
 
 def ig_story(p):
-    url = RAW + p["medya"]
-    key = "video_url" if url.lower().endswith(".mp4") else "image_url"
-    c = req("POST", f"{API}/{IG}/media", {"media_type": "STORIES", key: url, "access_token": TOKEN,
-                                           "is_ai_generated": "true" if p.get("ai_etiketi", False) else "false"})
-    ig_bekle(c["id"])
-    return req("POST", f"{API}/{IG}/media_publish", {"creation_id": c["id"], "access_token": TOKEN})
+    cid = ig_video(p, "STORIES", {"is_ai_generated": "true" if p.get("ai_etiketi", False) else "false"})
+    return req("POST", f"{API}/{IG}/media_publish", {"creation_id": cid, "access_token": TOKEN})
+
+
+def fb_video(kenar, m):
+    _video_mu(m)
+    s = req("POST", f"{API}/{PAGE}/{kenar}", {"upload_phase": "start", "access_token": TOKEN})
+    _yukle(s["upload_url"], m, True)
+    return s["video_id"]
 
 
 def fb_reel(p):
-    s = req("POST", f"{API}/{PAGE}/video_reels", {"upload_phase": "start", "access_token": TOKEN})
-    vid = s["video_id"]
-    req("POST", s["upload_url"], b"", {"Authorization": f"OAuth {TOKEN}", "file_url": RAW + p["medya"]})
+    vid = fb_video("video_reels", _liste(p)[0])
     return req("POST", f"{API}/{PAGE}/video_reels", {
         "upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
         "description": p.get("metin", ""), "access_token": TOKEN})
@@ -80,49 +106,17 @@ def _liste(p):
     return m if isinstance(m, list) else [m]
 
 
-def ig_post(p):
-    """Tek görsel ya da kaydırmalı (en fazla 10 JPEG)."""
-    ai = "true" if p.get("ai_etiketi", False) else "false"
-    ms = _liste(p)[:10]
-    if len(ms) == 1:
-        c = req("POST", f"{API}/{IG}/media", {"image_url": RAW + ms[0], "caption": p.get("metin", ""),
-                                              "is_ai_generated": ai, "access_token": TOKEN})
-    else:
-        kids = []
-        for m in ms:
-            k = req("POST", f"{API}/{IG}/media", {"image_url": RAW + m, "is_carousel_item": "true", "access_token": TOKEN})
-            kids.append(k["id"])
-        for k in kids:
-            ig_bekle(k)
-        c = req("POST", f"{API}/{IG}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
-                                              "caption": p.get("metin", ""), "is_ai_generated": ai, "access_token": TOKEN})
-    ig_bekle(c["id"])
-    return req("POST", f"{API}/{IG}/media_publish", {"creation_id": c["id"], "access_token": TOKEN})
-
-
-def fb_post(p):
-    ms = _liste(p)[:10]
-    if len(ms) == 1:
-        return req("POST", f"{API}/{PAGE}/photos", {"url": RAW + ms[0], "caption": p.get("metin", ""), "access_token": TOKEN})
-    ids = [req("POST", f"{API}/{PAGE}/photos", {"url": RAW + m, "published": "false", "access_token": TOKEN})["id"] for m in ms]
-    data = {"message": p.get("metin", ""), "access_token": TOKEN}
-    for i, x in enumerate(ids):
-        data[f"attached_media[{i}]"] = json.dumps({"media_fbid": x})
-    return req("POST", f"{API}/{PAGE}/feed", data)
-
-
 def fb_story(p):
-    url = RAW + _liste(p)[0]
-    if url.lower().endswith(".mp4"):
-        s = req("POST", f"{API}/{PAGE}/video_stories", {"upload_phase": "start", "access_token": TOKEN})
-        req("POST", s["upload_url"], b"", {"Authorization": f"OAuth {TOKEN}", "file_url": url})
-        return req("POST", f"{API}/{PAGE}/video_stories", {"upload_phase": "finish", "video_id": s["video_id"], "access_token": TOKEN})
-    ph = req("POST", f"{API}/{PAGE}/photos", {"url": url, "published": "false", "access_token": TOKEN})
-    return req("POST", f"{API}/{PAGE}/photo_stories", {"photo_id": ph["id"], "access_token": TOKEN})
+    vid = fb_video("video_stories", _liste(p)[0])
+    return req("POST", f"{API}/{PAGE}/video_stories", {"upload_phase": "finish", "video_id": vid, "access_token": TOKEN})
+
+
+def _desteklenmiyor(p):
+    raise RuntimeError("Kaydırmalı/görsel gönderi kullanılmıyor (yalnızca reel ve story).")
 
 
 ISLEM = {("instagram", "reel"): ig_reel, ("instagram", "story"): ig_story, ("facebook", "reel"): fb_reel,
-         ("instagram", "post"): ig_post, ("facebook", "post"): fb_post, ("facebook", "story"): fb_story}
+         ("instagram", "post"): _desteklenmiyor, ("facebook", "post"): _desteklenmiyor, ("facebook", "story"): fb_story}
 ERKEN = dt.timedelta(minutes=0)   # saatinde paylaşımı bekçi yapar; zamanlayıcı yalnızca yedek
 EN_FAZLA_DENEME = 1   # hata olursa tekrar denemez: mükerrer riskine karşı; uyarı açılır, elle bakılır
 
