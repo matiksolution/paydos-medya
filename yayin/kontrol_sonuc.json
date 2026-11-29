@@ -1,12 +1,12 @@
 {
- "zaman": "2026-11-29T15:53:04.708051+00:00",
+ "zaman": "2026-11-29T20:18:56.829658+00:00",
  "secretler": {
   "META_TOKEN": true,
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
  "jeton_bicimi": {
-  "uzunluk": 198,
+  "uzunluk": 206,
   "EAA_ile_basliyor": true,
   "tirnak_var": false,
   "bosluk_var": false,
@@ -50,7 +50,7 @@
   "ok": true,
   "veri": {
    "id": "17841471155538663",
-   "followers_count": 421,
+   "followers_count": 441,
    "media_count": 5,
    "username": "paydosmuhabbeti"
   }
