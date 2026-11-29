@@ -10,6 +10,17 @@ def _temiz(ad):
 
 
 API = "https://graph.facebook.com/v25.0"
+
+
+def _yaz(veri, dosya, **kw):
+    """Kayda geçmeden önce jetonu (varsa) metinden siler."""
+    metin = json.dumps(veri, **kw)
+    if T:
+        metin = metin.replace(T, "***")
+    import re
+    metin = re.sub(r"access_token=[A-Za-z0-9]+", "access_token=***", metin)
+    dosya.write(metin)
+    dosya.close()
 T, IG, PAGE = (_temiz(k) for k in ("META_TOKEN", "IG_USER_ID", "FB_PAGE_ID"))
 
 
@@ -17,7 +28,10 @@ def get(path):
     sep = "&" if "?" in path else "?"
     try:
         with urllib.request.urlopen(f"{API}/{path}{sep}access_token={T}", timeout=60) as r:
-            return {"ok": True, "veri": json.loads(r.read().decode())}
+            veri = json.loads(r.read().decode())
+            if isinstance(veri, dict):
+                veri.pop("paging", None)   # sayfalama bağlantıları jetonu içerir; asla kaydedilmez
+            return {"ok": True, "veri": veri}
     except urllib.error.HTTPError as e:
         try:
             err = json.loads(e.read().decode()).get("error", {})
@@ -55,7 +69,7 @@ if T:
         "ig_id_sayfaya_bagli_olanla_ayni": bagli == IG if bagli else None,
         "paylasim_kotasi_okundu": s.get("ig_kota", {}).get("ok", False),
     }
-json.dump(sonuc, open(os.path.join(os.path.dirname(__file__), "kontrol_sonuc.json"), "w", encoding="utf-8"),
+_yaz(sonuc, open(os.path.join(os.path.dirname(__file__), "kontrol_sonuc.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
 print(json.dumps(sonuc.get("ozet", sonuc["secretler"]), ensure_ascii=False))
 
@@ -69,7 +83,7 @@ try:
             son[ad] = get(f'{r["id"]}?fields=permalink,media_product_type,is_ai_generated,timestamp')
     son["facebook_reels"] = get(f"{PAGE}/video_reels?fields=id,status,permalink_url,created_time&limit=2")
     sonuc["son_paylasimlar"] = son
-    json.dump(sonuc, open(os.path.join(os.path.dirname(__file__), "kontrol_sonuc.json"), "w", encoding="utf-8"),
+    _yaz(sonuc, open(os.path.join(os.path.dirname(__file__), "kontrol_sonuc.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
 except FileNotFoundError:
     pass

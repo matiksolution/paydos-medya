@@ -225,14 +225,7 @@
       "permalink_url": "/reel/1074918975563766/",
       "created_time": "2026-11-28T15:01:21+0000"
      }
-    ],
-    "paging": {
-     "cursors": {
-      "before": "QVFIVGlURnd1cnpJLV9NelQ0ckw4bVU1RG1UOGVvVnhqUk5UYXJodjRhdVVFbzU4M2ktcFMtVzN6X1RnZA2xwajk3dHJXNmRNamExREpYZAFdOemM3OWhFeWlR",
-      "after": "QVFIVEQ1OTd0blVidDJfMnRpQkpZAYVQ2OGhveDczMkVSc0hLdy14TzFELWczZAldvZAC1PVUFBUDlmcW5KX1lqTUlOREY1dThmRzk3WGRBeXAyaUQxVVlOY2R3"
-     },
-     "next": "https://graph.facebook.com/v27.0/1521619734359554/video_reels?fields=id,status,permalink_url,created_time&limit=2&access_token=EAAOl4zbW6iUBTES6Sq6tkboTGCW6T3r1rrIDBhe384GIOflxpa1YzVfpwfc4p2J8wc8gSGQcrPtFdImZAfKLQA6yiCkMqF6SrwLolPP9hQ2ZBKBXyxeZAYmxkp6Mud71K9bgrtDjhVu8eUTur6ZBWwyNt8kckZCXgWzIbzOFtUoaoLRQTnC7UC9kG0js1nW6i2Rvd&after=QVFIVEQ1OTd0blVidDJfMnRpQkpZAYVQ2OGhveDczMkVSc0hLdy14TzFELWczZAldvZAC1PVUFBUDlmcW5KX1lqTUlOREY1dThmRzk3WGRBeXAyaUQxVVlOY2R3"
-    }
+    ]
    }
   }
  }
