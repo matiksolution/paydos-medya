@@ -1,6 +1,6 @@
 {
- "zaman": "2026-11-29T20:39:52.764443+00:00",
- "story_orta": {
+ "zaman": "2026-11-29T20:43:10.946961+00:00",
+ "reel_orta_story_dosyasi": {
   "ok": true,
   "veri": {
    "adim": "bitti",
@@ -10,34 +10,18 @@
    }
   }
  },
- "reel_ctsiz": {
+ "reel_ucak_yayinlanmis": {
   "ok": true,
   "veri": {
    "adim": "yukleme",
    "hata": "400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  },
- "reel_parcali_4mb": {
+ "story_ucret": {
   "ok": true,
   "veri": {
-   "adim": "parca@8388608",
-   "hata": "400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-   "once": [
-    {
-     "debug_info": {
-      "retriable": true,
-      "type": "PartialRequestError",
-      "message": "Partial request (did not match length of file)"
-     }
-    },
-    {
-     "debug_info": {
-      "retriable": true,
-      "type": "PartialRequestError",
-      "message": "Partial request (did not match length of file)"
-     }
-    }
-   ]
+   "adim": "yukleme",
+   "hata": "400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
  }
 }
