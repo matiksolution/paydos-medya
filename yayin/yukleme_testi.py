@@ -49,10 +49,40 @@ def adimli(tip, m, ekstra):
     return {"adim": "bitti", "yukleme_cevap": u}
 
 
-dene("reel_kucuk_sade", lambda: adimli("REELS", story, {}))
-dene("reel_buyuk_sade", lambda: adimli("REELS", reel, {}))
-dene("reel_buyuk_tam", lambda: adimli("REELS", reel, {"caption": "test", "share_to_feed": "true",
-                                                      "thumb_offset": "21300", "is_ai_generated": "true"}))
+def parcali(tip, m, parca):
+    c = Y.req("POST", f"{Y.API}/{Y.IG}/media", {"media_type": tip, "upload_type": "resumable", "access_token": Y.TOKEN})
+    veri = open(Y._yol(m), "rb").read()
+    cevap = []
+    for off in range(0, len(veri), parca):
+        try:
+            cevap.append(Y.req("POST", c["uri"], veri[off:off + parca], {"Authorization": f"OAuth {Y.TOKEN}",
+                               "offset": str(off), "file_size": str(len(veri))}))
+        except Exception as e:  # noqa
+            return {"adim": f"parca@{off}", "hata": str(e)[:300], "once": cevap[-2:]}
+    try:
+        Y.ig_bekle(c["id"])
+    except Exception as e:  # noqa
+        return {"adim": "isleme", "hata": str(e)[:300]}
+    return {"adim": "bitti", "son": cevap[-1:]}
+
+
+def ctsiz(tip, m):
+    c = Y.req("POST", f"{Y.API}/{Y.IG}/media", {"media_type": tip, "upload_type": "resumable", "access_token": Y.TOKEN})
+    veri = open(Y._yol(m), "rb").read()
+    try:
+        u = Y.req("POST", c["uri"], veri, {"Authorization": f"OAuth {Y.TOKEN}", "offset": "0", "file_size": str(len(veri))})
+    except Exception as e:  # noqa
+        return {"adim": "yukleme", "hata": str(e)[:300]}
+    try:
+        Y.ig_bekle(c["id"])
+    except Exception as e:  # noqa
+        return {"adim": "isleme", "hata": str(e)[:300]}
+    return {"adim": "bitti", "u": u}
+
+
+dene("story_orta", lambda: ctsiz("STORIES", "videos/story_sahada6_aksam.mp4"))
+dene("reel_ctsiz", lambda: ctsiz("REELS", reel))
+dene("reel_parcali_4mb", lambda: parcali("REELS", reel, 4 * 1024 * 1024))
 
 metin = json.dumps(sonuc, ensure_ascii=False, indent=1)
 if Y.TOKEN:
