@@ -80,9 +80,27 @@ def ctsiz(tip, m):
     return {"adim": "bitti", "u": u}
 
 
-dene("reel_orta_story_dosyasi", lambda: ctsiz("REELS", "videos/story_sahada6_aksam.mp4"))
-dene("reel_ucak_yayinlanmis", lambda: ctsiz("REELS", "videos/paydos_sahada2_ucak_v2.mp4"))
-dene("story_ucret", lambda: ctsiz("STORIES", reel))
+import subprocess
+
+
+def curl_ile(tip, m, ekstra=None):
+    alan = {"media_type": tip, "upload_type": "resumable", "access_token": Y.TOKEN}
+    alan.update(ekstra or {})
+    c = Y.req("POST", f"{Y.API}/{Y.IG}/media", alan)
+    n = os.path.getsize(Y._yol(m))
+    r = subprocess.run(["curl", "-sS", "-X", "POST", c["uri"], "-H", f"Authorization: OAuth {Y.TOKEN}",
+                        "-H", "offset: 0", "-H", f"file_size: {n}", "--data-binary", "@" + Y._yol(m)],
+                       capture_output=True, text=True, timeout=600)
+    out = (r.stdout + r.stderr)[:300]
+    try:
+        Y.ig_bekle(c["id"])
+    except Exception as e:  # noqa
+        return {"adim": "isleme", "curl": out, "hata": str(e)[:300]}
+    return {"adim": "bitti", "curl": out}
+
+
+dene("reel_ucret_curl", lambda: curl_ile("REELS", reel, {"caption": "test", "thumb_offset": "21300", "share_to_feed": "true", "is_ai_generated": "true"}))
+dene("reel_ucak_curl", lambda: curl_ile("REELS", "videos/paydos_sahada2_ucak_v2.mp4"))
 
 metin = json.dumps(sonuc, ensure_ascii=False, indent=1)
 if Y.TOKEN:
