@@ -1,18 +1,7 @@
 {
- "zaman": "2026-11-29T20:46:28.062719+00:00",
- "reel_ucret_curl": {
-  "ok": true,
-  "veri": {
-   "adim": "isleme",
-   "curl": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-   "hata": "Instagram video işleme zaman aşımı"
-  }
- },
- "reel_ucak_curl": {
-  "ok": true,
-  "veri": {
-   "adim": "bitti",
-   "curl": "{\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
-  }
+ "zaman": "2026-11-29T20:59:38.880521+00:00",
+ "reel_ucret_fb_cdn": {
+  "ok": false,
+  "hata": "400: {\"error\":{\"message\":\"Unsupported get request. Object with ID '3602220673287844' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\\/\\/developers.facebook.com\\/docs\\/graph-api\",\"type\":\"GraphMethodException\",\"code\":100,\"error_subcode\":33,\"fbtrace_id\":\"AR6_6uWS6BHl6Cspd1WR7ON\"}}"
  }
 }
