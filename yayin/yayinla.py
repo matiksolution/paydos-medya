@@ -22,6 +22,9 @@ IG = _temiz("IG_USER_ID")
 PAGE = _temiz("FB_PAGE_ID")
 HERE = os.path.dirname(os.path.abspath(__file__))
 KOK_DEPO_ = os.path.dirname(HERE)
+# Depo herkese açıkken Meta dosyayı bu adresten çeker (kanıtlanmış yol). Gizli depoya geçişte boşaltılır ve
+# doğrudan yüklemeye geçilir; Instagram'ın doğrudan yüklemesi büyük videolarda henüz güvenilir değil (test: 29.11).
+RAW = "https://raw.githubusercontent.com/matiksolution/paydos-medya/main/"
 TAKVIM = os.path.join(HERE, "takvim.json")
 KAYIT = os.path.join(HERE, "kayit.json")
 GEC_KALMA_SINIRI = dt.timedelta(hours=6)  # 6 saatten eski kaçmış paylaşımı atla, kendiliğinden geç gönderme
@@ -67,6 +70,12 @@ def _video_mu(m):
 def ig_video(p, tip, ekstra=None):
     m = _liste(p)[0]
     _video_mu(m)
+    if RAW:
+        alan = {"media_type": tip, "video_url": RAW + m, "access_token": TOKEN}
+        alan.update(ekstra or {})
+        c = req("POST", f"{API}/{IG}/media", alan)
+        ig_bekle(c["id"])
+        return c["id"]
     alan = {"media_type": tip, "upload_type": "resumable", "access_token": TOKEN}
     alan.update(ekstra or {})
     c = req("POST", f"{API}/{IG}/media", alan)
@@ -90,7 +99,10 @@ def ig_story(p):
 def fb_video(kenar, m):
     _video_mu(m)
     s = req("POST", f"{API}/{PAGE}/{kenar}", {"upload_phase": "start", "access_token": TOKEN})
-    _yukle(s["upload_url"], m, True)
+    if RAW:
+        req("POST", s["upload_url"], b"", {"Authorization": f"OAuth {TOKEN}", "file_url": RAW + m})
+    else:
+        _yukle(s["upload_url"], m, True)
     return s["video_id"]
 
 
