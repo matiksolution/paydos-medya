@@ -117,8 +117,11 @@
   "zaman": "2026-11-29T13:51:43.209166+00:00"
  },
  "s2-ucak-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-11-29T13:51:44.571342+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "post_id": "1139564678794054"
+  },
+  "zaman": "2026-11-29T13:51:52.699672+00:00"
  }
 }
