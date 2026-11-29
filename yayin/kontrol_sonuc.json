@@ -1,5 +1,5 @@
 {
- "zaman": "2026-11-26T16:34:39.870192+00:00",
+ "zaman": "2026-11-29T15:53:04.708051+00:00",
  "secretler": {
   "META_TOKEN": true,
   "IG_USER_ID": true,
@@ -50,8 +50,8 @@
   "ok": true,
   "veri": {
    "id": "17841471155538663",
-   "followers_count": 114,
-   "media_count": 4,
+   "followers_count": 421,
+   "media_count": 5,
    "username": "paydosmuhabbeti"
   }
  },
@@ -60,7 +60,7 @@
   "veri": {
    "data": [
     {
-     "quota_usage": 6,
+     "quota_usage": 3,
      "config": {
       "quota_total": 100,
       "quota_duration": 86400
@@ -88,13 +88,12 @@
    }
   },
   "s1-yikim-sabah:instagram": {
-   "ok": true,
-   "veri": {
-    "id": "18167204398507702",
-    "is_ai_generated": false,
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4038778664619180837",
-    "timestamp": "2026-11-26T07:59:23+0000"
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18167204398507702' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
    }
   },
   "s1-yikim:instagram": {
@@ -108,13 +107,70 @@
    }
   },
   "s1-yikim-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18441466189199767' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "t1-robot-sabah:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18110973467201368' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "t1-robot:instagram": {
    "ok": true,
    "veri": {
-    "id": "18441466189199767",
+    "id": "18118548011026104",
+    "is_ai_generated": true,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/DgShuHdRFt1/",
+    "timestamp": "2026-11-28T15:01:02+0000"
+   }
+  },
+  "t1-robot-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18192424048414076' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s2-ucak-sabah:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18129648910895105",
+    "is_ai_generated": false,
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4041130311928406200",
+    "timestamp": "2026-11-29T13:51:40+0000"
+   }
+  },
+  "s2-ucak:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18018717584985292",
+    "is_ai_generated": true,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/DgVKhCEu5kD/",
+    "timestamp": "2026-11-29T15:35:57+0000"
+   }
+  },
+  "s2-ucak-aksam:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18126558916910699",
     "is_ai_generated": true,
     "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4039037275885930501",
-    "timestamp": "2026-11-26T16:33:28+0000"
+    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4041183053005033624",
+    "timestamp": "2026-11-29T15:36:55+0000"
    }
   },
   "facebook_reels": {
@@ -122,12 +178,12 @@
    "veri": {
     "data": [
      {
-      "id": "1007995818471920",
+      "id": "1643635159960253",
       "status": {
        "video_status": "ready",
        "uploading_phase": {
         "status": "complete",
-        "bytes_transferred": 9611327
+        "bytes_transferred": 15806644
        },
        "processing_phase": {
         "status": "complete"
@@ -135,23 +191,23 @@
        "publishing_phase": {
         "status": "complete",
         "publish_status": "published",
-        "publish_time": "2026-11-26T16:33:04+0000"
+        "publish_time": "2026-11-29T15:36:06+0000"
        },
        "copyright_check_status": {
         "status": "complete",
         "matches_found": false
        }
       },
-      "permalink_url": "/reel/1007995818471920/",
-      "created_time": "2026-11-26T16:33:04+0000"
+      "permalink_url": "/reel/1643635159960253/",
+      "created_time": "2026-11-29T15:36:06+0000"
      },
      {
-      "id": "1539365761369482",
+      "id": "1074918975563766",
       "status": {
        "video_status": "ready",
        "uploading_phase": {
         "status": "complete",
-        "bytes_transferred": 9611327
+        "bytes_transferred": 7951125
        },
        "processing_phase": {
         "status": "complete"
@@ -159,23 +215,23 @@
        "publishing_phase": {
         "status": "complete",
         "publish_status": "published",
-        "publish_time": "2026-11-26T16:32:55+0000"
+        "publish_time": "2026-11-28T15:01:21+0000"
        },
        "copyright_check_status": {
         "status": "complete",
         "matches_found": false
        }
       },
-      "permalink_url": "/reel/1539365761369482/",
-      "created_time": "2026-11-26T16:32:55+0000"
+      "permalink_url": "/reel/1074918975563766/",
+      "created_time": "2026-11-28T15:01:21+0000"
      }
     ],
     "paging": {
      "cursors": {
-      "before": "QVFIVFdwNDBDNXQyandEOFROekIxMlNLRm1sd25iUjdjMEVkMFdWNGItbC12UUhlazNDblI4eW1xblpSRkZAvZA1A1dlBzR2ZAzRmNTQk91NFppYWhfc3dSODhn",
-      "after": "QVFIVFJnX3h6MXktOFc3aGhHMEc4U0txLTh0WjItdGN2UTNjck44RElTRnY1UF9jZADhPRGItaWdHbnVxUFEta3Q0Q3NhR3hWWlBzNnpBWnNweFJHbmxNcnNn"
+      "before": "QVFIVGlURnd1cnpJLV9NelQ0ckw4bVU1RG1UOGVvVnhqUk5UYXJodjRhdVVFbzU4M2ktcFMtVzN6X1RnZA2xwajk3dHJXNmRNamExREpYZAFdOemM3OWhFeWlR",
+      "after": "QVFIVEQ1OTd0blVidDJfMnRpQkpZAYVQ2OGhveDczMkVSc0hLdy14TzFELWczZAldvZAC1PVUFBUDlmcW5KX1lqTUlOREY1dThmRzk3WGRBeXAyaUQxVVlOY2R3"
      },
-     "next": "https://graph.facebook.com/v27.0/1521619734359554/video_reels?fields=id,status,permalink_url,created_time&limit=2&access_token=EAAOl4zbW6iUBTES6Sq6tkboTGCW6T3r1rrIDBhe384GIOflxpa1YzVfpwfc4p2J8wc8gSGQcrPtFdImZAfKLQA6yiCkMqF6SrwLolPP9hQ2ZBKBXyxeZAYmxkp6Mud71K9bgrtDjhVu8eUTur6ZBWwyNt8kckZCXgWzIbzOFtUoaoLRQTnC7UC9kG0js1nW6i2Rvd&after=QVFIVFJnX3h6MXktOFc3aGhHMEc4U0txLTh0WjItdGN2UTNjck44RElTRnY1UF9jZADhPRGItaWdHbnVxUFEta3Q0Q3NhR3hWWlBzNnpBWnNweFJHbmxNcnNn"
+     "next": "https://graph.facebook.com/v27.0/1521619734359554/video_reels?fields=id,status,permalink_url,created_time&limit=2&access_token=EAAOl4zbW6iUBTES6Sq6tkboTGCW6T3r1rrIDBhe384GIOflxpa1YzVfpwfc4p2J8wc8gSGQcrPtFdImZAfKLQA6yiCkMqF6SrwLolPP9hQ2ZBKBXyxeZAYmxkp6Mud71K9bgrtDjhVu8eUTur6ZBWwyNt8kckZCXgWzIbzOFtUoaoLRQTnC7UC9kG0js1nW6i2Rvd&after=QVFIVEQ1OTd0blVidDJfMnRpQkpZAYVQ2OGhveDczMkVSc0hLdy14TzFELWczZAldvZAC1PVUFBUDlmcW5KX1lqTUlOREY1dThmRzk3WGRBeXAyaUQxVVlOY2R3"
     }
    }
   }
