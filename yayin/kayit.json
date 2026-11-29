@@ -110,9 +110,11 @@
   "zaman": "2026-11-28T15:16:32.700833+00:00"
  },
  "s2-ucak-sabah:instagram": {
-  "durum": "isleniyor",
-  "zaman": "2026-11-29T13:51:32.343136+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "id": "18129648910895105"
+  },
+  "zaman": "2026-11-29T13:51:43.209166+00:00"
  },
  "s2-ucak-sabah:facebook": {
   "durum": "atlandi",
