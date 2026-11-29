@@ -31,10 +31,28 @@ def fb(kenar, m):
     return Y.req("GET", f"{Y.API}/{vid}?fields=status&access_token={Y.TOKEN}").get("status")
 
 
-dene("ig_story", lambda: ig("STORIES", story, {}))
-dene("ig_reel", lambda: ig("REELS", reel, {"caption": "test", "share_to_feed": "true", "thumb_offset": "21300",
-                                            "is_ai_generated": "true"}))
-dene("fb_reel_yukleme", lambda: fb("video_reels", reel))
+def adimli(tip, m, ekstra):
+    alan = {"media_type": tip, "upload_type": "resumable", "access_token": Y.TOKEN}
+    alan.update(ekstra)
+    try:
+        c = Y.req("POST", f"{Y.API}/{Y.IG}/media", alan)
+    except Exception as e:  # noqa
+        return {"adim": "kapsayici", "hata": str(e)[:300]}
+    try:
+        u = Y._yukle(c["uri"], m, True)
+    except Exception as e:  # noqa
+        return {"adim": "yukleme", "uri_var": bool(c.get("uri")), "hata": str(e)[:300]}
+    try:
+        Y.ig_bekle(c["id"])
+    except Exception as e:  # noqa
+        return {"adim": "isleme", "yukleme_cevap": u, "hata": str(e)[:300]}
+    return {"adim": "bitti", "yukleme_cevap": u}
+
+
+dene("reel_kucuk_sade", lambda: adimli("REELS", story, {}))
+dene("reel_buyuk_sade", lambda: adimli("REELS", reel, {}))
+dene("reel_buyuk_tam", lambda: adimli("REELS", reel, {"caption": "test", "share_to_feed": "true",
+                                                      "thumb_offset": "21300", "is_ai_generated": "true"}))
 
 metin = json.dumps(sonuc, ensure_ascii=False, indent=1)
 if Y.TOKEN:
