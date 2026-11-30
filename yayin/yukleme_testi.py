@@ -83,36 +83,32 @@ def ctsiz(tip, m):
 import subprocess
 
 
-def fb_cdn_ile_ig(m):
-    """Gizli depo için: videoyu Facebook'a YAYINLANMAMIŞ olarak yükle, Meta'nın kendi adresini Instagram'a ver."""
-    r = subprocess.run(["curl", "-sS", "-X", "POST", f"https://graph-video.facebook.com/v25.0/{Y.PAGE}/videos",
-                        "-F", "published=false", "-F", f"access_token={Y.TOKEN}", "-F", "source=@" + Y._yol(m)],
-                       capture_output=True, text=True, timeout=600)
-    vid = json.loads(r.stdout).get("id")
-    if not vid:
-        return {"adim": "fb_yukleme", "cevap": r.stdout[:300]}
-    src = None
-    for _ in range(40):
-        v = Y.req("GET", f"{Y.API}/{vid}?fields=status,source&access_token={Y.TOKEN}")
-        if v.get("source") and v.get("status", {}).get("video_status") == "ready":
-            src = v["source"]
-            break
-        time.sleep(10)
-    if not src:
-        return {"adim": "fb_isleme", "durum": v.get("status")}
-    c = Y.req("POST", f"{Y.API}/{Y.IG}/media", {"media_type": "REELS", "video_url": src, "caption": "test",
-                                               "thumb_offset": "21300", "share_to_feed": "true",
-                                               "is_ai_generated": "true", "access_token": Y.TOKEN})
-    try:
-        Y.ig_bekle(c["id"])
-        sonuc = "bitti"
-    except Exception as e:  # noqa
-        sonuc = "ig_isleme: " + str(e)[:200]
-    sil = Y.req("DELETE", f"{Y.API}/{vid}?access_token={Y.TOKEN}")
-    return {"adim": sonuc, "fb_taslak_silindi": sil}
+def baslat(m):
+    c = Y.req("POST", f"{Y.API}/{Y.IG}/media", {"media_type": "REELS", "upload_type": "resumable", "caption": "test",
+                                               "share_to_feed": "true", "is_ai_generated": "true", "access_token": Y.TOKEN})
+    n = os.path.getsize(Y._yol(m))
+    r = subprocess.run(["curl", "-sS", "-m", "900", "-X", "POST", c["uri"], "-H", f"Authorization: OAuth {Y.TOKEN}",
+                        "-H", "offset: 0", "-H", f"file_size: {n}", "--data-binary", "@" + Y._yol(m)],
+                       capture_output=True, text=True)
+    return c["id"], (r.stdout + r.stderr)[:200], time.time()
 
 
-dene("reel_ucret_fb_cdn", lambda: fb_cdn_ile_ig(reel))
+isler = {ad: baslat(m) for ad, m in [("ucret_9mb", reel), ("mikser_23mb", "videos/paydos_sahada3_mikser_v2.mp4")]}
+for ad, (cid, cevap, t0) in isler.items():
+    sonuc[ad] = {"ok": True, "veri": {"yukleme_cevabi": cevap}}
+bitti = set()
+for _ in range(150):
+    for ad, (cid, cevap, t0) in isler.items():
+        if ad in bitti:
+            continue
+        st = Y.req("GET", f"{Y.API}/{cid}?fields=status_code,status&access_token={Y.TOKEN}")
+        sonuc[ad]["veri"]["durum"] = st
+        if st.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"):
+            sonuc[ad]["veri"]["sure_sn"] = int(time.time() - t0)
+            bitti.add(ad)
+    if len(bitti) == len(isler):
+        break
+    time.sleep(10)
 
 metin = json.dumps(sonuc, ensure_ascii=False, indent=1)
 if Y.TOKEN:
