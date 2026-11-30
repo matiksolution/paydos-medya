@@ -196,8 +196,12 @@
   "zaman": "2026-11-30T15:15:55.952586+00:00"
  },
  "h1-ucret-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-11-30T15:15:57.984510+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "4750210261926444"
+  },
+  "zaman": "2026-11-30T15:16:07.461804+00:00"
  }
 }
