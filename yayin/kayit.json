@@ -244,8 +244,12 @@
   "zaman": "2026-12-01T15:16:35.167322+00:00"
  },
  "s3-mikser-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-01T15:16:36.582678+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1180498557665992"
+  },
+  "zaman": "2026-12-01T15:16:47.451743+00:00"
  }
 }
