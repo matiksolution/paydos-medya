@@ -177,7 +177,7 @@
   "medya": "videos/paydos_sahada3_mikser_v2.mp4",
   "kapak_ms": 5070,
   "ai_etiketi": true,
-  "metin": "Beton mikserinin tamburu yol boyunca neden hiç durmadan döner? 🚛\n\n📌 İçinde beton var: çimento, kum, çakıl, su ve katkı. Hepsi beton santralinde tartılıp tambura doldurulur.\n📌 Tamburun içinde iki sarmal kanat var. Tambur bir yöne döndükçe kanatlar betonu karıştırır ve içeri doğru iter.\n📌 Yolda yavaş döner. Durursa ağır taşlar dibe çöker, beton ayrışır.\n📌 Şantiyede tambur ters döner; aynı kanatlar betonu dışarı iter, oluktan akar.\n📌 Beton koyulaştıysa şantiyede su eklenmez. Standart, beton döküm yerine geldikten sonra su oranını artıracak su ilavesine izin vermez. Kıvam gerekirse katkıyla ayarlanır ve irsaliyeye yazılır.\n\nBeton bekleyen bir malzeme değil: Ne kadar erken dökülürse o kadar iyi.\n\nMikser şoförlerine selam olsun. Sen hangi işin perde arkasını merak ediyorsun? Yorumlara yaz.\n\nKaynak: ABD patent belgeleri 7722243 ve 7510319; Pavement Interactive; Türkiye Hazır Beton Birliği Akademi, Teknik Bülten 21 (TS EN 206 md. 7.5, TS 13515).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#sahadanasılçalışır #betonmikseri #hazırbeton #inşaat #şantiye #paydosmuhabbeti"
+  "metin": "Mikserin tamburu yolda neden hiç durmaz? Durursa beton ayrışır. Şantiyede ters döner, aynı kanatlar betonu dışarı iter.\n\nMikser şoförlerine selam olsun.\n\nKaynak: ABD patent belgeleri 7722243 ve 7510319; Pavement Interactive; Türkiye Hazır Beton Birliği, Teknik Bülten 21 (TS EN 206 md. 7.5).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#betonmikseri #şantiye #inşaat #paydosmuhabbeti"
  },
  {
   "id": "s3-mikser-aksam",
@@ -199,7 +199,9 @@
    "facebook"
   ],
   "medya": "videos/story_buyuk2_sabah.mp4",
-  "ai_etiketi": false
+  "ai_etiketi": false,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "b2-is-kazasi",
@@ -212,7 +214,9 @@
   "medya": "videos/paydos_buyuk2_is_kazasi_v1.mp4",
   "kapak_ms": 5090,
   "ai_etiketi": true,
-  "metin": "Türkiye'de geçen yıl her gün ortalama 2 bin iş kazası bildirildi.\n\n📌 2025'te sigortalı çalışanlarda (4/a) 766.039 iş kazası, yani günde ortalama 2.099.\n📌 Bu kazalarda 1.931 kişi hayatını kaybetti.\n📌 Ölümlerin en çok olduğu sektör inşaat: bina inşaatında 360, yol, köprü, baraj gibi işlerde 145 kişi.\n📌 Nedeni bilinen ölümlerde ilk sırada yüksekten düşme var: 311 kişi.\n\n\"Bir şey olmaz abi\" diye başlayan cümleler, bu rakamların içinde bitiyor.\nKemerini tak, baretini giy, korkuluğu sökme, kurala uy. Akşam evine dön.\n\nRakam bizden, yorum senden.\n\nKaynak: Sosyal Güvenlik Kurumu 2025 yılı iş kazası istatistikleri (4/a); Habertürk, 14 Temmuz 2026; Evrensel, 26 Temmuz 2026.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işgüvenliği #işkazası #inşaat #baret #emniyetkemeri #paydosmuhabbeti"
+  "metin": "Türkiye'de geçen yıl her gün ortalama 2 bin iş kazası bildirildi.\n\n📌 2025'te sigortalı çalışanlarda (4/a) 766.039 iş kazası, yani günde ortalama 2.099.\n📌 Bu kazalarda 1.931 kişi hayatını kaybetti.\n📌 Ölümlerin en çok olduğu sektör inşaat: bina inşaatında 360, yol, köprü, baraj gibi işlerde 145 kişi.\n📌 Nedeni bilinen ölümlerde ilk sırada yüksekten düşme var: 311 kişi.\n\n\"Bir şey olmaz abi\" diye başlayan cümleler, bu rakamların içinde bitiyor.\nKemerini tak, baretini giy, korkuluğu sökme, kurala uy. Akşam evine dön.\n\nRakam bizden, yorum senden.\n\nKaynak: Sosyal Güvenlik Kurumu 2025 yılı iş kazası istatistikleri (4/a); Habertürk, 14 Temmuz 2026; Evrensel, 26 Temmuz 2026.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işgüvenliği #işkazası #inşaat #baret #emniyetkemeri #paydosmuhabbeti",
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "b2-is-kazasi-aksam",
@@ -223,7 +227,9 @@
    "facebook"
   ],
   "medya": "videos/story_buyuk2_aksam.mp4",
-  "ai_etiketi": true
+  "ai_etiketi": true,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "m1-garson-sabah",
@@ -234,7 +240,9 @@
    "facebook"
   ],
   "medya": "videos/story_meslek1_sabah.mp4",
-  "ai_etiketi": false
+  "ai_etiketi": false,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "m1-garson",
@@ -247,7 +255,9 @@
   "medya": "videos/paydos_meslek1_garson_v1.mp4",
   "kapak_ms": 4310,
   "ai_etiketi": true,
-  "metin": "Türkiye'de bu yıl en çok eleman aranan mesleklerden biri: garson. 🍽️\n\n📌 İş Kurumu'na göre 2026'nın ilk 8 ayında garson için 38.131 açık iş bildirildi. Listenin başında hep hizmet meslekleri var: turizm ve otelcilik elemanı, özel güvenlik, reyon görevlisi, market elemanı.\n📌 Garsonluğun devletin tanıdığı bir belgesi var: Servis Görevlisi mesleki yeterlilik belgesi, Seviye 2, 3 ve 4.\n📌 Belgede ölçülenler: servis öncesi hazırlık, sıcak ve soğuk içecek servisi, yiyecek servisi, vardiya sonu işlemleri ve iş güvenliği.\n📌 Bir üst basamak: Servis Yöneticisi, Seviye 5.\n\nYani tepside taşınan şey sadece tabak değil; bir meslek.\n\nGarsonluk yaptın mı, yapıyor musun? Yorumlara yaz.\n\nKaynak: İş Kurumu, Ağustos 2026 aylık istatistik bülteni; Mesleki Yeterlilik Kurumu, Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#meslekler #garson #servis #hizmetsektörü #meslekiyeterlilik #paydosmuhabbeti"
+  "metin": "Türkiye'de bu yıl en çok eleman aranan mesleklerden biri: garson. 🍽️\n\n📌 İş Kurumu'na göre 2026'nın ilk 8 ayında garson için 38.131 açık iş bildirildi. Listenin başında hep hizmet meslekleri var: turizm ve otelcilik elemanı, özel güvenlik, reyon görevlisi, market elemanı.\n📌 Garsonluğun devletin tanıdığı bir belgesi var: Servis Görevlisi mesleki yeterlilik belgesi, Seviye 2, 3 ve 4.\n📌 Belgede ölçülenler: servis öncesi hazırlık, sıcak ve soğuk içecek servisi, yiyecek servisi, vardiya sonu işlemleri ve iş güvenliği.\n📌 Bir üst basamak: Servis Yöneticisi, Seviye 5.\n\nYani tepside taşınan şey sadece tabak değil; bir meslek.\n\nGarsonluk yaptın mı, yapıyor musun? Yorumlara yaz.\n\nKaynak: İş Kurumu, Ağustos 2026 aylık istatistik bülteni; Mesleki Yeterlilik Kurumu, Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#meslekler #garson #servis #hizmetsektörü #meslekiyeterlilik #paydosmuhabbeti",
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "m1-garson-aksam",
@@ -258,7 +268,9 @@
    "facebook"
   ],
   "medya": "videos/story_meslek1_aksam.mp4",
-  "ai_etiketi": true
+  "ai_etiketi": true,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "s6-maden",
@@ -271,7 +283,7 @@
   "medya": "videos/paydos_sahada6_maden_v3.mp4",
   "kapak_ms": 3000,
   "ai_etiketi": true,
-  "metin": "4 Aralık, Dünya Madenciler Günü. ⛏️\n\nEkmeğini yerin yüzlerce metre altından çıkaran insanlar var: madenciler.\n\n📌 Grizulu ocakta her madenci, en az 30 dakika oksijen veren ferdi kurtarıcıyı yanında taşımak zorunda.\n📌 Galerilere temiz hava basılır; hava hızı saniyede 0,5 metreden az olamaz. Metan sürekli ölçülür.\n📌 Yer altında günde en çok 7,5, haftada en çok 37,5 saat çalışılır. Zorunlu haller dışında fazla mesai yaptırılamaz.\n📌 Linyit ve taşkömürü ocaklarında yer altında çalışanın ücreti, asgari ücretin iki katından az olamaz.\n📌 Acil durum planı altı ayda bir yenilenir, tatbikat en geç altı ayda bir yapılır.\n\nBu kuralların birçoğu 2014'ten sonra yazıldı. Ülkemizde yaşanan maden kazalarında hayatını kaybeden tüm madencilerimizi rahmetle anıyoruz.\n\nFerdi kurtarıcını yanından ayırma, tatbikatı ciddiye al.\nMadencilerimize selam olsun.\n\nKaynak: Çalışma ve Sosyal Güvenlik Bakanlığı, Çalışma Süreleri ve Ücret el kitabı; İş Kanunu md. 63; 6552 sayılı Kanun ile Maden Kanunu'na eklenen ücret hükmü; Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği ve değişiklikleri (Resmi Gazete, 24 Eylül 2014 ve 24 Mart 2016).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#dünyamadencilergünü #madenci #4aralık #işgüvenliği #paydosmuhabbeti"
+  "metin": "4 Aralık, Dünya Madenciler Günü. Ekmeğini yerin yüzlerce metre altından çıkaranlar için.\n\nÜlkemizde yaşanan maden kazalarında hayatını kaybeden tüm madencilerimizi rahmetle anıyoruz. Madencilerimize selam olsun.\n\nKaynak: Çalışma ve Sosyal Güvenlik Bakanlığı; İş Kanunu md. 63; 6552 sayılı Kanun; Maden İşyerlerinde İş Sağlığı ve Güvenliği Yönetmeliği (Resmi Gazete, 24 Eylül 2014 ve 24 Mart 2016).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#dünyamadencilergünü #madenci #işgüvenliği #paydosmuhabbeti"
  },
  {
   "id": "s6-maden-aksam",
@@ -304,7 +316,9 @@
    "facebook"
   ],
   "medya": "videos/story_tekno2_sabah.mp4",
-  "ai_etiketi": false
+  "ai_etiketi": false,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "t2-dron",
@@ -317,7 +331,9 @@
   "medya": "videos/paydos_tekno2_dron_v1.mp4",
   "kapak_ms": 45000,
   "ai_etiketi": true,
-  "metin": "Şantiyede bir toprak yığını var. Kaç kamyon eder? 🚁\n\n📌 Klasik yöntemde ölçüm ekibi aletini kurar, yığının üstünde nokta nokta ölçer.\n📌 Dron sahanın üstünde şerit şerit uçar, yüzlerce fotoğraf çeker. Her fotoğraf bir öncekinin yaklaşık dörtte üçünü yeniden görür (%75 örtüşme).\n📌 Bilgisayar bu fotoğraflardan sahanın 3 boyutlu modelini çıkarır: fotogrametri.\n📌 Yere işaretler konur, yerini harita ekibi hassas cihazla ölçer; model bu noktalara oturtulur, hata santimetrelere iner.\n📌 Bir araştırmada 2.750 m³'lük çakıl yığınını dron yaklaşık %2,3, klasik yer ölçümü yaklaşık %2,9 sapmayla ölçtü.\n📌 30 Temmuz 2026'da yürürlüğe giren yeni talimatla dron pilotluğu lisansa bağlandı; görüş hattında ticari uçuş için P1 lisansı gerekiyor.\n\nYani dron ölçüm ekibini kaldırmıyor; ekibin gözünü havaya taşıyor.\n\nSen şantiyede dron gördün mü? Yorumlara yaz.\n\nKaynak: Kuzey Dakota Ulaştırma Bakanlığı İHA ölçüm rehberi; Ajayi ve ark., Quaestiones Geographicae (2021); Sivil Havacılık Genel Müdürlüğü, İnsansız Hava Aracı Sistemleri Talimatı (SHT-İHA).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#teknoloji #dron #harita #şantiye #ölçüm #paydosmuhabbeti"
+  "metin": "Şantiyede bir toprak yığını var. Kaç kamyon eder? 🚁\n\n📌 Klasik yöntemde ölçüm ekibi aletini kurar, yığının üstünde nokta nokta ölçer.\n📌 Dron sahanın üstünde şerit şerit uçar, yüzlerce fotoğraf çeker. Her fotoğraf bir öncekinin yaklaşık dörtte üçünü yeniden görür (%75 örtüşme).\n📌 Bilgisayar bu fotoğraflardan sahanın 3 boyutlu modelini çıkarır: fotogrametri.\n📌 Yere işaretler konur, yerini harita ekibi hassas cihazla ölçer; model bu noktalara oturtulur, hata santimetrelere iner.\n📌 Bir araştırmada 2.750 m³'lük çakıl yığınını dron yaklaşık %2,3, klasik yer ölçümü yaklaşık %2,9 sapmayla ölçtü.\n📌 30 Temmuz 2026'da yürürlüğe giren yeni talimatla dron pilotluğu lisansa bağlandı; görüş hattında ticari uçuş için P1 lisansı gerekiyor.\n\nYani dron ölçüm ekibini kaldırmıyor; ekibin gözünü havaya taşıyor.\n\nSen şantiyede dron gördün mü? Yorumlara yaz.\n\nKaynak: Kuzey Dakota Ulaştırma Bakanlığı İHA ölçüm rehberi; Ajayi ve ark., Quaestiones Geographicae (2021); Sivil Havacılık Genel Müdürlüğü, İnsansız Hava Aracı Sistemleri Talimatı (SHT-İHA).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#teknoloji #dron #harita #şantiye #ölçüm #paydosmuhabbeti",
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "t2-dron-aksam",
@@ -328,7 +344,9 @@
    "facebook"
   ],
   "medya": "videos/story_tekno2_aksam.mp4",
-  "ai_etiketi": true
+  "ai_etiketi": true,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "s5-tunel-sabah",
@@ -352,7 +370,7 @@
   "medya": "videos/paydos_sahada5_tunel_v2.mp4",
   "kapak_ms": 1500,
   "ai_etiketi": true,
-  "metin": "Avrasya Tüneli: İstanbul Boğazı'nın altında, deniz yüzeyinden 106 metre aşağıda. Onu bu makine açtı. 🚇\n\n📌 Önünde dev bir kesici kafa döner; üzerindeki diskler kayayı ve toprağı kırar.\n📌 Kırılan toprak bir helezonla, sonra bantla geriye taşınır, tünelden dışarı çıkar.\n📌 Makine ilerledikçe arkasında tünelin duvarı örülür: Fabrikada dökülmüş beton parçaları bir kol yerine koyar, parçalar birleşir, halka olur.\n📌 Püf noktası: Makine ileri gitmek için yeni koyduğu halkaya yaslanır. Hidrolik pistonlar halkayı iter, makine bir adım öne çıkar. Kaz, ör, it. Tekrar.\n📌 Avrasya Tüneli'ni açan makinenin kazı çapı 13,7 metreydi; günde 8-10 metre ilerleyerek Boğaz'ın altındaki 3.344 metreyi kazdı.\n\nTünelcilere selam olsun. Sen hangi işin perde arkasını merak ediyorsun? Yorumlara yaz.\n\nKaynak: Güney Avustralya Hükümeti T2D projesi tünel makinesi bilgi notu; Türkiye Gazetesi; Habertürk; Şantiye dergisi; Posta.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#sahadanasılçalışır #tünel #avrasyatüneli #inşaat #mühendislik #paydosmuhabbeti"
+  "metin": "Avrasya Tüneli, Boğaz'ın 106 metre altında. Onu açan makine ileri gitmek için kendi ördüğü duvara yaslanıyor.\n\nTünelcilere selam olsun.\n\nKaynak: Güney Avustralya Hükümeti T2D projesi bilgi notu; Türkiye Gazetesi; Habertürk; Şantiye dergisi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#avrasyatüneli #tünel #inşaat #paydosmuhabbeti"
  },
  {
   "id": "s5-tunel-aksam",
@@ -374,7 +392,9 @@
    "facebook"
   ],
   "medya": "videos/story_v3_sabah.mp4",
-  "ai_etiketi": false
+  "ai_etiketi": false,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "v3-dogru-bilgi",
@@ -387,7 +407,9 @@
   "medya": "videos/paydos_video3_dogru_bilgi_v1.mp4",
   "kapak_ms": 20000,
   "ai_etiketi": true,
-  "metin": "WhatsApp gruplarında dolaşan bilgiyi kontrol etmek 2 dakika. Dört resmi kapı 👇\n\n1️⃣ Sigortan yatıyor mu? e-Devlet → SGK Tescil ve Hizmet Dökümü. Hangi işyerinden kaç gün prim yatmış, tek tek görürsün.\n2️⃣ Ne zaman emekli olurum? e-Devlet → \"Normal Şartlarda Ne Zaman Emekli Olabilirim?\" İşe başladığın yılı gir; kaç yaşında ve kaç gün primle emekli olabileceğini gösterir.\n3️⃣ Belgem geçerli mi? Bazı mesleklerde belge zorunlu: ustalık belgesi, meslek okulu diploması ya da mesleki yeterlilik belgesi. e-Devlet → MYK Mesleki Yeterlilik Belgesi Sorgulama.\n4️⃣ Takıldığın yerde Alo 170: çalışma hayatı, sigorta ve İş Kurumu soruları için 7 gün 24 saat açık. alo170.gov.tr üzerinden yazışarak da sorabilirsin.\n\nBizim kuralımız da bu: Her rakamın kaynağı yazılı.\nRakam bizden, yorum senden.\n\nKaynak: turkiye.gov.tr, Sosyal Güvenlik Kurumu ve Mesleki Yeterlilik Kurumu hizmetleri; Çalışma ve Sosyal Güvenlik Bakanlığı, Alo 170 (alo170.gov.tr).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#edevlet #sigorta #emeklilik #alo170 #doğrubilgi #paydosmuhabbeti"
+  "metin": "WhatsApp gruplarında dolaşan bilgiyi kontrol etmek 2 dakika. Dört resmi kapı 👇\n\n1️⃣ Sigortan yatıyor mu? e-Devlet → SGK Tescil ve Hizmet Dökümü. Hangi işyerinden kaç gün prim yatmış, tek tek görürsün.\n2️⃣ Ne zaman emekli olurum? e-Devlet → \"Normal Şartlarda Ne Zaman Emekli Olabilirim?\" İşe başladığın yılı gir; kaç yaşında ve kaç gün primle emekli olabileceğini gösterir.\n3️⃣ Belgem geçerli mi? Bazı mesleklerde belge zorunlu: ustalık belgesi, meslek okulu diploması ya da mesleki yeterlilik belgesi. e-Devlet → MYK Mesleki Yeterlilik Belgesi Sorgulama.\n4️⃣ Takıldığın yerde Alo 170: çalışma hayatı, sigorta ve İş Kurumu soruları için 7 gün 24 saat açık. alo170.gov.tr üzerinden yazışarak da sorabilirsin.\n\nBizim kuralımız da bu: Her rakamın kaynağı yazılı.\nRakam bizden, yorum senden.\n\nKaynak: turkiye.gov.tr, Sosyal Güvenlik Kurumu ve Mesleki Yeterlilik Kurumu hizmetleri; Çalışma ve Sosyal Güvenlik Bakanlığı, Alo 170 (alo170.gov.tr).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#edevlet #sigorta #emeklilik #alo170 #doğrubilgi #paydosmuhabbeti",
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "v3-dogru-bilgi-aksam",
@@ -398,7 +420,9 @@
    "facebook"
   ],
   "medya": "videos/story_v3_aksam.mp4",
-  "ai_etiketi": true
+  "ai_etiketi": true,
+  "durum": "taslak",
+  "yeniden": true
  },
  {
   "id": "s4-elektrik-sabah",
@@ -422,7 +446,7 @@
   "medya": "videos/paydos_sahada4_elektrik_v2.mp4",
   "kapak_ms": 5040,
   "ai_etiketi": true,
-  "metin": "Elektriği kesmeden hatta çalışılır mı? Çalışılır. Sahadaki adı: canlı bakım. ⚡\n\nHat kesilince o hattan beslenen herkes elektriksiz kalır. Bakımda elektrik akmaya devam etsin diye bu yöntem var. Üç yolun da amacı aynı: Akımın ustanın vücudundan geçmesini önlemek.\n\n1️⃣ Yalıtkan çubuk: Usta hattan belli bir mesafede durur, işi uzun yalıtkan bir çubukla yapar.\n2️⃣ Yalıtkan eldiven: Usta yalıtkan eldiven ve kolluk giyer, yalıtılmış bir sepetten hatta uzanır.\n3️⃣ Çıplak el: Usta hatla aynı gerilime getirilir. Aradaki fark sıfır olunca akım vücudundan geçmez, telde duran kuş gibi. Ama artık direğe ve yere yaklaşmamak zorunda.\n\n📌 Türkiye'de iletim hatlarında ilk canlı bakım 2014'te Ankara'da yapıldı; ekip 380 kV'luk hatta ilk kez iletkene dokundu.\n\nBu iş, eğitimli ve yetkili ekiplerin işi. Evde bile sigortayı kapatmadan elektriğe dokunma.\n\nHat ustalarına selam olsun. Sen hangi işin perde arkasını merak ediyorsun? Yorumlara yaz.\n\nKaynak: ABD İş Sağlığı ve Güvenliği İdaresi (OSHA) 1910.269 rehberi; Elektrik Mühendisleri Odası yayınları; TEİAŞ açıklaması (Posta, 30 Ağustos 2014).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#sahadanasılçalışır #elektrik #canlıbakım #hatustası #işgüvenliği #paydosmuhabbeti"
+  "metin": "Elektriği kesmeden hatta çalışılır mı? Çalışılır, adı canlı bakım. Bu iş eğitimli ve yetkili ekiplerin işi.\n\nHat ustalarına selam olsun.\n\nKaynak: OSHA 1910.269 rehberi; Elektrik Mühendisleri Odası yayınları; TEİAŞ açıklaması (Posta, 30 Ağustos 2014).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#canlıbakım #elektrik #işgüvenliği #paydosmuhabbeti"
  },
  {
   "id": "s4-elektrik-aksam",
