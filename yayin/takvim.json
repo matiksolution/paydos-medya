@@ -198,10 +198,8 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_buyuk2_sabah.mp4",
-  "ai_etiketi": false,
-  "durum": "taslak",
-  "yeniden": true
+  "medya": "videos/story_buyuk2_sabah_v2.mp4",
+  "ai_etiketi": false
  },
  {
   "id": "b2-is-kazasi",
@@ -211,12 +209,10 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/paydos_buyuk2_is_kazasi_v1.mp4",
-  "kapak_ms": 5090,
+  "medya": "videos/paydos_buyuk2_is_kazasi_v2.mp4",
+  "kapak_ms": 9038,
   "ai_etiketi": true,
-  "metin": "Türkiye'de geçen yıl her gün ortalama 2 bin iş kazası bildirildi.\n\n📌 2025'te sigortalı çalışanlarda (4/a) 766.039 iş kazası, yani günde ortalama 2.099.\n📌 Bu kazalarda 1.931 kişi hayatını kaybetti.\n📌 Ölümlerin en çok olduğu sektör inşaat: bina inşaatında 360, yol, köprü, baraj gibi işlerde 145 kişi.\n📌 Nedeni bilinen ölümlerde ilk sırada yüksekten düşme var: 311 kişi.\n\n\"Bir şey olmaz abi\" diye başlayan cümleler, bu rakamların içinde bitiyor.\nKemerini tak, baretini giy, korkuluğu sökme, kurala uy. Akşam evine dön.\n\nRakam bizden, yorum senden.\n\nKaynak: Sosyal Güvenlik Kurumu 2025 yılı iş kazası istatistikleri (4/a); Habertürk, 14 Temmuz 2026; Evrensel, 26 Temmuz 2026.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işgüvenliği #işkazası #inşaat #baret #emniyetkemeri #paydosmuhabbeti",
-  "durum": "taslak",
-  "yeniden": true
+  "metin": "Türkiye'de geçen yıl her gün ortalama 2 bin kişi iş kazası geçirdi, en çok ölüm inşaatta oldu. İskelede korkuluk yerinde, kemer bağlı, baret başta. Akşam evine dön.\n\nKaynak: SGK 2025 İstatistik Yıllığı (4/a iş kazası istatistikleri); Yapı İşlerinde İş Sağlığı ve Güvenliği Yönetmeliği (Resmi Gazete 5.10.2013/28786, Ek-5); ÇSGB Yapı İşlerinde Yüksekte Çalışmalarda İSG Uygulama Rehberi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işgüvenliği #iskele #inşaat #paydosmuhabbeti"
  },
  {
   "id": "b2-is-kazasi-aksam",
@@ -226,10 +222,8 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_buyuk2_aksam.mp4",
-  "ai_etiketi": true,
-  "durum": "taslak",
-  "yeniden": true
+  "medya": "videos/story_buyuk2_aksam_v2.mp4",
+  "ai_etiketi": true
  },
  {
   "id": "m1-garson-sabah",
