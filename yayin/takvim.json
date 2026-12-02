@@ -296,38 +296,38 @@
   "ai_etiketi": false
  },
  {
-  "id": "m1-garson-sabah",
-  "zaman": "2026-12-06T10:30:00+03:00",
+  "id": "s7-tuz-sabah",
+  "zaman": "2026-12-05T10:30:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_sabah_v2.mp4",
+  "medya": "videos/story_sahada7_sabah.mp4",
   "ai_etiketi": false
  },
  {
-  "id": "m1-garson",
-  "zaman": "2026-12-06T18:00:00+03:00",
+  "id": "s7-tuz",
+  "zaman": "2026-12-05T18:00:00+03:00",
   "tur": "reel",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/paydos_meslek1_garson_v2.mp4",
-  "kapak_ms": 14883,
+  "medya": "videos/paydos_sahada7_tuz_v1.mp4",
+  "kapak_ms": 14934,
   "ai_etiketi": true,
-  "metin": "Bu yılın ilk 8 ayında garson için 38.131 açık iş kayda geçti. Garsonluğun devletin tanıdığı bir belgesi de var: Servis Görevlisi, seviye 2'den başlıyor, en üstte Servis Yöneticisi var. Bütün garsonlara selam olsun.\n\nKaynak: İŞKUR Ağustos 2026 Aylık İstatistik Bülteni (Ocak-Ağustos 2026, ilk 10 meslek tablosu); MYK Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#garson #meslekler #servis #paydosmuhabbeti"
+  "metin": "Gece yol buz tuttuğunda tuz kamyonu çıkar. Tuz suyun donma noktasını düşürür, ama Karayollarına göre eksi 9 derecenin altında buzu eritmez. Bu gece yolu açık tutan karayolu ekiplerine selam olsun.\n\nKaynak: Karayolları Genel Müdürlüğü, Kar ve Buzla Mücadele Çalışması; Minnesota Kirlilik Kontrol Ajansı (MPCA), buz çözücülerin çalışma ilkesi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#karlamücadele #karayolları #kış #paydosmuhabbeti"
  },
  {
-  "id": "m1-garson-aksam",
-  "zaman": "2026-12-06T18:15:00+03:00",
+  "id": "s7-tuz-aksam",
+  "zaman": "2026-12-05T18:15:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_aksam_v2.mp4",
+  "medya": "videos/story_sahada7_aksam.mp4",
   "ai_etiketi": true
  },
  {
