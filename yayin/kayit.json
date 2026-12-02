@@ -260,8 +260,12 @@
   "zaman": "2026-12-02T07:30:56.166326+00:00"
  },
  "b2-is-kazasi-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-02T07:30:58.070924+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2560262614468641"
+  },
+  "zaman": "2026-12-02T07:31:12.747251+00:00"
  }
 }
