@@ -292,8 +292,12 @@
   "zaman": "2026-12-02T15:15:55.032262+00:00"
  },
  "b2-is-kazasi-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-02T15:15:56.747584+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2618337381970859"
+  },
+  "zaman": "2026-12-02T15:16:06.967084+00:00"
  }
 }
