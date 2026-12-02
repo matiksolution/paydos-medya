@@ -80,8 +80,11 @@ try:
     for ad, v in k.items():
         r = v.get("sonuc") or {}
         if ad.endswith(":instagram") and r.get("id"):
-            son[ad] = get(f'{r["id"]}?fields=permalink,media_product_type,is_ai_generated,timestamp')
-    son["facebook_reels"] = get(f"{PAGE}/video_reels?fields=id,status,permalink_url,created_time&limit=2")
+            son[ad] = get(f'{r["id"]}?fields=permalink,media_product_type,is_ai_generated,timestamp,like_count,comments_count')
+            # reel izlenmeleri (story verisi 24 saatte silindiği için yalnızca reel; her reel için tek istek)
+            if son[ad].get("veri", {}).get("media_product_type") == "REELS":
+                son[ad]["izlenme"] = get(f'{r["id"]}/insights?metric=views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time')
+    son["facebook_reels"] = get(f"{PAGE}/video_reels?fields=id,status,permalink_url,created_time,views&limit=10")
     sonuc["son_paylasimlar"] = son
     _yaz(sonuc, open(os.path.join(os.path.dirname(__file__), "kontrol_sonuc.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)

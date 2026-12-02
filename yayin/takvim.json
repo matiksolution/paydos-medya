@@ -233,10 +233,8 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_sabah.mp4",
-  "ai_etiketi": false,
-  "durum": "taslak",
-  "yeniden": true
+  "medya": "videos/story_meslek1_sabah_v2.mp4",
+  "ai_etiketi": false
  },
  {
   "id": "m1-garson",
@@ -246,12 +244,10 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/paydos_meslek1_garson_v1.mp4",
-  "kapak_ms": 4310,
+  "medya": "videos/paydos_meslek1_garson_v2.mp4",
+  "kapak_ms": 14883,
   "ai_etiketi": true,
-  "metin": "Türkiye'de bu yıl en çok eleman aranan mesleklerden biri: garson. 🍽️\n\n📌 İş Kurumu'na göre 2026'nın ilk 8 ayında garson için 38.131 açık iş bildirildi. Listenin başında hep hizmet meslekleri var: turizm ve otelcilik elemanı, özel güvenlik, reyon görevlisi, market elemanı.\n📌 Garsonluğun devletin tanıdığı bir belgesi var: Servis Görevlisi mesleki yeterlilik belgesi, Seviye 2, 3 ve 4.\n📌 Belgede ölçülenler: servis öncesi hazırlık, sıcak ve soğuk içecek servisi, yiyecek servisi, vardiya sonu işlemleri ve iş güvenliği.\n📌 Bir üst basamak: Servis Yöneticisi, Seviye 5.\n\nYani tepside taşınan şey sadece tabak değil; bir meslek.\n\nGarsonluk yaptın mı, yapıyor musun? Yorumlara yaz.\n\nKaynak: İş Kurumu, Ağustos 2026 aylık istatistik bülteni; Mesleki Yeterlilik Kurumu, Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#meslekler #garson #servis #hizmetsektörü #meslekiyeterlilik #paydosmuhabbeti",
-  "durum": "taslak",
-  "yeniden": true
+  "metin": "Bu yılın ilk 8 ayında garson için 38.131 açık iş kayda geçti. Garsonluğun devletin tanıdığı bir belgesi de var: Servis Görevlisi, seviye 2'den başlıyor, en üstte Servis Yöneticisi var. Bütün garsonlara selam olsun.\n\nKaynak: İŞKUR Ağustos 2026 Aylık İstatistik Bülteni (Ocak-Ağustos 2026, ilk 10 meslek tablosu); MYK Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#garson #meslekler #servis #paydosmuhabbeti"
  },
  {
   "id": "m1-garson-aksam",
@@ -261,10 +257,8 @@
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_aksam.mp4",
-  "ai_etiketi": true,
-  "durum": "taslak",
-  "yeniden": true
+  "medya": "videos/story_meslek1_aksam_v2.mp4",
+  "ai_etiketi": true
  },
  {
   "id": "s6-maden",
