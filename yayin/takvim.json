@@ -296,47 +296,6 @@
   "ai_etiketi": false
  },
  {
-  "id": "t2-dron-sabah",
-  "zaman": "2026-12-05T10:30:00+03:00",
-  "tur": "story",
-  "aglar": [
-   "instagram",
-   "facebook"
-  ],
-  "medya": "videos/story_tekno2_sabah.mp4",
-  "ai_etiketi": false,
-  "durum": "taslak",
-  "yeniden": true
- },
- {
-  "id": "t2-dron",
-  "zaman": "2026-12-05T18:00:00+03:00",
-  "tur": "reel",
-  "aglar": [
-   "instagram",
-   "facebook"
-  ],
-  "medya": "videos/paydos_tekno2_dron_v1.mp4",
-  "kapak_ms": 45000,
-  "ai_etiketi": true,
-  "metin": "Şantiyede bir toprak yığını var. Kaç kamyon eder? 🚁\n\n📌 Klasik yöntemde ölçüm ekibi aletini kurar, yığının üstünde nokta nokta ölçer.\n📌 Dron sahanın üstünde şerit şerit uçar, yüzlerce fotoğraf çeker. Her fotoğraf bir öncekinin yaklaşık dörtte üçünü yeniden görür (%75 örtüşme).\n📌 Bilgisayar bu fotoğraflardan sahanın 3 boyutlu modelini çıkarır: fotogrametri.\n📌 Yere işaretler konur, yerini harita ekibi hassas cihazla ölçer; model bu noktalara oturtulur, hata santimetrelere iner.\n📌 Bir araştırmada 2.750 m³'lük çakıl yığınını dron yaklaşık %2,3, klasik yer ölçümü yaklaşık %2,9 sapmayla ölçtü.\n📌 30 Temmuz 2026'da yürürlüğe giren yeni talimatla dron pilotluğu lisansa bağlandı; görüş hattında ticari uçuş için P1 lisansı gerekiyor.\n\nYani dron ölçüm ekibini kaldırmıyor; ekibin gözünü havaya taşıyor.\n\nSen şantiyede dron gördün mü? Yorumlara yaz.\n\nKaynak: Kuzey Dakota Ulaştırma Bakanlığı İHA ölçüm rehberi; Ajayi ve ark., Quaestiones Geographicae (2021); Sivil Havacılık Genel Müdürlüğü, İnsansız Hava Aracı Sistemleri Talimatı (SHT-İHA).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#teknoloji #dron #harita #şantiye #ölçüm #paydosmuhabbeti",
-  "durum": "taslak",
-  "yeniden": true
- },
- {
-  "id": "t2-dron-aksam",
-  "zaman": "2026-12-05T18:15:00+03:00",
-  "tur": "story",
-  "aglar": [
-   "instagram",
-   "facebook"
-  ],
-  "medya": "videos/story_tekno2_aksam.mp4",
-  "ai_etiketi": true,
-  "durum": "taslak",
-  "yeniden": true
- },
- {
   "id": "s5-tunel-sabah",
   "zaman": "2026-12-06T10:30:00+03:00",
   "tur": "story",
