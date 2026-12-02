@@ -226,38 +226,38 @@
   "ai_etiketi": true
  },
  {
-  "id": "m1-garson-sabah",
+  "id": "s5-tunel-sabah",
   "zaman": "2026-12-03T10:30:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_sabah_v2.mp4",
+  "medya": "videos/story_sahada5_sabah.mp4",
   "ai_etiketi": false
  },
  {
-  "id": "m1-garson",
+  "id": "s5-tunel",
   "zaman": "2026-12-03T18:00:00+03:00",
   "tur": "reel",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/paydos_meslek1_garson_v2.mp4",
-  "kapak_ms": 14883,
+  "medya": "videos/paydos_sahada5_tunel_v2.mp4",
+  "kapak_ms": 1500,
   "ai_etiketi": true,
-  "metin": "Bu yılın ilk 8 ayında garson için 38.131 açık iş kayda geçti. Garsonluğun devletin tanıdığı bir belgesi de var: Servis Görevlisi, seviye 2'den başlıyor, en üstte Servis Yöneticisi var. Bütün garsonlara selam olsun.\n\nKaynak: İŞKUR Ağustos 2026 Aylık İstatistik Bülteni (Ocak-Ağustos 2026, ilk 10 meslek tablosu); MYK Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#garson #meslekler #servis #paydosmuhabbeti"
+  "metin": "Avrasya Tüneli, Boğaz'ın 106 metre altında. Onu açan makine ileri gitmek için kendi ördüğü duvara yaslanıyor.\n\nTünelcilere selam olsun.\n\nKaynak: Güney Avustralya Hükümeti T2D projesi bilgi notu; Türkiye Gazetesi; Habertürk; Şantiye dergisi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#avrasyatüneli #tünel #inşaat #paydosmuhabbeti"
  },
  {
-  "id": "m1-garson-aksam",
+  "id": "s5-tunel-aksam",
   "zaman": "2026-12-03T18:15:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_meslek1_aksam_v2.mp4",
+  "medya": "videos/story_sahada5_aksam.mp4",
   "ai_etiketi": true
  },
  {
@@ -296,38 +296,38 @@
   "ai_etiketi": false
  },
  {
-  "id": "s5-tunel-sabah",
+  "id": "m1-garson-sabah",
   "zaman": "2026-12-06T10:30:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_sahada5_sabah.mp4",
+  "medya": "videos/story_meslek1_sabah_v2.mp4",
   "ai_etiketi": false
  },
  {
-  "id": "s5-tunel",
+  "id": "m1-garson",
   "zaman": "2026-12-06T18:00:00+03:00",
   "tur": "reel",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/paydos_sahada5_tunel_v2.mp4",
-  "kapak_ms": 1500,
+  "medya": "videos/paydos_meslek1_garson_v2.mp4",
+  "kapak_ms": 14883,
   "ai_etiketi": true,
-  "metin": "Avrasya Tüneli, Boğaz'ın 106 metre altında. Onu açan makine ileri gitmek için kendi ördüğü duvara yaslanıyor.\n\nTünelcilere selam olsun.\n\nKaynak: Güney Avustralya Hükümeti T2D projesi bilgi notu; Türkiye Gazetesi; Habertürk; Şantiye dergisi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#avrasyatüneli #tünel #inşaat #paydosmuhabbeti"
+  "metin": "Bu yılın ilk 8 ayında garson için 38.131 açık iş kayda geçti. Garsonluğun devletin tanıdığı bir belgesi de var: Servis Görevlisi, seviye 2'den başlıyor, en üstte Servis Yöneticisi var. Bütün garsonlara selam olsun.\n\nKaynak: İŞKUR Ağustos 2026 Aylık İstatistik Bülteni (Ocak-Ağustos 2026, ilk 10 meslek tablosu); MYK Servis Görevlisi (Seviye 2-4) ve Servis Yöneticisi (Seviye 5) ulusal yeterlilikleri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#garson #meslekler #servis #paydosmuhabbeti"
  },
  {
-  "id": "s5-tunel-aksam",
+  "id": "m1-garson-aksam",
   "zaman": "2026-12-06T18:15:00+03:00",
   "tur": "story",
   "aglar": [
    "instagram",
    "facebook"
   ],
-  "medya": "videos/story_sahada5_aksam.mp4",
+  "medya": "videos/story_meslek1_aksam_v2.mp4",
   "ai_etiketi": true
  },
  {
