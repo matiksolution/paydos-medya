@@ -276,8 +276,12 @@
   "zaman": "2026-12-02T15:01:04.703167+00:00"
  },
  "b2-is-kazasi:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-02T15:01:06.365878+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122100295623568018"
+  },
+  "zaman": "2026-12-02T15:01:15.132416+00:00"
  }
 }
