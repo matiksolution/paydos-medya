@@ -15,3 +15,9 @@ Rakamlar: 32 milyon (rail, açık) 19K · Yıkım (Sahada) 9,1K · Uçak (Sahada
 - Tartışma sorusu ("yerini alacak mı?") ve soyut konu, somut bir sahneyle açılmazsa zayıf kalıyor.
 - Büyük, herkesi ilgilendiren bir rakam (32 milyon) kartlı videoyu bile taşıyabiliyor.
 - Bundan sonra: her videoda ilk saniyede somut sahne + soru, kapakta büyük yazı; kart videolar sahne ve yakın çekim düzenine çevrilecek.
+
+## Beğeni dersleri (2 Aralık 2026)
+Takipçi 448 (29 Kasım: 441). Reel beğenileri: Yıkım 68 · Uçak 35 · Robot 7 · Mikser 7 (1 günlük) · Büyük resim 5 · Ücret 3.
+- Meta jetonunda izlenme izni yok (instagram_manage_insights); izlenme, erişim ve izleme süresi okunamıyor. İzin eklenince kontrol bunları da yazar.
+- Tutan tek biçim hala Sahada "nasıl çalışır": somut makine ya da olay. Bilgi/hak videoları (ücret, büyük resim) en alttaydı.
+- Videolar 55-60 sn; izleme süresi okunamadığı için kısaltmanın etkisi henüz ölçülemedi.
