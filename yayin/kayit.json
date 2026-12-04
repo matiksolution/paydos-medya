@@ -388,8 +388,12 @@
   "zaman": "2026-12-04T07:31:36.468691+00:00"
  },
  "s6-maden-anma:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-04T07:31:38.214340+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2541149086374121"
+  },
+  "zaman": "2026-12-04T07:31:48.111204+00:00"
  }
 }
