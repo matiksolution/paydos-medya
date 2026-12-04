@@ -356,8 +356,12 @@
   "zaman": "2026-12-04T05:01:57.764822+00:00"
  },
  "s6-maden:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-04T05:01:59.347551+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122101884927568018"
+  },
+  "zaman": "2026-12-04T05:02:07.898871+00:00"
  }
 }
