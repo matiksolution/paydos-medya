@@ -1,0 +1,82 @@
+{
+ "zaman": "2026-12-05T06:37:40.447283+00:00",
+ "islem": "sina",
+ "secretler": {
+  "META_ADS_TOKEN": true,
+  "AD_ACCOUNT_ID": true,
+  "IG_USER_ID": true,
+  "FB_PAGE_ID": true
+ },
+ "jeton_kimin": {
+  "ok": true,
+  "veri": {
+   "id": "122109047271563416",
+   "name": "Paydos Ekip"
+  }
+ },
+ "izinler": [
+  "ads_management",
+  "ads_read",
+  "business_management",
+  "instagram_basic",
+  "instagram_manage_insights",
+  "pages_read_engagement",
+  "pages_show_list",
+  "public_profile",
+  "read_insights"
+ ],
+ "reklam_hesabi": {
+  "ok": true,
+  "ad": "Paydos Reklam",
+  "durum": 1,
+  "para_birimi": "TRY",
+  "saat_dilimi": "Asia/Istanbul",
+  "harcama_limiti_var": true
+ },
+ "instagram": {
+  "ok": true,
+  "veri": {
+   "id": "17841471155538663",
+   "followers_count": 447,
+   "media_count": 10,
+   "username": "paydosmuhabbeti"
+  }
+ },
+ "izlenme": {
+  "s1-yikim": {
+   "views": 8129,
+   "reach": 7461,
+   "saved": 12,
+   "shares": 11,
+   "total_interactions": 98
+  },
+  "s2-ucak": {
+   "views": 2928,
+   "reach": 2676,
+   "saved": 6,
+   "shares": 2,
+   "total_interactions": 45
+  },
+  "s5-tunel": {
+   "views": 1405,
+   "reach": 1288,
+   "saved": 3,
+   "shares": 2,
+   "total_interactions": 23
+  },
+  "s6-maden": {
+   "views": 1387,
+   "reach": 1314,
+   "saved": 1,
+   "shares": 0,
+   "total_interactions": 19
+  },
+  "s3-mikser": {
+   "views": 1709,
+   "reach": 1603,
+   "saved": 0,
+   "shares": 0,
+   "total_interactions": 7
+  }
+ }
+}
