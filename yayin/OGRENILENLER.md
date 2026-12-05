@@ -21,3 +21,9 @@ Takipçi 448 (29 Kasım: 441). Reel beğenileri: Yıkım 68 · Uçak 35 · Robot
 - Meta jetonunda izlenme izni yok (instagram_manage_insights); izlenme, erişim ve izleme süresi okunamıyor. İzin eklenince kontrol bunları da yazar.
 - Tutan tek biçim hala Sahada "nasıl çalışır": somut makine ya da olay. Bilgi/hak videoları (ücret, büyük resim) en alttaydı.
 - Videolar 55-60 sn; izleme süresi okunamadığı için kısaltmanın etkisi henüz ölçülemedi.
+
+## Beğeni dersleri (5 Aralık 2026)
+Takipçi 447. Reel beğenileri: Yıkım 69 · Uçak 36 · Tünel 18 (1,5 gün) · Maden 17 (1 gün) · Robot 7 · Mikser 7 · Büyük resim 5 · Ücret 3 · İş kazası 2.
+- Sahada "nasıl çalışır" yine önde; yeni kısa düzendeki tünel ve maden ilk günlerinde eski mikserin iki katından fazla beğeni aldı.
+- İş kazası (rakam/istatistik) en altta: istatistik ağırlıklı içerik tutmuyor.
+- Reklam başlıyor: 5 video x 250 TL/gün x 5 gün.
