@@ -1,0 +1,29 @@
+name: Paydos reklam
+on:
+  workflow_dispatch: {}
+  push:
+    paths: ["yayin/reklam_iste.txt"]
+permissions:
+  contents: write
+concurrency: yayin
+jobs:
+  reklam:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reklam islemi
+        env:
+          META_ADS_TOKEN: ${{ secrets.META_ADS_TOKEN }}
+          AD_ACCOUNT_ID: ${{ secrets.AD_ACCOUNT_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+        run: python yayin/reklam.py
+      - name: Sonucu sakla
+        run: |
+          git config user.name "paydos-robot"
+          git config user.email "robot@users.noreply.github.com"
+          git add yayin/reklam_sonuc.json
+          git diff --cached --quiet || (git commit -m "reklam sonucu" && git pull --rebase -q && git push)
