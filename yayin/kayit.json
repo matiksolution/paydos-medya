@@ -404,8 +404,12 @@
   "zaman": "2026-12-05T07:30:53.110991+00:00"
  },
  "s7-tuz-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-05T07:30:54.347091+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1721515346200475"
+  },
+  "zaman": "2026-12-05T07:31:04.044500+00:00"
  }
 }
