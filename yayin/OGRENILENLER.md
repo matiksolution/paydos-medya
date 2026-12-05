@@ -27,3 +27,9 @@ Takipçi 447. Reel beğenileri: Yıkım 69 · Uçak 36 · Tünel 18 (1,5 gün) �
 - Sahada "nasıl çalışır" yine önde; yeni kısa düzendeki tünel ve maden ilk günlerinde eski mikserin iki katından fazla beğeni aldı.
 - İş kazası (rakam/istatistik) en altta: istatistik ağırlıklı içerik tutmuyor.
 - Reklam başlıyor: 5 video x 250 TL/gün x 5 gün.
+
+## İzlenme dersleri (5 Aralık 2026, izlenme izni açıldı)
+İzlenme: Yıkım 8.129 · Uçak 2.928 · Mikser 1.709 · Tünel 1.405 · Maden 1.387 · Robot 555 · Büyük resim 202 · İş kazası 172 · Ücret 46.
+- 250 altında kalan üçü de rakam/hak/istatistik videosu. Bu biçim bırakıldı.
+- Sahada videoları da her yenisinde düşüyor (8,1K → 2,9K → 1,7K → 1,4K). Konu tek başına yetmiyor; ilk saniye ve kapak her videoda yeniden sınanacak.
+- Reklam 5 Aralık'ta açıldı: 5 reel x 175 TL/gün x 5 gün, hedef profil ziyareti.
