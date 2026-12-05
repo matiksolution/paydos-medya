@@ -331,6 +331,41 @@
   "ai_etiketi": true
  },
  {
+  "id": "s8-kopru-sabah",
+  "zaman": "2026-12-06T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada8_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s8-kopru",
+  "zaman": "2026-12-06T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada8_kopru_v1.mp4",
+  "kapak_ms": 28290,
+  "ai_etiketi": true,
+  "metin": "Çanakkale Köprüsü'nün ortasında 2 kilometreden uzun bir açıklık var, tek bir ayak yok. Yol, 318 metrelik kulelerden geçen ana halatlara asılı. Bu köprüde çalışanlara selam olsun.\n\nKaynak: TRT Haber, 1915 Çanakkale Köprüsü'nün özellikleri (17.03.2022).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#köprü #çanakkale #mühendislik #paydosmuhabbeti"
+ },
+ {
+  "id": "s8-kopru-aksam",
+  "zaman": "2026-12-06T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada8_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
   "id": "s4-elektrik-sabah",
   "zaman": "2026-12-08T10:30:00+03:00",
   "tur": "story",
@@ -363,6 +398,76 @@
    "facebook"
   ],
   "medya": "videos/story_sahada4_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s9-asansor-sabah",
+  "zaman": "2026-12-09T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada9_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s9-asansor",
+  "zaman": "2026-12-09T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada9_asansor_v1.mp4",
+  "kapak_ms": 2863,
+  "ai_etiketi": true,
+  "metin": "Asansörün halatı kopsa bile kabin düşmez: en az iki ayrı halat var, hepsi koparsa ayrı bir fren kabini durdurur. Asansör yılda en az bir kez kontrol edilir; etiket kırmızıysa binilmesine izin verilmez. Asansör ustalarına selam olsun.\n\nKaynak: Asansör Yönetmeliği (2014/33/AB), Resmi Gazete 29.06.2016, sayı 29757, Ek-I 1.3 ve 3.2; Asansör Periyodik Kontrol Yönetmeliği, Resmi Gazete 04.05.2018, sayı 30411, madde 8 ve 11.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#asansör #sahada #usta #paydosmuhabbeti"
+ },
+ {
+  "id": "s9-asansor-aksam",
+  "zaman": "2026-12-09T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada9_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s10-takograf-sabah",
+  "zaman": "2026-12-10T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada10_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s10-takograf",
+  "zaman": "2026-12-10T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada10_takograf_v1.mp4",
+  "kapak_ms": 8638,
+  "ai_etiketi": true,
+  "metin": "Tır şoförü 4,5 saat direksiyondan sonra en az 45 dakika mola vermek zorunda, bir günde toplam direksiyon süresi 9 saati geçemez. Bunu kabindeki takograf kaydeder. Gece gündüz yolda olan şoförlere selam olsun.\n\nKaynak: Karayolları Trafik Yönetmeliği, md. 98 (Araç Kullanma ve Dinlenme Sürelerine Uyma Mecburiyeti ve Denetleme Esasları).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#tır #şoför #takograf #paydosmuhabbeti"
+ },
+ {
+  "id": "s10-takograf-aksam",
+  "zaman": "2026-12-10T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada10_aksam.mp4",
   "ai_etiketi": true
  }
 ]
