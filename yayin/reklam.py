@@ -11,7 +11,7 @@ import json, os, re, datetime as dt, urllib.request, urllib.parse, urllib.error
 API = "https://graph.facebook.com/v25.0"
 KOK = os.path.dirname(os.path.abspath(__file__))
 SONUC = f"{KOK}/reklam_sonuc.json"
-GUNLUK_TL = 250
+GUNLUK_TL = 175   # sahibin 5 Aralık kararı: vergiler dahil toplam ~5.500 TL
 GUN = 5
 PLAN = ["s1-yikim", "s2-ucak", "s5-tunel", "s6-maden", "s3-mikser"]
 ONEK = "Paydos | "
@@ -65,6 +65,21 @@ def medya():
     return {i: k.get(f"{i}:instagram", {}).get("sonuc", {}).get("id") for i in PLAN}
 
 
+def tum_reeller():
+    k = json.load(open(f"{KOK}/kayit.json"))
+    t = json.load(open(f"{KOK}/takvim.json"))
+    return {p["id"]: k.get(f'{p["id"]}:instagram', {}).get("sonuc", {}).get("id") for p in t
+            if p.get("tur") == "reel" and k.get(f'{p["id"]}:instagram', {}).get("durum") == "yayinda"}
+
+
+def izlenme(s):
+    s["izlenme"] = {}
+    for ad, mid in tum_reeller().items():
+        if mid:
+            r = istek(f"{mid}/insights?metric=views,reach,total_interactions")
+            s["izlenme"][ad] = {x["name"]: x["values"][0]["value"] for x in r["veri"].get("data", [])} if r["ok"] else r
+
+
 def sina(s):
     s["jeton_kimin"] = istek("me?fields=id,name")
     izin = istek("me/permissions")
@@ -82,7 +97,7 @@ def sina(s):
         s["reklam_hesabi"] = h
     s["instagram"] = istek(f"{IG}?fields=username,followers_count,media_count")
     s["izlenme"] = {}
-    for ad, mid in medya().items():
+    for ad, mid in tum_reeller().items():
         if mid:
             r = istek(f"{mid}/insights?metric=views,reach,saved,shares,total_interactions")
             s["izlenme"][ad] = {x["name"]: x["values"][0]["value"] for x in r["veri"].get("data", [])} if r["ok"] else r
@@ -148,7 +163,7 @@ def durum_degistir(s, yeni):
         sonuc = []
         for st in (sets["veri"].get("data", []) if sets["ok"] else []):
             if yeni == "ACTIVE":
-                sonuc.append(istek(st["id"], {"end_time": bitis}))
+                sonuc.append(istek(st["id"], {"end_time": bitis, "daily_budget": GUNLUK_TL * 100}))
             for ad_ in istek(f"{st['id']}/ads?fields=id").get("veri", {}).get("data", []):
                 sonuc.append(istek(ad_["id"], {"status": yeni}))
             sonuc.append(istek(st["id"], {"status": yeni}))
@@ -175,6 +190,7 @@ if __name__ == "__main__":
             taslak(s)
         elif islem == "ac":
             durum_degistir(s, "ACTIVE")
+            izlenme(s)
         elif islem == "durdur":
             durum_degistir(s, "PAUSED")
         elif islem == "rapor":
