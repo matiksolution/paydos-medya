@@ -98,35 +98,43 @@ def taslak(s):
     s["kurulanlar"] = {}
     for ad, mid in medya().items():
         adi = ONEK + ad
-        if adi in var:
-            s["kurulanlar"][ad] = {"zaten_var": var[adi]["id"], "durum": var[adi]["status"]}
-            continue
         k = {}
-        c = istek(f"{ACT}/campaigns", {"name": adi, "objective": "OUTCOME_TRAFFIC", "status": "PAUSED",
-                                        "special_ad_categories": [], "is_adset_budget_sharing_enabled": False})
-        k["kampanya"] = c
-        if not c["ok"]:
-            s["kurulanlar"][ad] = k; continue
-        cid = c["veri"]["id"]
-        st = istek(f"{ACT}/adsets", {
-            "name": adi, "campaign_id": cid, "status": "PAUSED",
-            "daily_budget": GUNLUK_TL * 100, "billing_event": "IMPRESSIONS",
-            "optimization_goal": "VISIT_INSTAGRAM_PROFILE", "destination_type": "INSTAGRAM_PROFILE",
-            "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
-            "targeting": {"geo_locations": {"countries": ["TR"]}, "age_min": 18,
-                          "publisher_platforms": ["instagram"],
-                          "targeting_automation": {"advantage_audience": 1}}})
-        k["reklam_seti"] = st
-        if not st["ok"]:
-            s["kurulanlar"][ad] = k; continue
+        sid = None
+        if adi in var:                                  # yarım kalmış kurulum: eksik parçadan devam
+            cid = var[adi]["id"]
+            sets = istek(f"{cid}/adsets?fields=id").get("veri", {}).get("data", [])
+            if sets:
+                sid = sets[0]["id"]
+                if istek(f"{sid}/ads?fields=id").get("veri", {}).get("data"):
+                    s["kurulanlar"][ad] = {"zaten_var": cid, "durum": var[adi]["status"]}
+                    continue
+        else:
+            c = istek(f"{ACT}/campaigns", {"name": adi, "objective": "OUTCOME_TRAFFIC", "status": "PAUSED",
+                                            "special_ad_categories": [], "is_adset_budget_sharing_enabled": False})
+            k["kampanya"] = c
+            if not c["ok"]:
+                s["kurulanlar"][ad] = k; continue
+            cid = c["veri"]["id"]
+        if not sid:
+            st = istek(f"{ACT}/adsets", {
+                "name": adi, "campaign_id": cid, "status": "PAUSED",
+                "daily_budget": GUNLUK_TL * 100, "billing_event": "IMPRESSIONS",
+                "optimization_goal": "VISIT_INSTAGRAM_PROFILE", "destination_type": "INSTAGRAM_PROFILE",
+                "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+                "targeting": {"geo_locations": {"countries": ["TR"]}, "age_min": 18,
+                              "publisher_platforms": ["instagram"],
+                              "targeting_automation": {"advantage_audience": 1}}})
+            k["reklam_seti"] = st
+            if not st["ok"]:
+                s["kurulanlar"][ad] = k; continue
+            sid = st["veri"]["id"]
         cr = istek(f"{ACT}/adcreatives", {"name": adi, "object_id": PAGE, "instagram_user_id": IG,
                                          "source_instagram_media_id": mid})
         k["gorsel"] = cr
         if not cr["ok"]:
             s["kurulanlar"][ad] = k; continue
-        a = istek(f"{ACT}/ads", {"name": adi, "adset_id": st["veri"]["id"], "status": "PAUSED",
+        a = istek(f"{ACT}/ads", {"name": adi, "adset_id": sid, "status": "PAUSED",
                                  "creative": {"creative_id": cr["veri"]["id"]}})
-        k["reklam"] = a
         s["kurulanlar"][ad] = {"ok": a["ok"], "kampanya": cid, **({} if a["ok"] else {"hata": a})}
 
 
