@@ -1,20 +1,74 @@
 {
- "zaman": "2026-12-06T19:39:57.652464+00:00",
- "islem": "taslak",
+ "zaman": "2026-12-06T19:40:53.517979+00:00",
+ "islem": "ac",
  "hedef": [
   "s8-kopru"
  ],
- "gun": 5,
+ "gun": 3,
  "secretler": {
   "META_ADS_TOKEN": true,
   "AD_ACCOUNT_ID": true,
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
- "kurulanlar": {
+ "degisen": {
+  "Paydos | s8-kopru": true
+ },
+ "izlenme": {
+  "v2-buyuk-resim": {
+   "views": 478,
+   "reach": 407,
+   "total_interactions": 8
+  },
+  "s1-yikim": {
+   "views": 8540,
+   "reach": 7836,
+   "total_interactions": 105
+  },
+  "t1-robot": {
+   "views": 888,
+   "reach": 811,
+   "total_interactions": 9
+  },
+  "s2-ucak": {
+   "views": 3317,
+   "reach": 3057,
+   "total_interactions": 51
+  },
+  "h1-ucret": {
+   "views": 485,
+   "reach": 420,
+   "total_interactions": 9
+  },
+  "s3-mikser": {
+   "views": 2192,
+   "reach": 2025,
+   "total_interactions": 17
+  },
+  "b2-is-kazasi": {
+   "views": 695,
+   "reach": 621,
+   "total_interactions": 7
+  },
+  "s5-tunel": {
+   "views": 1995,
+   "reach": 1825,
+   "total_interactions": 38
+  },
+  "s6-maden": {
+   "views": 2058,
+   "reach": 1896,
+   "total_interactions": 31
+  },
+  "s7-tuz": {
+   "views": 2200,
+   "reach": 1975,
+   "total_interactions": 28
+  },
   "s8-kopru": {
-   "ok": true,
-   "kampanya": "120253397198520700"
+   "views": 313,
+   "reach": 249,
+   "total_interactions": 8
   }
  }
 }
