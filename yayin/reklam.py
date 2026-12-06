@@ -5,8 +5,9 @@
   ac     : taslakları GUN gün için yayına alır (yalnızca sahibin onayıyla istenir)
   durdur : hepsini duraklatır
   rapor  : reklam sonuçlarını okur; harcama yazılmaz, yalnızca maliyet sırası ve endeksi (ortalama = 100)
-Hedef: ilk kelimeden sonra içerik kimlikleri verilirse işlem yalnızca onlara uygulanır; "gun=N" ac için gün sayısı.
-  ör. "durdur s3-mikser"  |  "taslak s7-tuz"  |  "ac s7-tuz gun=3"
+Hedef: ilk kelimeden sonra içerik kimlikleri verilirse işlem yalnızca onlara uygulanır; "gun=N" ac için gün sayısı,
+"tl=N" taslak ve ac için günlük bütçe (verilmezse GUNLUK_TL).
+  ör. "durdur s3-mikser"  |  "taslak s7-tuz"  |  "ac s7-tuz gun=3"  |  "taslak s8-kopru tl=200"
 Sonuç: yayin/reklam_sonuc.json (kimlikler ve durumlar; bütçe ve hesap numarası yazılmaz)."""
 import json, os, re, datetime as dt, urllib.request, urllib.parse, urllib.error
 
@@ -114,7 +115,7 @@ def mevcut():
     return {c["name"]: c for c in r["veri"].get("data", [])} if r["ok"] else {}
 
 
-def taslak(s, hedef=None):
+def taslak(s, hedef=None, tl=GUNLUK_TL):
     var = mevcut()
     s["kurulanlar"] = {}
     for ad, mid in medya(hedef).items():
@@ -141,7 +142,7 @@ def taslak(s, hedef=None):
         if not sid:
             st = istek(f"{ACT}/adsets", {
                 "name": adi, "campaign_id": cid, "status": "PAUSED",
-                "daily_budget": GUNLUK_TL * 100, "billing_event": "IMPRESSIONS",
+                "daily_budget": tl * 100, "billing_event": "IMPRESSIONS",
                 "optimization_goal": "VISIT_INSTAGRAM_PROFILE", "destination_type": "INSTAGRAM_PROFILE",
                 "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
                 "targeting": {"geo_locations": {"countries": ["TR"]}, "age_min": 18,
@@ -161,7 +162,7 @@ def taslak(s, hedef=None):
         s["kurulanlar"][ad] = {"ok": a["ok"], "kampanya": cid, **({} if a["ok"] else {"hata": a})}
 
 
-def durum_degistir(s, yeni, hedef=None, gun=GUN):
+def durum_degistir(s, yeni, hedef=None, gun=GUN, tl=GUNLUK_TL):
     s["degisen"] = {}
     bitis = int((dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=gun)).timestamp())
     for adi, c in mevcut().items():
@@ -171,7 +172,7 @@ def durum_degistir(s, yeni, hedef=None, gun=GUN):
         sonuc = []
         for st in (sets["veri"].get("data", []) if sets["ok"] else []):
             if yeni == "ACTIVE":
-                sonuc.append(istek(st["id"], {"end_time": bitis, "daily_budget": GUNLUK_TL * 100}))
+                sonuc.append(istek(st["id"], {"end_time": bitis, "daily_budget": tl * 100}))
             for ad_ in istek(f"{st['id']}/ads?fields=id").get("veri", {}).get("data", []):
                 sonuc.append(istek(ad_["id"], {"status": yeni}))
             sonuc.append(istek(st["id"], {"status": yeni}))
@@ -218,15 +219,16 @@ if __name__ == "__main__":
     islem = kel[0].strip().lower()
     hedef = [w for w in kel[1:] if re.fullmatch(r"[a-z]+\d+-[a-z0-9-]+", w)]
     gun = next((int(w[4:]) for w in kel[1:] if re.fullmatch(r"gun=\d+", w)), GUN)
+    tl = next((int(w[3:]) for w in kel[1:] if re.fullmatch(r"tl=\d+", w)), GUNLUK_TL)
     s = {"zaman": dt.datetime.now(dt.timezone.utc).isoformat(), "islem": islem, "hedef": hedef, "gun": gun,
          "secretler": {"META_ADS_TOKEN": bool(T), "AD_ACCOUNT_ID": bool(HESAP), "IG_USER_ID": bool(IG), "FB_PAGE_ID": bool(PAGE)}}
     if T and HESAP:
         if islem == "sina":
             sina(s)
         elif islem == "taslak":
-            taslak(s, hedef)
+            taslak(s, hedef, tl)
         elif islem == "ac":
-            durum_degistir(s, "ACTIVE", hedef, gun)
+            durum_degistir(s, "ACTIVE", hedef, gun, tl)
             izlenme(s)
         elif islem == "durdur":
             durum_degistir(s, "PAUSED", hedef)
