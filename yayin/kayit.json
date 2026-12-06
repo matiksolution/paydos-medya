@@ -484,8 +484,12 @@
   "zaman": "2026-12-06T15:16:46.314717+00:00"
  },
  "s8-kopru-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-06T15:16:47.949537+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1829909518159102"
+  },
+  "zaman": "2026-12-06T15:16:57.739075+00:00"
  }
 }
