@@ -1,10 +1,12 @@
 """Paydos reklam aracı (Marketing API). Jetonu ve reklam hesabı numarasını asla yazdırmaz.
 İstek: yayin/reklam_iste.txt ilk satırı -> islem: sina | taslak | ac | durdur | rapor
   sina   : jeton, izinler, reklam hesabı ve reel izlenme verisini okur (hiçbir şey oluşturmaz)
-  taslak : PLAN'daki her reel için DURAKLATILMIŞ kampanya + reklam seti + reklam kurar (para harcamaz)
+  taslak : PLAN'daki (ya da adı verilen) her reel için DURAKLATILMIŞ kampanya + reklam seti + reklam kurar (para harcamaz)
   ac     : taslakları GUN gün için yayına alır (yalnızca sahibin onayıyla istenir)
   durdur : hepsini duraklatır
-  rapor  : reklam sonuçlarını okur
+  rapor  : reklam sonuçlarını okur; harcama yazılmaz, yalnızca maliyet sırası ve endeksi (ortalama = 100)
+Hedef: ilk kelimeden sonra içerik kimlikleri verilirse işlem yalnızca onlara uygulanır; "gun=N" ac için gün sayısı.
+  ör. "durdur s3-mikser"  |  "taslak s7-tuz"  |  "ac s7-tuz gun=3"
 Sonuç: yayin/reklam_sonuc.json (kimlikler ve durumlar; bütçe ve hesap numarası yazılmaz)."""
 import json, os, re, datetime as dt, urllib.request, urllib.parse, urllib.error
 
@@ -60,9 +62,13 @@ def istek(yol, veri=None, yontem=None):
             return {"ok": False, "hata": f"HTTP {e.code}"}
 
 
-def medya():
+def medya(hedef=None):
     k = json.load(open(f"{KOK}/kayit.json"))
-    return {i: k.get(f"{i}:instagram", {}).get("sonuc", {}).get("id") for i in PLAN}
+    return {i: k.get(f"{i}:instagram", {}).get("sonuc", {}).get("id") for i in (hedef or PLAN)}
+
+
+def secili(adi, hedef):
+    return adi.startswith(ONEK) and (not hedef or adi[len(ONEK):] in hedef)
 
 
 def tum_reeller():
@@ -108,10 +114,12 @@ def mevcut():
     return {c["name"]: c for c in r["veri"].get("data", [])} if r["ok"] else {}
 
 
-def taslak(s):
+def taslak(s, hedef=None):
     var = mevcut()
     s["kurulanlar"] = {}
-    for ad, mid in medya().items():
+    for ad, mid in medya(hedef).items():
+        if not mid:
+            s["kurulanlar"][ad] = {"ok": False, "hata": "reel yayinda degil"}; continue
         adi = ONEK + ad
         k = {}
         sid = None
@@ -153,11 +161,11 @@ def taslak(s):
         s["kurulanlar"][ad] = {"ok": a["ok"], "kampanya": cid, **({} if a["ok"] else {"hata": a})}
 
 
-def durum_degistir(s, yeni):
+def durum_degistir(s, yeni, hedef=None, gun=GUN):
     s["degisen"] = {}
-    bitis = int((dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=GUN)).timestamp())
+    bitis = int((dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=gun)).timestamp())
     for adi, c in mevcut().items():
-        if not adi.startswith(ONEK):
+        if not secili(adi, hedef):
             continue
         sets = istek(f"{c['id']}/adsets?fields=id")
         sonuc = []
@@ -171,28 +179,57 @@ def durum_degistir(s, yeni):
         s["degisen"][adi] = all(x["ok"] for x in sonuc) or [x for x in sonuc if not x["ok"]][:2]
 
 
+def _profil(actions):
+    """profil ziyareti / takip sayısı (eylem adları değişebildiği için içinde 'profile' ya da 'follow' geçenler)"""
+    z = t = 0
+    for a in actions or []:
+        n, v = a.get("action_type", ""), float(a.get("value", 0))
+        if "follow" in n:
+            t += v
+        elif "profile" in n:
+            z = max(z, v)
+    return z, t
+
+
 def rapor(s):
     s["sonuclar"] = {}
+    harcama = {}
     for adi, c in mevcut().items():
         if adi.startswith(ONEK):
-            r = istek(f"{c['id']}/insights?fields=impressions,reach,clicks,actions&date_preset=maximum")
-            s["sonuclar"][adi] = {"durum": c["status"], **(r["veri"].get("data", [{}]) or [{}])[0]} if r["ok"] else r
+            r = istek(f"{c['id']}/insights?fields=impressions,reach,frequency,clicks,spend,actions&date_preset=maximum")
+            if not r["ok"]:
+                s["sonuclar"][adi] = r; continue
+            v = (r["veri"].get("data", [{}]) or [{}])[0]
+            z, tk = _profil(v.get("actions"))
+            harcama[adi] = (float(v.get("spend", 0) or 0), z, int(v.get("clicks", 0) or 0))
+            s["sonuclar"][adi] = {"durum": c["status"], "gosterim": v.get("impressions"), "erisim": v.get("reach"),
+                                  "siklik": v.get("frequency"), "tiklama": v.get("clicks"), "profil_ziyareti": z,
+                                  "takip": tk, "eylemler": v.get("actions")}
+    # maliyet: harcama / profil ziyareti (yoksa tıklama); TL yazılmaz, ortalamaya göre endeks
+    m = {a: h / max(1, z or k) for a, (h, z, k) in harcama.items() if h > 0}
+    if m:
+        ort = sum(m.values()) / len(m)
+        for i, (a, x) in enumerate(sorted(m.items(), key=lambda kv: kv[1])):
+            s["sonuclar"][a].update({"maliyet_sirasi": i + 1, "maliyet_endeksi": round(x / ort * 100)})
 
 
 if __name__ == "__main__":
-    islem = (open(f"{KOK}/reklam_iste.txt").read().split() or ["sina"])[0].strip().lower()
-    s = {"zaman": dt.datetime.now(dt.timezone.utc).isoformat(), "islem": islem,
+    kel = open(f"{KOK}/reklam_iste.txt").read().split() or ["sina"]
+    islem = kel[0].strip().lower()
+    hedef = [w for w in kel[1:] if re.fullmatch(r"[a-z]+\d+-[a-z0-9-]+", w)]
+    gun = next((int(w[4:]) for w in kel[1:] if re.fullmatch(r"gun=\d+", w)), GUN)
+    s = {"zaman": dt.datetime.now(dt.timezone.utc).isoformat(), "islem": islem, "hedef": hedef, "gun": gun,
          "secretler": {"META_ADS_TOKEN": bool(T), "AD_ACCOUNT_ID": bool(HESAP), "IG_USER_ID": bool(IG), "FB_PAGE_ID": bool(PAGE)}}
     if T and HESAP:
         if islem == "sina":
             sina(s)
         elif islem == "taslak":
-            taslak(s)
+            taslak(s, hedef)
         elif islem == "ac":
-            durum_degistir(s, "ACTIVE")
+            durum_degistir(s, "ACTIVE", hedef, gun)
             izlenme(s)
         elif islem == "durdur":
-            durum_degistir(s, "PAUSED")
+            durum_degistir(s, "PAUSED", hedef)
         elif islem == "rapor":
             rapor(s)
     with open(SONUC, "w") as f:
