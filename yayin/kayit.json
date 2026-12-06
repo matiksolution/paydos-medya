@@ -468,8 +468,12 @@
   "zaman": "2026-12-06T15:00:55.790720+00:00"
  },
  "s8-kopru:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-06T15:00:57.513530+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122104752291568018"
+  },
+  "zaman": "2026-12-06T15:01:05.650780+00:00"
  }
 }
