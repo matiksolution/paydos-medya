@@ -1,1 +1,1 @@
-ac s7-tuz gun=3 tl=175 sahip onayi 6 Aralik, mikserin kalan parasi
+ac s7-tuz gun=3 tl=175 sahip onayi 6 Aralik, mikserin kalan parasi, ikinci deneme
