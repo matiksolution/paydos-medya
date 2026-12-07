@@ -1,1 +1,1 @@
-ac s8-kopru gun=3 tl=200 sahip onayi 6 Aralik
+rapor
