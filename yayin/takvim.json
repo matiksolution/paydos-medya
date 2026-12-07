@@ -366,6 +366,41 @@
   "ai_etiketi": true
  },
  {
+  "id": "s14-cay-sabah",
+  "zaman": "2026-12-07T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada14_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s14-cay",
+  "zaman": "2026-12-07T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada14_cay_v1.mp4",
+  "kapak_ms": 1442,
+  "metin": "Çayın çoğu Karadeniz'in yamaçlarından gelir: mayıstan ekime tomurcukla iki taze yaprak koparılır, fabrikada soldurulup kıvrılır, kararır ve fırında kurur. Kişi başına yılda üç kilodan fazla çayla dünyada birinciyiz. Her molada elimize aldığımız bardağı getiren çay üreticilerine ve fabrika işçilerine selam olsun.\n\nKaynak: ÇAYKUR, Tarım ve İşletme-Üretim ders notları (hasat, sürgün, üretim aşamaları, randıman); Tarım ve Orman Bakanlığı TEPGE, Çay Tarım Ürünleri Piyasaları Raporu, Temmuz 2025; Dünya Çay Komitesi 2018 raporu (NTV, 28.06.2019); TÜİK (Daily Sabah).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#çay #rize #nasılçalışır #paydosmuhabbeti",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s14-cay-aksam",
+  "zaman": "2026-12-07T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada14_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
   "id": "s4-elektrik-sabah",
   "zaman": "2026-12-08T10:30:00+03:00",
   "tur": "story",
