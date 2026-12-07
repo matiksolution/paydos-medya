@@ -1,8 +1,8 @@
 {
- "zaman": "2026-12-07T05:35:15.323040+00:00",
- "islem": "durdur",
+ "zaman": "2026-12-07T05:36:10.099009+00:00",
+ "islem": "taslak",
  "hedef": [
-  "s3-mikser"
+  "s7-tuz"
  ],
  "gun": 5,
  "secretler": {
@@ -11,7 +11,10 @@
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
- "degisen": {
-  "Paydos | s3-mikser": true
+ "kurulanlar": {
+  "s7-tuz": {
+   "ok": true,
+   "kampanya": "120253401521070700"
+  }
  }
 }
