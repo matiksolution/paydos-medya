@@ -33,3 +33,11 @@ Takipçi 447. Reel beğenileri: Yıkım 69 · Uçak 36 · Tünel 18 (1,5 gün) �
 - 250 altında kalan üçü de rakam/hak/istatistik videosu. Bu biçim bırakıldı.
 - Sahada videoları da her yenisinde düşüyor (8,1K → 2,9K → 1,7K → 1,4K). Konu tek başına yetmiyor; ilk saniye ve kapak her videoda yeniden sınanacak.
 - Reklam 5 Aralık'ta açıldı: 5 reel x 175 TL/gün x 5 gün, hedef profil ziyareti.
+
+## Haftalık analiz (7 Aralık 2026)
+Takipçi 578 (5 Aralık: 447, +131; reklam günleri). İzlenme: Yıkım 8.629 · Uçak 3.431 · Tuz 2.417 (2 gün) · Mikser 2.324 · Maden 2.258 · Tünel 2.160 · Robot 974 · İş kazası 848 · Ücret 612 · Köprü 548 (12 saat). Beğeni: Yıkım 74 · Uçak 38 · Maden 25 · Tünel 23 · Tuz 18 · Mikser 8.
+- Tuz reklamsız 2 günde 2,4 bin izlenmeyle haftanın en iyi yeni reel'i; 100 izlenmede 1,3 etkileşim. Gece işi + herkesin gördüğü somut şey tutuyor.
+- Reklamda (48 saat) en ucuz tıklama Yıkım ve Tünel; Uçak ve Mikser ortalamanın %10 üstünde. Mikser durduruldu, yerine Tuz açıldı.
+- Maden reklamı 48 saatte hiç gösterim almadı; reklam açılınca ilk gün gösterim kontrol edilecek.
+- Reklam raporu profil ziyaretini 0 okuyor; maliyet şimdilik tıklamaya göre. Takipçi artışı ayrıca izlenecek.
+
