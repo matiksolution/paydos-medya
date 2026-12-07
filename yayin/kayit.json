@@ -500,8 +500,12 @@
   "zaman": "2026-12-07T07:30:53.567602+00:00"
  },
  "s14-cay-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-07T07:30:55.781382+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2155984108611028"
+  },
+  "zaman": "2026-12-07T07:31:05.835676+00:00"
  }
 }
