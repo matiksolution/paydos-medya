@@ -1,11 +1,11 @@
 {
- "zaman": "2026-12-08T15:48:01.803725+00:00",
- "islem": "durdur",
+ "zaman": "2026-12-08T15:49:58.730777+00:00",
+ "islem": "ac",
  "hedef": [
-  "s7-tuz",
-  "s8-kopru"
+  "s1-yikim",
+  "s5-tunel"
  ],
- "gun": 5,
+ "gun": 2,
  "secretler": {
   "META_ADS_TOKEN": true,
   "AD_ACCOUNT_ID": true,
@@ -13,7 +13,86 @@
   "FB_PAGE_ID": true
  },
  "degisen": {
-  "Paydos | s7-tuz": true,
-  "Paydos | s8-kopru": true
+  "Paydos | s5-tunel": true,
+  "Paydos | s1-yikim": [
+   {
+    "ok": false,
+    "hata": {
+     "message": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds.",
+     "type": "OAuthException",
+     "code": 613,
+     "error_subcode": 4841018,
+     "error_user_title": null,
+     "error_user_msg": null
+    }
+   }
+  ]
+ },
+ "izlenme": {
+  "v2-buyuk-resim": {
+   "views": 756,
+   "reach": 667,
+   "total_interactions": 9
+  },
+  "s1-yikim": {
+   "views": 8911,
+   "reach": 8171,
+   "total_interactions": 106
+  },
+  "t1-robot": {
+   "views": 1259,
+   "reach": 1161,
+   "total_interactions": 11
+  },
+  "s2-ucak": {
+   "views": 3761,
+   "reach": 3468,
+   "total_interactions": 57
+  },
+  "h1-ucret": {
+   "views": 987,
+   "reach": 867,
+   "total_interactions": 22
+  },
+  "s3-mikser": {
+   "views": 2717,
+   "reach": 2474,
+   "total_interactions": 25
+  },
+  "b2-is-kazasi": {
+   "views": 1285,
+   "reach": 1169,
+   "total_interactions": 17
+  },
+  "s5-tunel": {
+   "views": 2650,
+   "reach": 2454,
+   "total_interactions": 57
+  },
+  "s6-maden": {
+   "views": 2813,
+   "reach": 2598,
+   "total_interactions": 53
+  },
+  "s7-tuz": {
+   "views": 3049,
+   "reach": 2723,
+   "total_interactions": 52
+  },
+  "s8-kopru": {
+   "views": 1253,
+   "reach": 1018,
+   "total_interactions": 34
+  },
+  "s14-cay": {
+   "views": 712,
+   "reach": 592,
+   "total_interactions": 16
+  },
+  "s4-elektrik": {
+   "views": 696,
+   "reach": 74,
+   "total_interactions": 14
+  }
  }
 }
