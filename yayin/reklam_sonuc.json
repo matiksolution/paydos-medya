@@ -1,74 +1,398 @@
 {
- "zaman": "2026-12-07T05:39:03.196532+00:00",
- "islem": "ac",
- "hedef": [
-  "s7-tuz"
- ],
- "gun": 3,
+ "zaman": "2026-12-08T15:35:00.434744+00:00",
+ "islem": "rapor",
+ "hedef": [],
+ "gun": 5,
  "secretler": {
   "META_ADS_TOKEN": true,
   "AD_ACCOUNT_ID": true,
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
- "degisen": {
-  "Paydos | s7-tuz": true
- },
- "izlenme": {
-  "v2-buyuk-resim": {
-   "views": 550,
-   "reach": 471,
-   "total_interactions": 8
+ "sonuclar": {
+  "Paydos | s7-tuz": {
+   "durum": "ACTIVE",
+   "gosterim": "3513",
+   "erisim": "3172",
+   "siklik": "1.107503",
+   "tiklama": "139",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "18"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "2"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "1273"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "30"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "1273"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "28"
+    },
+    {
+     "action_type": "post",
+     "value": "7"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "5"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "5"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "16"
+    },
+    {
+     "action_type": "video_view",
+     "value": "1243"
+    }
+   ],
+   "maliyet_sirasi": 6,
+   "maliyet_endeksi": 127
   },
-  "s1-yikim": {
-   "views": 8629,
-   "reach": 7918,
-   "total_interactions": 105
+  "Paydos | s8-kopru": {
+   "durum": "ACTIVE",
+   "gosterim": "5022",
+   "erisim": "4494",
+   "siklik": "1.11749",
+   "tiklama": "220",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "43"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "2"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "2535"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "52"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "2535"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "50"
+    },
+    {
+     "action_type": "post",
+     "value": "4"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "5"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "5"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "41"
+    },
+    {
+     "action_type": "video_view",
+     "value": "2483"
+    }
+   ],
+   "maliyet_sirasi": 5,
+   "maliyet_endeksi": 126
   },
-  "t1-robot": {
-   "views": 974,
-   "reach": 903,
-   "total_interactions": 9
+  "Paydos | s3-mikser": {
+   "durum": "PAUSED",
+   "gosterim": "5255",
+   "erisim": "4837",
+   "siklik": "1.086417",
+   "tiklama": "271",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "45"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "5"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "2690"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "61"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "2690"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "56"
+    },
+    {
+     "action_type": "post",
+     "value": "10"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "6"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "6"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "40"
+    },
+    {
+     "action_type": "video_view",
+     "value": "2629"
+    }
+   ],
+   "maliyet_sirasi": 3,
+   "maliyet_endeksi": 96
   },
-  "s2-ucak": {
-   "views": 3432,
-   "reach": 3170,
-   "total_interactions": 53
+  "Paydos | s6-maden": {
+   "durum": "ACTIVE",
+   "gosterim": null,
+   "erisim": null,
+   "siklik": null,
+   "tiklama": null,
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": null
   },
-  "h1-ucret": {
-   "views": 613,
-   "reach": 544,
-   "total_interactions": 13
+  "Paydos | s5-tunel": {
+   "durum": "ACTIVE",
+   "gosterim": "11495",
+   "erisim": "10532",
+   "siklik": "1.091436",
+   "tiklama": "605",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "123"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "8"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "6205"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "159"
+    },
+    {
+     "action_type": "comment",
+     "value": "1"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "6205"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "150"
+    },
+    {
+     "action_type": "post",
+     "value": "21"
+    },
+    {
+     "action_type": "onsite_conversion.post_unsave",
+     "value": "1"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "14"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_comment",
+     "value": "1"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "13"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "115"
+    },
+    {
+     "action_type": "video_view",
+     "value": "6046"
+    }
+   ],
+   "maliyet_sirasi": 2,
+   "maliyet_endeksi": 78
   },
-  "s3-mikser": {
-   "views": 2325,
-   "reach": 2147,
-   "total_interactions": 19
+  "Paydos | s2-ucak": {
+   "durum": "ACTIVE",
+   "gosterim": "8954",
+   "erisim": "8042",
+   "siklik": "1.113405",
+   "tiklama": "463",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "109"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "6"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "4823"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "146"
+    },
+    {
+     "action_type": "comment",
+     "value": "1"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "4823"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "140"
+    },
+    {
+     "action_type": "post",
+     "value": "18"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "18"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_comment",
+     "value": "1"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "18"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "103"
+    },
+    {
+     "action_type": "video_view",
+     "value": "4677"
+    }
+   ],
+   "maliyet_sirasi": 4,
+   "maliyet_endeksi": 103
   },
-  "b2-is-kazasi": {
-   "views": 849,
-   "reach": 770,
-   "total_interactions": 10
-  },
-  "s5-tunel": {
-   "views": 2161,
-   "reach": 1990,
-   "total_interactions": 42
-  },
-  "s6-maden": {
-   "views": 2259,
-   "reach": 2081,
-   "total_interactions": 35
-  },
-  "s7-tuz": {
-   "views": 2419,
-   "reach": 2166,
-   "total_interactions": 31
-  },
-  "s8-kopru": {
-   "views": 548,
-   "reach": 440,
-   "total_interactions": 10
+  "Paydos | s1-yikim": {
+   "durum": "ACTIVE",
+   "gosterim": "12655",
+   "erisim": "11694",
+   "siklik": "1.082179",
+   "tiklama": "681",
+   "profil_ziyareti": 0,
+   "takip": 0,
+   "eylemler": [
+    {
+     "action_type": "post_reaction",
+     "value": "127"
+    },
+    {
+     "action_type": "onsite_conversion.post_unlike",
+     "value": "10"
+    },
+    {
+     "action_type": "post_engagement",
+     "value": "7722"
+    },
+    {
+     "action_type": "post_interaction_gross",
+     "value": "165"
+    },
+    {
+     "action_type": "comment",
+     "value": "2"
+    },
+    {
+     "action_type": "page_engagement",
+     "value": "7722"
+    },
+    {
+     "action_type": "post_interaction_net",
+     "value": "154"
+    },
+    {
+     "action_type": "post",
+     "value": "21"
+    },
+    {
+     "action_type": "onsite_conversion.post_unsave",
+     "value": "1"
+    },
+    {
+     "action_type": "onsite_conversion.post_save",
+     "value": "15"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_comment",
+     "value": "2"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_save",
+     "value": "14"
+    },
+    {
+     "action_type": "onsite_conversion.post_net_like",
+     "value": "117"
+    },
+    {
+     "action_type": "video_view",
+     "value": "7557"
+    }
+   ],
+   "maliyet_sirasi": 1,
+   "maliyet_endeksi": 70
   }
  }
 }
