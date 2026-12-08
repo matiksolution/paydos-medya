@@ -564,8 +564,12 @@
   "zaman": "2026-12-08T15:01:08.903048+00:00"
  },
  "s4-elektrik:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-08T15:01:10.572036+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122107006713568018"
+  },
+  "zaman": "2026-12-08T15:01:21.410035+00:00"
  }
 }
