@@ -1,9 +1,8 @@
 {
- "zaman": "2026-12-08T15:49:58.730777+00:00",
+ "zaman": "2026-12-08T15:52:57.466004+00:00",
  "islem": "ac",
  "hedef": [
-  "s1-yikim",
-  "s5-tunel"
+  "s1-yikim"
  ],
  "gun": 2,
  "secretler": {
@@ -13,20 +12,7 @@
   "FB_PAGE_ID": true
  },
  "degisen": {
-  "Paydos | s5-tunel": true,
-  "Paydos | s1-yikim": [
-   {
-    "ok": false,
-    "hata": {
-     "message": "(#613) Calls to this API have exceeded the concurrent request rate limit of 1 calls per 30 seconds.",
-     "type": "OAuthException",
-     "code": 613,
-     "error_subcode": 4841018,
-     "error_user_title": null,
-     "error_user_msg": null
-    }
-   }
-  ]
+  "Paydos | s1-yikim": true
  },
  "izlenme": {
   "v2-buyuk-resim": {
@@ -70,28 +56,28 @@
    "total_interactions": 57
   },
   "s6-maden": {
-   "views": 2813,
+   "views": 2814,
    "reach": 2598,
    "total_interactions": 53
   },
   "s7-tuz": {
-   "views": 3049,
+   "views": 3050,
    "reach": 2723,
    "total_interactions": 52
   },
   "s8-kopru": {
-   "views": 1253,
+   "views": 1254,
    "reach": 1018,
    "total_interactions": 34
   },
   "s14-cay": {
-   "views": 712,
+   "views": 713,
    "reach": 592,
    "total_interactions": 16
   },
   "s4-elektrik": {
-   "views": 696,
-   "reach": 74,
+   "views": 761,
+   "reach": 324,
    "total_interactions": 14
   }
  }
