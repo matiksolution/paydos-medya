@@ -1,9 +1,8 @@
 {
- "zaman": "2026-12-08T18:33:45.161946+00:00",
- "islem": "durdur",
+ "zaman": "2026-12-08T18:35:02.913273+00:00",
+ "islem": "taslak",
  "hedef": [
-  "s6-maden",
-  "s2-ucak"
+  "s4-elektrik"
  ],
  "gun": 5,
  "secretler": {
@@ -12,8 +11,10 @@
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
- "degisen": {
-  "Paydos | s6-maden": true,
-  "Paydos | s2-ucak": true
+ "kurulanlar": {
+  "s4-elektrik": {
+   "ok": true,
+   "kampanya": "120253428994050700"
+  }
  }
 }
