@@ -576,6 +576,41 @@
   "ai_etiketi": true
  },
  {
+  "id": "s15-bulasik-sabah",
+  "zaman": "2026-12-13T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada15_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s15-bulasik",
+  "zaman": "2026-12-13T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada15_bulasik_v1.mp4",
+  "kapak_ms": 2029,
+  "metin": "Bulaşık makinesinin kolunu suyun kendisi döndürür: pompa sıcak suyu kollara basar, su deliklerden fışkırırken kolu çevirir. Su süzgeçten geçip tekrar kullanılır; sıcak suyla çalışan makinelerde son durulama en az 82 derece. Her restoranın, her otelin mutfağını ayakta tutan bulaşıkçılara ve makineleri tamir eden ustalara selam olsun.\n\nKaynak: HowStuffWorks, How Dishwashers Work; ABD Gıda Kodu (FDA Food Code) 4-501.112, sıcak suyla dezenfeksiyon sıcaklığı; Electrolux Professional giyotin tip bulaşık makinesi teknik bilgileri.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#bulaşıkçı #mutfak #nasılçalışır #paydosmuhabbeti",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s15-bulasik-aksam",
+  "zaman": "2026-12-13T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada15_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
   "id": "s13-vinc-sabah",
   "zaman": "2026-12-14T10:30:00+03:00",
   "tur": "story",
@@ -608,6 +643,41 @@
    "facebook"
   ],
   "medya": "videos/story_sahada13_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s17-pompa-sabah",
+  "zaman": "2026-12-16T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada17_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s17-pompa",
+  "zaman": "2026-12-16T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada17_pompa_v1.mp4",
+  "kapak_ms": 1537,
+  "metin": "Bunu bir takipçimiz sordu: beton 10. kata pompayla çıkar. Pompada iki piston sırayla çalışır, biri hazneden betonu çekerken öteki boruya iter; rekor Dubai'deki kulede, 606 metre. Pompanın başındaki operatörlere ve hortumu tutan betoncu ustalara selam olsun.\n\nKaynak: Putzmeister, beton pompası teknolojisi (S borulu valf, iki silindir) ve Burj Khalifa projesi; Pumps & Systems, Concrete Pumps Reach Record-Breaking Heights at Burj Khalifa.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#beton #inşaat #nasılçalışır #paydosmuhabbeti",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s17-pompa-aksam",
+  "zaman": "2026-12-16T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada17_aksam.mp4",
   "ai_etiketi": true
  }
 ]
