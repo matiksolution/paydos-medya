@@ -1,1 +1,1 @@
-ac s1-yikim s5-tunel gun=2 tl=270 sahip onayi 8 Aralik, tuz ve koprunun kalan parasi
+ac s1-yikim gun=2 tl=270 sahip onayi 8 Aralik, ikinci deneme
