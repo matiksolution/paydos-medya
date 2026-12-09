@@ -612,8 +612,12 @@
   "zaman": "2026-12-09T15:01:11.091814+00:00"
  },
  "s9-asansor:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-09T15:01:12.868024+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122108231259568018"
+  },
+  "zaman": "2026-12-09T15:01:23.800876+00:00"
  }
 }
