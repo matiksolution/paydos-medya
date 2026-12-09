@@ -1,84 +1,140 @@
 {
- "zaman": "2026-12-08T18:36:23.335200+00:00",
- "islem": "ac",
- "hedef": [
-  "s4-elektrik"
- ],
- "gun": 2,
+ "zaman": "2026-12-09T04:44:40.577343+00:00",
+ "islem": "sina",
+ "hedef": [],
+ "gun": 5,
  "secretler": {
   "META_ADS_TOKEN": true,
   "AD_ACCOUNT_ID": true,
   "IG_USER_ID": true,
   "FB_PAGE_ID": true
  },
- "degisen": {
-  "Paydos | s4-elektrik": true
+ "jeton_kimin": {
+  "ok": true,
+  "veri": {
+   "id": "122109047271563416",
+   "name": "Paydos Ekip"
+  }
+ },
+ "izinler": [
+  "ads_management",
+  "ads_read",
+  "business_management",
+  "instagram_basic",
+  "instagram_manage_insights",
+  "pages_read_engagement",
+  "pages_show_list",
+  "public_profile",
+  "read_insights"
+ ],
+ "reklam_hesabi": {
+  "ok": true,
+  "ad": "Paydos Reklam",
+  "durum": 1,
+  "para_birimi": "TRY",
+  "saat_dilimi": "Asia/Istanbul",
+  "harcama_limiti_var": true
+ },
+ "instagram": {
+  "ok": true,
+  "veri": {
+   "id": "17841471155538663",
+   "followers_count": 773,
+   "media_count": 14,
+   "username": "paydosmuhabbeti"
+  }
  },
  "izlenme": {
   "v2-buyuk-resim": {
-   "views": 780,
-   "reach": 682,
-   "total_interactions": 9
+   "views": 860,
+   "reach": 750,
+   "saved": 4,
+   "shares": 0,
+   "total_interactions": 10
   },
   "s1-yikim": {
-   "views": 8941,
-   "reach": 8199,
+   "views": 9028,
+   "reach": 8275,
+   "saved": 15,
+   "shares": 11,
    "total_interactions": 106
   },
   "t1-robot": {
-   "views": 1286,
-   "reach": 1178,
+   "views": 1374,
+   "reach": 1254,
+   "saved": 0,
+   "shares": 1,
    "total_interactions": 11
   },
   "s2-ucak": {
-   "views": 3796,
-   "reach": 3499,
+   "views": 3901,
+   "reach": 3607,
+   "saved": 11,
+   "shares": 5,
    "total_interactions": 57
   },
   "h1-ucret": {
-   "views": 1026,
-   "reach": 892,
-   "total_interactions": 22
+   "views": 1148,
+   "reach": 1003,
+   "saved": 11,
+   "shares": 15,
+   "total_interactions": 35
   },
   "s3-mikser": {
-   "views": 2756,
-   "reach": 2511,
-   "total_interactions": 26
+   "views": 2870,
+   "reach": 2630,
+   "saved": 12,
+   "shares": 0,
+   "total_interactions": 27
   },
   "b2-is-kazasi": {
-   "views": 1333,
-   "reach": 1200,
-   "total_interactions": 17
+   "views": 1446,
+   "reach": 1322,
+   "saved": 4,
+   "shares": 2,
+   "total_interactions": 18
   },
   "s5-tunel": {
-   "views": 2702,
-   "reach": 2501,
-   "total_interactions": 57
+   "views": 2831,
+   "reach": 2645,
+   "saved": 25,
+   "shares": 3,
+   "total_interactions": 58
   },
   "s6-maden": {
-   "views": 2889,
-   "reach": 2652,
-   "total_interactions": 55
+   "views": 3059,
+   "reach": 2844,
+   "saved": 14,
+   "shares": 1,
+   "total_interactions": 58
   },
   "s7-tuz": {
-   "views": 3132,
-   "reach": 2798,
-   "total_interactions": 53
+   "views": 3317,
+   "reach": 2980,
+   "saved": 19,
+   "shares": 3,
+   "total_interactions": 55
   },
   "s8-kopru": {
-   "views": 1355,
-   "reach": 1083,
-   "total_interactions": 36
+   "views": 1566,
+   "reach": 1292,
+   "saved": 21,
+   "shares": 0,
+   "total_interactions": 38
   },
   "s14-cay": {
-   "views": 825,
-   "reach": 662,
-   "total_interactions": 17
+   "views": 1049,
+   "reach": 864,
+   "saved": 4,
+   "shares": 4,
+   "total_interactions": 19
   },
   "s4-elektrik": {
-   "views": 6993,
-   "reach": 6091,
-   "total_interactions": 214
+   "views": 24645,
+   "reach": 22138,
+   "saved": 173,
+   "shares": 73,
+   "total_interactions": 763
   }
  }
 }
