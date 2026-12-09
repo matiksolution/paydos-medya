@@ -646,6 +646,41 @@
   "ai_etiketi": true
  },
  {
+  "id": "s16-depo-sabah",
+  "zaman": "2026-12-15T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada16_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s16-depo",
+  "zaman": "2026-12-15T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada16_depo_v1.mp4",
+  "kapak_ms": 5510,
+  "ai_etiketi": true,
+  "metin": "Dev e-ticaret depolarında işçi rafa gitmez, raf işçiye gelir: yerdeki robot rafın altına girer, 500 kilodan ağır yükü kaldırıp masaya getirir, yolunu yerdeki kodlardan bulur. Ürünü yine insan eli seçer; dünyanın en büyük e-ticaret şirketinin depolarında 1 milyon robot çalışıyor. Gece gündüz siparişi hazırlayan depo emekçilerine selam olsun.\n\nKaynak: Amazon Science, Hercules sürüş birimleri (yerdeki kodlu işaretler, alttaki kamera, 1.250 pound kaldırma); About Amazon ve GeekWire, 1 milyonuncu robot (Temmuz 2025); Wikipedia, Kiva Systems.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#depo #lojistik #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s16-depo-aksam",
+  "zaman": "2026-12-15T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada16_v2_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
   "id": "s17-pompa-sabah",
   "zaman": "2026-12-16T10:30:00+03:00",
   "tur": "story",
@@ -678,6 +713,41 @@
    "facebook"
   ],
   "medya": "videos/story_sahada17_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s18-ekmek-sabah",
+  "zaman": "2026-12-17T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada18_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s18-ekmek",
+  "zaman": "2026-12-17T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada18_ekmek_v1.mp4",
+  "kapak_ms": 3409,
+  "ai_etiketi": true,
+  "metin": "Ekmeği kabartan maya: hamurdaki şekeri yer, gaz çıkarır, gaz kabarcıkları hamuru balon gibi şişirir. Ekmeğin içindeki delikler o kabarcıklar; Türkiye'de yılda 9 milyon tonu aşkın ekmek pişiyor. Sen uyurken hamura başlayan fırıncılara selam olsun.\n\nKaynak: Sağlık Bakanlığı, Ulusal Beslenme Konseyi Ekmek Bilim Komisyonu Raporu (2025; Türk Gıda Kodeksi ekmek tanımı, TMO araştırmasında yıllık 9,2 milyon ton); TÜBİTAK Bilim Çocuk, maya ve hamurun kabarması; MEB MEGEP, Ekmek Çeşitleri Üretimi modülü.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#ekmek #fırın #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s18-ekmek-aksam",
+  "zaman": "2026-12-17T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada18_aksam.mp4",
   "ai_etiketi": true
  }
 ]
