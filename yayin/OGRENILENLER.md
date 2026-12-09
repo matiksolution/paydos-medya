@@ -41,3 +41,9 @@ Takipçi 578 (5 Aralık: 447, +131; reklam günleri). İzlenme: Yıkım 8.629 ·
 - Maden reklamı 48 saatte hiç gösterim almadı; reklam açılınca ilk gün gösterim kontrol edilecek.
 - Reklam raporu profil ziyaretini 0 okuyor; maliyet şimdilik tıklamaya göre. Takipçi artışı ayrıca izlenecek.
 
+
+## Elektrik / canlı bakım: en başarılı iş (9 Aralık 2026)
+Elektrik: ilk 3,5 saatte reklamsız 6.874 izlenme; 13 saatte 24.645 izlenme · 763 etkileşim · 173 kaydetme · 73 paylaşım (reklam 8 Aralık 21:36'da açıldı). İkinci sıradaki Yıkım 9.028 izlenme, 15 kaydetme, 11 paylaşım. Takipçi 773 (7 Aralık: 578).
+- Tutan şey: herkesin her gün gördüğü bir şeyin arkasındaki tehlikeli usta işi + imkansız gibi duran evet/hayır sorusu + "üç yol" diye sayarak ilerleme + en şaşırtıcısı sonda.
+- Kaydetme ve paylaşmayı izleyicinin kendi hayatına dönen güvenlik cümlesi getirdi ("Evde bile sigortayı kapatmadan elektriğe dokunma").
+- 73 sn uzunluk izlenmeyi düşürmedi; kısa videolar (25-35 sn) henüz bu seviyeye çıkmadı. Uzunluk kuralı sahibe soruldu.
