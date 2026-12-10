@@ -660,8 +660,12 @@
   "zaman": "2026-12-10T15:00:56.834513+00:00"
  },
  "s10-takograf:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-10T15:00:59.010592+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122109436797568018"
+  },
+  "zaman": "2026-12-10T15:01:11.467010+00:00"
  }
 }
