@@ -644,8 +644,12 @@
   "zaman": "2026-12-10T07:30:54.787887+00:00"
  },
  "s10-takograf-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-10T07:30:56.747694+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1928878124944117"
+  },
+  "zaman": "2026-12-10T07:31:09.304236+00:00"
  }
 }
