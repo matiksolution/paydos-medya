@@ -708,8 +708,12 @@
   "zaman": "2026-12-11T15:00:54.435559+00:00"
  },
  "s11-dogalgaz:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-11T15:00:56.640946+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122110318851568018"
+  },
+  "zaman": "2026-12-11T15:01:11.376114+00:00"
  }
 }
