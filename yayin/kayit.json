@@ -724,8 +724,12 @@
   "zaman": "2026-12-11T15:15:55.559353+00:00"
  },
  "s11-dogalgaz-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-11T15:15:57.181205+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2218607205739665"
+  },
+  "zaman": "2026-12-11T15:16:12.771407+00:00"
  }
 }
