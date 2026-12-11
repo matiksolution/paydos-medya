@@ -749,5 +749,180 @@
   ],
   "medya": "videos/story_sahada18_aksam.mp4",
   "ai_etiketi": true
+ },
+ {
+  "id": "s19-cam-sabah",
+  "zaman": "2026-12-18T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada19_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s19-cam",
+  "zaman": "2026-12-18T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada19_cam_v1.mp4",
+  "kapak_ms": 2410,
+  "ai_etiketi": true,
+  "metin": "Gökdelenin camını dışarıdan iple inen ustalar da siler. Kural üç şey ister: çalışma ipi, ayrı kancaya bağlı emniyet ipi ve iki ipe de ayrı bağlı tam vücut kemeri. Evde bile cam silerken pencereden sarkmayın; iple çalışan cephe ustalarına selam olsun.\n\nKaynak: İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği, Ek-II madde 4.4 (Resmi Gazete 25.04.2013, sayı 28628; 2022 değişikliği); HSE (İngiltere iş sağlığı ve güvenliği kurumu), cam temizliğinde özel erişim ekipmanı.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#gökdelen #iperişim #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s19-cam-aksam",
+  "zaman": "2026-12-18T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada19_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s20-ruzgar-sabah",
+  "zaman": "2026-12-19T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada20_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s20-ruzgar",
+  "zaman": "2026-12-19T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada20_ruzgar_v1.mp4",
+  "kapak_ms": 2257,
+  "ai_etiketi": true,
+  "metin": "Rüzgar türbininin tepesine usta çıkar: emniyet kemeriyle merdivenden tırmanır, kabinde parçaları kontrol edip yağlar, kanat onarılacaksa iple onarılacak yere iner. Türkiye'de rüzgar kurulu gücü 15 bin 500 megavatı aştı. Rüzgar türbini ustalarına selam olsun.\n\nKaynak: ABD Çalışma İstatistikleri Bürosu, Meslek Rehberi (Wind Turbine Technicians); Enerji ve Tabii Kaynaklar Bakanlığı açıklaması, ekim 2026 sonu 15.585 megavat (DHA, 01.12.2026).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#rüzgarenerjisi #türbin #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s20-ruzgar-aksam",
+  "zaman": "2026-12-19T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada20_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s21-makinist-sabah",
+  "zaman": "2026-12-20T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada21_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s21-makinist",
+  "zaman": "2026-12-20T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada21_makinist_v1.mp4",
+  "kapak_ms": 2643,
+  "ai_etiketi": true,
+  "metin": "Makinist uyuyakalırsa tren durur. Kabindeki sistem makinisti yoklar; cevap gelmezse önce uyarır, sonra treni kendisi frenler. Ama tren hemen durmaz, hemzemin geçitte trenle yarışma. Makinistlere selam olsun.\n\nKaynak: Ulaşım Emniyeti İnceleme Merkezi, Çetinkaya kaza raporu (2015); ABD Federal Demiryolu İdaresi, 49 CFR 229.140; Avrupa Demiryolu Ajansı, LOC&PAS TSI 4.2.9.3.1; MEB MEGEP Fren Dinamiği modülü; 2918 sayılı Karayolları Trafik Kanunu md. 76.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#tren #makinist #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s21-makinist-aksam",
+  "zaman": "2026-12-20T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada21_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s22-kilavuz-sabah",
+  "zaman": "2026-12-21T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada22_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s22-kilavuz",
+  "zaman": "2026-12-21T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada22_kilavuz_v1.mp4",
+  "kapak_ms": 2883,
+  "ai_etiketi": true,
+  "metin": "Boğaz'dan geçen gemilerin çoğuna kılavuz kaptan, gemi yürürken ip merdivenle biner. 2025'te İstanbul Boğazı'ndan 40 bin 172 gemi geçti, 24 bin 608'ine kılavuzluk yapıldı. Kılavuz kaptanlara selam olsun.\n\nKaynak: SOLAS Bölüm V Kural 23 (Uluslararası Denizcilik Örgütü); Ulaştırma ve Altyapı Bakanlığı, 2025 Türk Boğazları gemi geçiş istatistikleri (DHA); Kıyı Emniyeti Genel Müdürlüğü (İHA, 24.12.2019).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#istanbulboğazı #kılavuzkaptan #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s22-kilavuz-aksam",
+  "zaman": "2026-12-21T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada22_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s23-haritaci-sabah",
+  "zaman": "2026-12-22T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada23_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s23-haritaci",
+  "zaman": "2026-12-22T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada23_haritaci_v1.mp4",
+  "kapak_ms": 3200,
+  "ai_etiketi": true,
+  "metin": "Bunu bir takipçimiz sordu. Haritacı (sahada topograf da denir) uydu alıcısı, total station ve nivo ile ölçer; tapudaki arsa köşelerini araziye yeniden koymak da onun işidir, adı aplikasyon. Haritacılara selam olsun.\n\nKaynak: Tapu ve Kadastro Genel Müdürlüğü, TUSAGA-Aktif sistemi; Mesleki Yeterlilik Kurumu, Harita Kadastrocu Seviye 4 ulusal meslek standardı; MEB Harita Hesapları ders materyali.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#haritacı #topograf #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s23-haritaci-aksam",
+  "zaman": "2026-12-22T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada23_aksam.mp4",
+  "ai_etiketi": true
  }
 ]
