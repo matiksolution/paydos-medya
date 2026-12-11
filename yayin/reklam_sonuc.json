@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-09T04:44:40.577343+00:00",
+ "zaman": "2026-12-11T05:34:59.434316+00:00",
  "islem": "sina",
  "hedef": [],
  "gun": 5,
@@ -39,102 +39,116 @@
   "ok": true,
   "veri": {
    "id": "17841471155538663",
-   "followers_count": 773,
-   "media_count": 14,
+   "followers_count": 954,
+   "media_count": 16,
    "username": "paydosmuhabbeti"
   }
  },
  "izlenme": {
   "v2-buyuk-resim": {
-   "views": 860,
-   "reach": 750,
-   "saved": 4,
+   "views": 995,
+   "reach": 878,
+   "saved": 5,
    "shares": 0,
-   "total_interactions": 10
-  },
-  "s1-yikim": {
-   "views": 9028,
-   "reach": 8275,
-   "saved": 15,
-   "shares": 11,
-   "total_interactions": 106
-  },
-  "t1-robot": {
-   "views": 1374,
-   "reach": 1254,
-   "saved": 0,
-   "shares": 1,
    "total_interactions": 11
   },
+  "s1-yikim": {
+   "views": 9233,
+   "reach": 8458,
+   "saved": 16,
+   "shares": 11,
+   "total_interactions": 108
+  },
+  "t1-robot": {
+   "views": 1566,
+   "reach": 1420,
+   "saved": 1,
+   "shares": 1,
+   "total_interactions": 13
+  },
   "s2-ucak": {
-   "views": 3901,
-   "reach": 3607,
-   "saved": 11,
+   "views": 4138,
+   "reach": 3828,
+   "saved": 14,
    "shares": 5,
-   "total_interactions": 57
+   "total_interactions": 62
   },
   "h1-ucret": {
-   "views": 1148,
-   "reach": 1003,
-   "saved": 11,
-   "shares": 15,
-   "total_interactions": 35
+   "views": 1442,
+   "reach": 1232,
+   "saved": 14,
+   "shares": 18,
+   "total_interactions": 42
   },
   "s3-mikser": {
-   "views": 2870,
-   "reach": 2630,
-   "saved": 12,
+   "views": 3152,
+   "reach": 2937,
+   "saved": 13,
    "shares": 0,
-   "total_interactions": 27
+   "total_interactions": 29
   },
   "b2-is-kazasi": {
-   "views": 1446,
-   "reach": 1322,
-   "saved": 4,
+   "views": 1761,
+   "reach": 1612,
+   "saved": 7,
    "shares": 2,
-   "total_interactions": 18
+   "total_interactions": 24
   },
   "s5-tunel": {
-   "views": 2831,
-   "reach": 2645,
-   "saved": 25,
+   "views": 3185,
+   "reach": 2950,
+   "saved": 28,
    "shares": 3,
-   "total_interactions": 58
+   "total_interactions": 62
   },
   "s6-maden": {
-   "views": 3059,
-   "reach": 2844,
-   "saved": 14,
+   "views": 3468,
+   "reach": 3213,
+   "saved": 15,
    "shares": 1,
-   "total_interactions": 58
+   "total_interactions": 64
   },
   "s7-tuz": {
-   "views": 3317,
-   "reach": 2980,
-   "saved": 19,
+   "views": 3796,
+   "reach": 3397,
+   "saved": 21,
    "shares": 3,
-   "total_interactions": 55
+   "total_interactions": 63
   },
   "s8-kopru": {
-   "views": 1566,
-   "reach": 1292,
+   "views": 2139,
+   "reach": 1765,
    "saved": 21,
    "shares": 0,
-   "total_interactions": 38
+   "total_interactions": 46
   },
   "s14-cay": {
-   "views": 1049,
-   "reach": 864,
-   "saved": 4,
+   "views": 1642,
+   "reach": 1412,
+   "saved": 10,
    "shares": 4,
-   "total_interactions": 19
+   "total_interactions": 35
   },
   "s4-elektrik": {
-   "views": 24645,
-   "reach": 22138,
-   "saved": 173,
-   "shares": 73,
-   "total_interactions": 763
+   "views": 52936,
+   "reach": 48172,
+   "saved": 324,
+   "shares": 151,
+   "total_interactions": 1447
+  },
+  "s9-asansor": {
+   "views": 2142,
+   "reach": 1929,
+   "saved": 3,
+   "shares": 15,
+   "total_interactions": 36
+  },
+  "s10-takograf": {
+   "views": 2017,
+   "reach": 1684,
+   "saved": 3,
+   "shares": 1,
+   "total_interactions": 39
   }
  }
 }
