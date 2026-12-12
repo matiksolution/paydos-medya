@@ -1,39 +1,25 @@
 {
- "silinen": {
-  "2271797863685865": {
-   "ok": true,
-   "veri": {
-    "success": true
-   }
-  }
- },
  "ig_stories": {
   "ok": true,
   "veri": {
    "data": [
     {
-     "id": "17982334155131380",
+     "id": "18084436559392363",
      "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4039037369937655751",
-     "timestamp": "2026-11-26T16:33:48+0000"
+     "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4050594644068023694",
+     "timestamp": "2026-12-12T15:15:59+0000"
     },
     {
-     "id": "18441466189199767",
+     "id": "18122324090050036",
      "media_type": "VIDEO",
-     "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4039037275885930501",
-     "timestamp": "2026-11-26T16:33:28+0000"
-    },
-    {
-     "id": "18167204398507702",
-     "media_type": "IMAGE",
-     "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4038778664619180837",
-     "timestamp": "2026-11-26T07:59:23+0000"
+     "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4050360921238033112",
+     "timestamp": "2026-12-12T07:31:41+0000"
     }
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVDNGN3lrMXZA1RTRwUHVma0hsRE9MdDU2T25sbjR5M0FGU2htN3RRVTRJdXRnNFUtdlJEZAkVpV0h3M2Q0TmJQTlgyNHhpSVBtR1V1cnNOTmtFWk5hQkNB",
-     "after": "QVFIVDE1cjBvdjJVN0tCRFppeU5QWDNMaEdFSUxqVnpNcWg3eFNRa0JpUmtFYlUweTF1eGNrcFpUajFNNVMxNTFjSHBrb05tQkUtQjlnSTlLVlQtZAFllYkVn"
+     "before": "QVFIVDNqbTMtaldtaHJabndlc3ItT2RRV1NiRVpCYTdrWDEtaWZANNUdEQzdlV2trRzV2dm9zLUN1T1dtaDk0VEczc3Y1X1ZAGUE9WdlJMcmUzLWoyZAVZAUcUxn",
+     "after": "QVFIVGZAtYXFfUWlEdmRlX0dvdy1CV1k3MzZAmVVpJdldObUlkN2VPbVRSdm9ETFBtVFFDbHBJa2ZAwc2tiZA08wNHVmbHlsZA25vV2IyUWQzUXJNLXpKTHpOQktR"
     }
    }
   }
@@ -43,29 +29,60 @@
   "veri": {
    "data": [
     {
-     "id": "17997118065071371",
+     "id": "18122528129150604",
      "media_product_type": "REELS",
-     "permalink": "https://www.instagram.com/reel/DgNin7UqYOV/",
-     "timestamp": "2026-11-26T16:32:48+0000"
+     "permalink": "https://www.instagram.com/reel/Dg2k2MdvNAs/",
+     "timestamp": "2026-12-12T15:00:58+0000"
     },
     {
-     "id": "17931760563185796",
+     "id": "18003764885817803",
      "media_product_type": "REELS",
-     "permalink": "https://www.instagram.com/reel/DgLPERxiU_V/",
-     "timestamp": "2026-11-25T19:03:25+0000"
+     "permalink": "https://www.instagram.com/reel/Dg0ADR0Mqju/",
+     "timestamp": "2026-12-11T15:00:47+0000"
     },
     {
-     "id": "17920482792263826",
+     "id": "17939017743146800",
      "media_product_type": "REELS",
-     "permalink": "https://www.instagram.com/reel/DgJGIDwh_mB/",
-     "timestamp": "2026-11-24T23:06:30+0000"
+     "permalink": "https://www.instagram.com/reel/DgxbQr1iw3T/",
+     "timestamp": "2026-12-10T15:00:48+0000"
+    },
+    {
+     "id": "18403473265167580",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/Dgu2d4BtdBp/",
+     "timestamp": "2026-12-09T15:01:01+0000"
+    },
+    {
+     "id": "18131038678922759",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/DgsRqpkBblz/",
+     "timestamp": "2026-12-08T15:00:59+0000"
+    },
+    {
+     "id": "18124374761054104",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/Dgps39UiLT9/",
+     "timestamp": "2026-12-07T15:00:46+0000"
+    },
+    {
+     "id": "17875959162641315",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/DgnIE5TMVcM/",
+     "timestamp": "2026-12-06T15:00:47+0000"
+    },
+    {
+     "id": "17951577387074693",
+     "media_product_type": "REELS",
+     "permalink": "https://www.instagram.com/reel/DgkjX3bR1Nf/",
+     "timestamp": "2026-12-05T15:01:51+0000"
     }
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVHZArLWxBaFRERmpqU080cnF5aFluVWdmUWxFbjk5TmVEOXdiazFFelVkSTJweVdMckJQYVNSSWtfd1hpQUlPRzcwcjR1LVdWMUhFSE5NeTdxaXQ5dnVB",
-     "after": "QVFIVFZAFWjkyd1pxT3FGaWVnTEVCbGRWckZAYNF9EaTBwUDZADb0htaVBxU2VVOWlMOGhzWkJwUXg4aWsxbVppaXVXRVFqUEdnZAnFiQnh4VWVpSjgxdFVUOWhR"
-    }
+     "before": "QVFIVHZAZAbC1oNTYwZADQzV0x0YXVqSDJCY0hpdGliRlZAEd1VFOHBHSnlwLTdPbE5JZAG8wTU1aSmdhakFhdmVOY1pJOUV5YVRxQkxCWS0tTUVRSWUza3pOQ0J3",
+     "after": "QVFIVERTbzBwRmxjRXpDQjg3RGIwb1Y4V3FjRFo2Vk9vejF2YzF0NTc1bmYyYmQta2lqWHJzTmo1V25uSl9GM1pBY3NxbHFLX0drR0VZAN2p1b3BvZAE5BeGZA3"
+    },
+    "next": "https://graph.facebook.com/v27.0/17841471155538663/media?fields=id,timestamp,media_product_type,permalink&limit=8&access_token=EAAOl4zbW6iUBTKZCijDZBGhK4ayLZC4SdhLW6acNxUfOiMsnil96PitZCSWsbRNsByw7BWpIfxr3QIZBRjxgHx5G1L6GZBuUFU3U5DibjGFCypYpWToZC0SItvhCSj0Hrx7pAez9BKtlzgNC94Rdd7hJMmw7MAzEXG76t4iI0byIv5q1SMfVVOU6mV1vHoYgZAf9ZAnkKMwbp&after=QVFIVERTbzBwRmxjRXpDQjg3RGIwb1Y4V3FjRFo2Vk9vejF2YzF0NTc1bmYyYmQta2lqWHJzTmo1V25uSl9GM1pBY3NxbHFLX0drR0VZAN2p1b3BvZAE5BeGZA3"
    }
   }
  },
@@ -74,26 +91,42 @@
   "veri": {
    "data": [
     {
-     "id": "1539365761369482",
-     "created_time": "2026-11-26T16:32:55+0000",
-     "description": "Bu makine, üstünde durduğu binayı yıkarak aşağı iniyor.\n\nÖnce vinçle çatıya çıkarılıyor. Sonra kendi altındaki betonu kırıyor; molozun bir kısmından rampa yapıp bir alt kata iniyor. Sahadaki adı: tıraşlama.\n\nNeden bu zahmet? Büyük makine yan binalara zarar verebilir. Küçük makine yukarıdan aşağı, kat kat iner.\n\n📌 Küçükçekmece'deki 6 katlı binada 2 kat 2 günde indi. (Yeni Akit, 9 Kasım 2019)\n📌 Vancouver'daki 38 katlı otel kulesinde yaklaşık 3 günde bir kat. (For Construction Pros)\n📌 İzmir Balçova'da bir mini ekskavatör, operatörüyle birlikte 3. kattan sokağa düştü; operatörün durumu iyi. (Cumhuriyet, 8 Ocak 2023)\n📌 Her yıkım için yıkım ruhsatı ve yıkım planı gerekir. (Binaların Yıkılması Hakkında Yönetmelik, Resmî Gazete 13.10.2021)\n\nSen hangi işin perde arkasını merak ediyorsun? Yorumlara yaz, sıradaki bölüm o olsun.\n\n#sahadanasılçalışır #yıkım #inşaat #şantiye #işmakinesi #operatör #paydosmuhabbeti"
+     "id": "1476720463899309",
+     "created_time": "2026-12-12T15:01:07+0000",
+     "description": "Yürüyen merdivenin basamakları kaybolmaz: zincire bağlıdır, altta ters dönüp geri gelir. Her basamağın iki çift tekerleği iki ayrı rayda gider; uçlarda raylar düzleşince basamaklar da düzleşir. Her gün bizi taşıyan yürüyen merdivenlerin bakım ustalarına selam olsun.\n\nKaynak: HowStuffWorks, How Escalators Work; KONE, Yürüyen Merdiven Planlama Kılavuzu (hız ve durdurma düğmesi).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#yürüyenmerdiven #nasılçalışır #sahada #paydosmuhabbeti"
     },
     {
-     "id": "1159901339922833",
-     "created_time": "2026-11-25T19:03:32+0000",
-     "description": "Türkiye'de iş hayatına büyük resimden bakalım 👇\n\n• Çalışan ya da iş arayan: 35.304.000 kişi\n• Çalışan: 32.434.000\n• İş arayıp bulamayan: 2.870.000 → işsizlik %8,1\n• Çalışanların %60,3'ü hizmette, %19,3'ü sanayide, %13,6'sı tarımda, %6,8'i inşaatta\n• Kayıt dışı (sigortasız) çalışan: %24,4, yani yaklaşık her 4 kişiden 1'i. En çok tarımda, sonra inşaatta.\n\nDoğru bilgiye nereden ulaşırsın? Bir sonraki videoda.\n\nRakam bizden, yorum senden.\n\nKaynak: TÜİK İşgücü İstatistikleri, 2026 3. çeyrek (18 Kasım 2026). Kayıt dışı oranı: TÜİK verisi / TEPAV, 2026 2. çeyrek.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işhayatı #işsizlik #kayıtdışı #sigorta #paydosmuhabbeti"
+     "id": "1355712906626497",
+     "created_time": "2026-12-11T15:00:58+0000",
+     "description": "Doğal gazın bir kısmı Karadeniz'in altındaki 930 kilometrelik borulardan gelir. Şehrin girişinde basıncı düşürülür ve kokusu verilir; mahallede ve binanın önündeki kutuda basınç yeniden ayarlanır. Bu yolu gece gündüz bekleyen doğal gaz ekiplerine selam olsun.\n\nKaynak: BOTAŞ, TürkAkım boru hattı (deniz bölümü yaklaşık 930 km); NTV, TürkAkım projesinde tarihi gün; Doğal Gaz Piyasası Dağıtım ve Müşteri Hizmetleri Yönetmeliği (EPDK), md. 4; GAZBİR, Doğal Gaz Acil 187.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#doğalgaz #türkakım #sahada #paydosmuhabbeti"
     },
     {
-     "id": "1537622125027668",
-     "created_time": "2026-11-24T23:05:21+0000",
-     "description": "Her sabah 32 milyon kişi işe gidiyor. Kimi şantiyede, kimi atölyede, kimi ofiste, kimi mutfakta.\n\nBiz Paydos. Mesai bitince iş hayatını sade bir dille, rakamlarla konuşuyoruz:\n• Çalışan hakları\n• Meslekler ve meslek okulları\n• İşi kolaylaştıran teknoloji\n• Gençlere iş tavsiyeleri\n• Hepimizin bildiği iş hayatı halleri\n\nMesleği olan kaybetmez. Doğru bilgi, kaynağıyla.\nHer akşam, paydos saatinde buradayız.\n\nRakam bizden, yorum senden.\n\nKaynak: TÜİK İşgücü İstatistikleri, 2026 3. çeyrek (istihdam 32.434.000).\nSeslendirme ve müzik yapay zekâ ile üretilmiştir.\n\n#paydosmuhabbeti #işhayatı #meslek #çalışanhakları"
+     "id": "1642596500251909",
+     "created_time": "2026-12-10T15:01:00+0000",
+     "description": "Tır şoförü 4,5 saat direksiyondan sonra en az 45 dakika mola vermek zorunda, bir günde toplam direksiyon süresi 9 saati geçemez. Bunu kabindeki takograf kaydeder. Gece gündüz yolda olan şoförlere selam olsun.\n\nKaynak: Karayolları Trafik Yönetmeliği, md. 98 (Araç Kullanma ve Dinlenme Sürelerine Uyma Mecburiyeti ve Denetleme Esasları).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#tır #şoför #takograf #paydosmuhabbeti"
+    },
+    {
+     "id": "1872386553758813",
+     "created_time": "2026-12-09T15:01:14+0000",
+     "description": "Asansörün halatı kopsa bile kabin düşmez: en az iki ayrı halat var, hepsi koparsa ayrı bir fren kabini durdurur. Asansör yılda en az bir kez kontrol edilir; etiket kırmızıysa binilmesine izin verilmez. Asansör ustalarına selam olsun.\n\nKaynak: Asansör Yönetmeliği (2014/33/AB), Resmi Gazete 29.06.2016, sayı 29757, Ek-I 1.3 ve 3.2; Asansör Periyodik Kontrol Yönetmeliği, Resmi Gazete 04.05.2018, sayı 30411, madde 8 ve 11.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#asansör #sahada #usta #paydosmuhabbeti"
+    },
+    {
+     "id": "4747511645395703",
+     "created_time": "2026-12-08T15:01:12+0000",
+     "description": "Elektriği kesmeden hatta çalışılır mı? Çalışılır, adı canlı bakım. Bu iş eğitimli ve yetkili ekiplerin işi.\n\nHat ustalarına selam olsun.\n\nKaynak: OSHA 1910.269 rehberi; Elektrik Mühendisleri Odası yayınları; TEİAŞ açıklaması (Posta, 30 Ağustos 2014).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#canlıbakım #elektrik #işgüvenliği #paydosmuhabbeti"
+    },
+    {
+     "id": "4450964818497572",
+     "created_time": "2026-12-07T15:00:58+0000",
+     "description": "Çayın çoğu Karadeniz'in yamaçlarından gelir: mayıstan ekime tomurcukla iki taze yaprak koparılır, fabrikada soldurulup kıvrılır, kararır ve fırında kurur. Kişi başına yılda üç kilodan fazla çayla dünyada birinciyiz. Her molada elimize aldığımız bardağı getiren çay üreticilerine ve fabrika işçilerine selam olsun.\n\nKaynak: ÇAYKUR, Tarım ve İşletme-Üretim ders notları (hasat, sürgün, üretim aşamaları, randıman); Tarım ve Orman Bakanlığı TEPGE, Çay Tarım Ürünleri Piyasaları Raporu, Temmuz 2025; Dünya Çay Komitesi 2018 raporu (NTV, 28.06.2019); TÜİK (Daily Sabah).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#çay #rize #nasılçalışır #paydosmuhabbeti"
     }
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVFJnX3h6MXktOFc3aGhHMEc4U0txLTh0WjItdGN2UTNjck44RElTRnY1UF9jZADhPRGItaWdHbnVxUFEta3Q0Q3NhR3hWWlBzNnpBWnNweFJHbmxNcnNn",
-     "after": "QVFIVHdGVzVfMjZAHVk5wX0hGN1dycHJrd0hLdTBPa3Nsc0UzOWcwTEI3NGdVR21nVjU4NEdXLTVQQjZAPQmJuTUN2d2ZAPeVdmSHV6UHlDWVVQYmZAJaWNKU1d3"
-    }
+     "before": "QVFIVE9xRTNyS0RlQjYtMnN2aFV5eExSTGZAzSlhlUlUwN0hXUmVWeGxxTG9ZANmZAEMFlJMm1fbkxMdFVOV19DemdtV2pKQkk1SHZAoNV9RWkZArU1BnYTNxTGl3",
+     "after": "QVFIVHdxelhEckR4bzg4WHJHNTVmRTNTNUNidFNsdm9ydlNHOWFZAWXRrb1hOTkJwWkdLeHp2ZA3hULUhNQzBrTUVFVWw4QWNNZA3FDenhZAZAFJWa2xTamtnUnBn"
+    },
+    "next": "https://graph.facebook.com/v27.0/1521619734359554/video_reels?fields=id,created_time,description&limit=6&access_token=EAAOl4zbW6iUBTKZCijDZBGhK4ayLZC4SdhLW6acNxUfOiMsnil96PitZCSWsbRNsByw7BWpIfxr3QIZBRjxgHx5G1L6GZBuUFU3U5DibjGFCypYpWToZC0SItvhCSj0Hrx7pAez9BKtlzgNC94Rdd7hJMmw7MAzEXG76t4iI0byIv5q1SMfVVOU6mV1vHoYgZAf9ZAnkKMwbp&after=QVFIVHdxelhEckR4bzg4WHJHNTVmRTNTNUNidFNsdm9ydlNHOWFZAWXRrb1hOTkJwWkdLeHp2ZA3hULUhNQzBrTUVFVWw4QWNNZA3FDenhZAZAFJWa2xTamtnUnBn"
    }
   }
  },
@@ -102,26 +135,26 @@
   "veri": {
    "data": [
     {
-     "post_id": "3101778663487227",
+     "post_id": "1099924679734505",
      "status": "published",
-     "creation_time": "1795710820",
+     "creation_time": "1797088576",
      "media_type": "video",
-     "url": "https://facebook.com/stories/122094681237568018/UzpfSVNDOjMxMDE3Nzg2NzAxNTM4OTM=/?view_single=1",
-     "media_id": "1675303377482713"
+     "url": "https://facebook.com/stories/122094681237568018/UzpfSVNDOjEwOTk5MjQ2ODMwNjc4Mzg=/?view_single=1",
+     "media_id": "1627979971990440"
     },
     {
-     "post_id": "4087927671502063",
+     "post_id": "1199918382978748",
      "status": "published",
-     "creation_time": "1795679972",
-     "media_type": "photo",
-     "url": "https://facebook.com/stories/122094681237568018/UzpfSVNDOjQwODc5Mjc2NzgxNjg3Mjk=/?view_single=1",
-     "media_id": "122095595631568018"
+     "creation_time": "1797060715",
+     "media_type": "video",
+     "url": "https://facebook.com/stories/122094681237568018/UzpfSVNDOjExOTk5MTgzOTI5Nzg3NDc=/?view_single=1",
+     "media_id": "2255057695424581"
     }
    ],
    "paging": {
     "cursors": {
-     "before": "QVFIVDRad0hXLWIydFJYSzdzMDdPR2QtQ2pXb1F1Rkx1VkJjUDhUVGVXaWcyNEZAxbmM2SVFDQ19zVWd2U3BKaHRJUk1DOTdUZA2J6LWFiYTFmQnh6c1BUVU53",
-     "after": "QVFIVGRrcVNkSEFqbk1BSlYxdEIwcVBtQW9FTEU1RXhONkFCb3pHcmF0dWhJMmNQMXNOcnJ3LVZASeFZAtUTJobWRybTRFQlRlZAEhONmNuUEFkcks3UzFVRmd3"
+     "before": "QVFIVElWd3BYc0lKWUJCU0VuSFNQUi1qaUV1ZAnVuRlp5cjFHY0JCZAzVLVlpsN1kxSUtsSVVqRDQzclRWNkdvUVlOWWxjZA1dtRjBjS2JaV0V4WVk0ZAUxVVmdB",
+     "after": "QVFIVHowZAkpFQXI3aE1XZADJob3ZAxZADdLMDFPU2p5MjRNV1VqQkxBemFOYmVLXy0xaGpXZAmczUXVNX2JvWU9zQmFURld6OWN5VDFUZAFNncnUxekp1Mkdpc1NR"
     }
    }
   }
