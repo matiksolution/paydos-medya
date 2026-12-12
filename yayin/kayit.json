@@ -772,8 +772,12 @@
   "zaman": "2026-12-12T15:16:05.342529+00:00"
  },
  "s12-merdiven-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-12T15:16:07.218107+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1099924679734505"
+  },
+  "zaman": "2026-12-12T15:16:18.601400+00:00"
  }
 }
