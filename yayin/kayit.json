@@ -820,8 +820,12 @@
   "zaman": "2026-12-13T15:15:59.177589+00:00"
  },
  "s15-bulasik-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-13T15:16:00.714992+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1898288328262818"
+  },
+  "zaman": "2026-12-13T15:16:09.216413+00:00"
  }
 }
