@@ -788,8 +788,12 @@
   "zaman": "2026-12-13T07:30:51.502052+00:00"
  },
  "s15-bulasik-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-13T07:30:52.810576+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1636200231609987"
+  },
+  "zaman": "2026-12-13T07:31:02.784887+00:00"
  }
 }
