@@ -804,8 +804,12 @@
   "zaman": "2026-12-13T15:01:32.718295+00:00"
  },
  "s15-bulasik:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-13T15:01:34.121536+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122111663385568018"
+  },
+  "zaman": "2026-12-13T15:01:44.297173+00:00"
  }
 }
