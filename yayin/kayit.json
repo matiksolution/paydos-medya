@@ -852,8 +852,12 @@
   "zaman": "2026-12-14T15:01:04.410735+00:00"
  },
  "s13-vinc:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-14T15:01:06.113575+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122112113937568018"
+  },
+  "zaman": "2026-12-14T15:01:16.305558+00:00"
  }
 }
