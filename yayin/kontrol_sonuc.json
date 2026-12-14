@@ -1,5 +1,5 @@
 {
- "zaman": "2026-12-08T15:36:02.563414+00:00",
+ "zaman": "2026-12-14T05:34:02.311495+00:00",
  "secretler": {
   "META_TOKEN": true,
   "IG_USER_ID": true,
@@ -50,23 +50,18 @@
   "ok": true,
   "veri": {
    "id": "17841471155538663",
-   "followers_count": 677,
-   "media_count": 14,
+   "followers_count": 961,
+   "media_count": 19,
    "username": "paydosmuhabbeti"
   }
  },
  "ig_kota": {
-  "ok": true,
-  "veri": {
-   "data": [
-    {
-     "quota_usage": 3,
-     "config": {
-      "quota_total": 100,
-      "quota_duration": 86400
-     }
-    }
-   ]
+  "ok": false,
+  "hata": {
+   "message": "An unknown error has occurred.",
+   "type": "OAuthException",
+   "code": 1,
+   "error_subcode": null
   }
  },
  "ozet": {
@@ -74,7 +69,7 @@
   "sayfa_okundu": true,
   "instagram_okundu": true,
   "ig_id_sayfaya_bagli_olanla_ayni": true,
-  "paylasim_kotasi_okundu": true
+  "paylasim_kotasi_okundu": false
  },
  "son_paylasimlar": {
   "v2-buyuk-resim:instagram": {
@@ -113,7 +108,7 @@
     "id": "17997118065071371",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 74,
+    "like_count": 76,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgNin7UqYOV/",
     "timestamp": "2026-11-26T16:32:48+0000"
@@ -152,7 +147,7 @@
     "id": "18118548011026104",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 9,
+    "like_count": 10,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgShuHdRFt1/",
     "timestamp": "2026-11-28T15:01:02+0000"
@@ -191,7 +186,7 @@
     "id": "18018717584985292",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 40,
+    "like_count": 42,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgVKhCEu5kD/",
     "timestamp": "2026-11-29T15:35:57+0000"
@@ -230,7 +225,7 @@
     "id": "18136194229684766",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 7,
+    "like_count": 10,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgXrUcIhXhc/",
     "timestamp": "2026-11-30T15:01:09+0000"
@@ -269,7 +264,7 @@
     "id": "17952931782358446",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 13,
+    "like_count": 16,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgaQGwUI5pv/",
     "timestamp": "2026-12-01T15:01:09+0000"
@@ -308,7 +303,7 @@
     "id": "18122736181981598",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 11,
+    "like_count": 14,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/Dgc05gjhOUu/",
     "timestamp": "2026-12-02T15:00:56+0000"
@@ -347,7 +342,7 @@
     "id": "18172901050471086",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 30,
+    "like_count": 31,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgfZy2MiWOP/",
     "timestamp": "2026-12-03T15:02:02+0000"
@@ -377,7 +372,7 @@
     "id": "18080455091735064",
     "comments_count": 3,
     "is_ai_generated": true,
-    "like_count": 36,
+    "like_count": 45,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/Dgg56sStuxR/",
     "timestamp": "2026-12-04T05:01:50+0000"
@@ -425,7 +420,7 @@
     "id": "17951577387074693",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 31,
+    "like_count": 40,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgkjX3bR1Nf/",
     "timestamp": "2026-12-05T15:01:51+0000"
@@ -464,7 +459,7 @@
     "id": "17875959162641315",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 14,
+    "like_count": 25,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgnIE5TMVcM/",
     "timestamp": "2026-12-06T15:00:47+0000"
@@ -503,7 +498,7 @@
     "id": "18124374761054104",
     "comments_count": 0,
     "is_ai_generated": true,
-    "like_count": 8,
+    "like_count": 20,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/Dgps39UiLT9/",
     "timestamp": "2026-12-07T15:00:46+0000"
@@ -528,24 +523,21 @@
    }
   },
   "s4-elektrik-sabah:instagram": {
-   "ok": true,
-   "veri": {
-    "id": "17879530842650462",
-    "comments_count": 0,
-    "is_ai_generated": false,
-    "like_count": 0,
-    "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4047461372881392514",
-    "timestamp": "2026-12-08T07:30:47+0000"
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '17879530842650462' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
    }
   },
   "s4-elektrik:instagram": {
    "ok": true,
    "veri": {
     "id": "18131038678922759",
-    "comments_count": 0,
+    "comments_count": 13,
     "is_ai_generated": true,
-    "like_count": 3,
+    "like_count": 1063,
     "media_product_type": "REELS",
     "permalink": "https://www.instagram.com/reel/DgsRqpkBblz/",
     "timestamp": "2026-12-08T15:00:59+0000"
@@ -561,272 +553,222 @@
    }
   },
   "s4-elektrik-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18109037582202262' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s9-asansor-sabah:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '17995983069076746' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s9-asansor:instagram": {
    "ok": true,
    "veri": {
-    "id": "18109037582202262",
+    "id": "18403473265167580",
+    "comments_count": 1,
+    "is_ai_generated": true,
+    "like_count": 16,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/Dgu2d4BtdBp/",
+    "timestamp": "2026-12-09T15:01:01+0000"
+   },
+   "izlenme": {
+    "ok": false,
+    "hata": {
+     "message": "(#10) Application does not have permission for this action",
+     "type": "OAuthException",
+     "code": 10,
+     "error_subcode": null
+    }
+   }
+  },
+  "s9-asansor-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18652758889022147' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s10-takograf-sabah:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '17933272506182901' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s10-takograf:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "17939017743146800",
+    "comments_count": 2,
+    "is_ai_generated": true,
+    "like_count": 34,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/DgxbQr1iw3T/",
+    "timestamp": "2026-12-10T15:00:48+0000"
+   },
+   "izlenme": {
+    "ok": false,
+    "hata": {
+     "message": "(#10) Application does not have permission for this action",
+     "type": "OAuthException",
+     "code": 10,
+     "error_subcode": null
+    }
+   }
+  },
+  "s10-takograf-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18382333171211485' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s11-dogalgaz-sabah:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18148407139716622' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s11-dogalgaz:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18003764885817803",
+    "comments_count": 0,
+    "is_ai_generated": true,
+    "like_count": 11,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/Dg0ADR0Mqju/",
+    "timestamp": "2026-12-11T15:00:47+0000"
+   },
+   "izlenme": {
+    "ok": false,
+    "hata": {
+     "message": "(#10) Application does not have permission for this action",
+     "type": "OAuthException",
+     "code": 10,
+     "error_subcode": null
+    }
+   }
+  },
+  "s11-dogalgaz-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18101649308560772' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s12-merdiven-sabah:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18122324090050036' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s12-merdiven:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18122528129150604",
+    "comments_count": 0,
+    "is_ai_generated": true,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/Dg2k2MdvNAs/",
+    "timestamp": "2026-12-12T15:00:58+0000"
+   },
+   "izlenme": {
+    "ok": false,
+    "hata": {
+     "message": "(#10) Application does not have permission for this action",
+     "type": "OAuthException",
+     "code": 10,
+     "error_subcode": null
+    }
+   }
+  },
+  "s12-merdiven-aksam:instagram": {
+   "ok": false,
+   "hata": {
+    "message": "Unsupported get request. Object with ID '18084436559392363' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+    "type": "GraphMethodException",
+    "code": 100,
+    "error_subcode": 33
+   }
+  },
+  "s15-bulasik-sabah:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18103687259452659",
+    "comments_count": 0,
+    "is_ai_generated": false,
+    "like_count": 0,
+    "media_product_type": "STORY",
+    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4051085240838741867",
+    "timestamp": "2026-12-13T07:30:46+0000"
+   }
+  },
+  "s15-bulasik:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "17982389063932929",
+    "comments_count": 0,
+    "is_ai_generated": true,
+    "like_count": 7,
+    "media_product_type": "REELS",
+    "permalink": "https://www.instagram.com/reel/Dg5JsUrql36/",
+    "timestamp": "2026-12-13T15:01:26+0000"
+   },
+   "izlenme": {
+    "ok": false,
+    "hata": {
+     "message": "(#10) Application does not have permission for this action",
+     "type": "OAuthException",
+     "code": 10,
+     "error_subcode": null
+    }
+   }
+  },
+  "s15-bulasik-aksam:instagram": {
+   "ok": true,
+   "veri": {
+    "id": "18404590246200825",
     "comments_count": 0,
     "is_ai_generated": true,
     "like_count": 0,
     "media_product_type": "STORY",
-    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4047695415665157209",
-    "timestamp": "2026-12-08T15:15:48+0000"
+    "permalink": "https://www.instagram.com/stories/paydosmuhabbeti/4051319298151517175",
+    "timestamp": "2026-12-13T15:15:47+0000"
    }
   },
   "facebook_reels": {
-   "ok": true,
-   "veri": {
-    "data": [
-     {
-      "id": "4747511645395703",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 17330548
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-08T15:01:12+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/4747511645395703/",
-      "created_time": "2026-12-08T15:01:12+0000",
-      "views": 0
-     },
-     {
-      "id": "4450964818497572",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 6421686
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-07T15:00:58+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/4450964818497572/",
-      "created_time": "2026-12-07T15:00:58+0000",
-      "views": 0
-     },
-     {
-      "id": "1471275964420221",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 5070171
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-06T15:00:58+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/1471275964420221/",
-      "created_time": "2026-12-06T15:00:58+0000",
-      "views": 0
-     },
-     {
-      "id": "2285391135718134",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 4434969
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-05T15:02:03+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/2285391135718134/",
-      "created_time": "2026-12-05T15:02:03+0000",
-      "views": 3
-     },
-     {
-      "id": "1935957054037453",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 11610710
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-04T05:02:00+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/1935957054037453/",
-      "created_time": "2026-12-04T05:02:00+0000",
-      "views": 0
-     },
-     {
-      "id": "2431516554332769",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 9855086
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-03T15:02:11+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/2431516554332769/",
-      "created_time": "2026-12-03T15:02:11+0000",
-      "views": 0
-     },
-     {
-      "id": "1173258498380785",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 8121803
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-02T15:01:07+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/1173258498380785/",
-      "created_time": "2026-12-02T15:01:07+0000",
-      "views": 0
-     },
-     {
-      "id": "5700106930214299",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 23273163
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-12-01T15:01:19+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/5700106930214299/",
-      "created_time": "2026-12-01T15:01:19+0000",
-      "views": 1
-     },
-     {
-      "id": "1123105967217703",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 9304840
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-11-30T15:01:19+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/1123105967217703/",
-      "created_time": "2026-11-30T15:01:19+0000",
-      "views": 0
-     },
-     {
-      "id": "1643635159960253",
-      "status": {
-       "video_status": "ready",
-       "uploading_phase": {
-        "status": "complete",
-        "bytes_transferred": 15806644
-       },
-       "processing_phase": {
-        "status": "complete"
-       },
-       "publishing_phase": {
-        "status": "complete",
-        "publish_status": "published",
-        "publish_time": "2026-11-29T15:36:06+0000"
-       },
-       "copyright_check_status": {
-        "status": "complete",
-        "matches_found": false
-       }
-      },
-      "permalink_url": "/reel/1643635159960253/",
-      "created_time": "2026-11-29T15:36:06+0000",
-      "views": 0
-     }
-    ]
+   "ok": false,
+   "hata": {
+    "message": "An unknown error occurred",
+    "type": null,
+    "code": 1,
+    "error_subcode": 99
    }
   }
  }
