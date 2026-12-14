@@ -836,8 +836,12 @@
   "zaman": "2026-12-14T07:30:53.380036+00:00"
  },
  "s13-vinc-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-14T07:30:55.097296+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1131873529807399"
+  },
+  "zaman": "2026-12-14T07:31:04.595091+00:00"
  }
 }
