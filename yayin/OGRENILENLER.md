@@ -47,3 +47,8 @@ Elektrik: ilk 3,5 saatte reklamsız 6.874 izlenme; 13 saatte 24.645 izlenme · 7
 - Tutan şey: herkesin her gün gördüğü bir şeyin arkasındaki tehlikeli usta işi + imkansız gibi duran evet/hayır sorusu + "üç yol" diye sayarak ilerleme + en şaşırtıcısı sonda.
 - Kaydetme ve paylaşmayı izleyicinin kendi hayatına dönen güvenlik cümlesi getirdi ("Evde bile sigortayı kapatmadan elektriğe dokunma").
 - 73 sn uzunluk izlenmeyi düşürmedi; kısa videolar (25-35 sn) henüz bu seviyeye çıkmadı. Uzunluk kuralı sahibe soruldu.
+
+## Haftalık analiz (14 Aralık 2026)
+Takipçi 961 (7 Aralık: 578, +383; ara hedef 31 Ocak 10 bin). Beğeni: Elektrik 1.063 · Yıkım 76 · Maden 45 · Uçak 42 · Tuz 40 · Takograf 34 · Tünel 31 · Köprü 25 · Çay 20 · Asansör 16 · Doğal gaz 11 · Merdiven 7 (2 gün) · Bulaşık 7 (1 gün).
+- Elektrik'ten sonra hiçbir reel 50 beğeniyi geçmedi. Makine anlatan "nasıl çalışır" (merdiven, bulaşık, doğal gaz) en altta; tehlikeli usta işi + kişisel güvenlik cümlesi (Elektrik, Takograf) üstte. Yeni konular bu çizgide seçiliyor (itfaiye, su altı kaynakçısı).
+- Meta izlenme izni yine kapandı: 14 Aralık'ta reel izlenmesi "(#10) uygulamanın izni yok" hatası verdi; yalnızca beğeni ve takipçi okunabiliyor. İzin düzelene kadar karşılaştırma beğeniye göre.
