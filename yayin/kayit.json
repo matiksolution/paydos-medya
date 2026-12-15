@@ -884,8 +884,12 @@
   "zaman": "2026-12-15T07:31:13.927879+00:00"
  },
  "s16-depo-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-15T07:31:15.816118+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "3733705376793179"
+  },
+  "zaman": "2026-12-15T07:31:25.932732+00:00"
  }
 }
