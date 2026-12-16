@@ -964,8 +964,12 @@
   "zaman": "2026-12-16T15:16:16.375038+00:00"
  },
  "s17-pompa-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-16T15:16:18.163095+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1017322401434885"
+  },
+  "zaman": "2026-12-16T15:16:28.598854+00:00"
  }
 }
