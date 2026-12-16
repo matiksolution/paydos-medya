@@ -924,5 +924,75 @@
   ],
   "medya": "videos/story_sahada23_aksam.mp4",
   "ai_etiketi": true
+ },
+ {
+  "id": "s24-itfaiye-sabah",
+  "zaman": "2026-12-23T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada24_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s24-itfaiye",
+  "zaman": "2026-12-23T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada24_itfaiye_v1.mp4",
+  "kapak_ms": 2650,
+  "ai_etiketi": true,
+  "metin": "Dumanla dolu evde itfaiyeci önünü sırtındaki hava tüpü, eğilerek ilerlemesi ve elindeki ısı kamerasıyla görür. İstanbul'da 2025'te 27 bin 820 yangına müdahale edildi, ortalama her 19 dakikada bir. İtfaiyecilere selam olsun.\n\nKaynak: İBB İtfaiye Daire Başkanlığı 2025 verisi (Anadolu Ajansı, 22 Ocak 2026); AFAD, Yangın bilgilendirme sayfası; ABD Ulusal Standartlar ve Teknoloji Enstitüsü (NIST), ısı kamerası çalışmaları.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#itfaiye #yangın #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s24-itfaiye-aksam",
+  "zaman": "2026-12-23T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada24_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s25-sualti-sabah",
+  "zaman": "2026-12-24T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada25_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s25-sualti",
+  "zaman": "2026-12-24T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada25_sualti_v1.mp4",
+  "kapak_ms": 1600,
+  "ai_etiketi": true,
+  "metin": "Suyun altında kaynak yapılır: çubuk su geçirmez kaplamalıdır, kaynağın ateşi kendi gaz kabarcığının içinde yanar. Elektriği dalgıç değil, yukarıdaki ekip arkadaşı onunla konuşarak açar ve iş biter bitmez kapatır. Su altı kaynakçılarına selam olsun.\n\nKaynak: ABD İş Sağlığı ve Güvenliği İdaresi (OSHA), ticari dalış kuralları 29 CFR 1910.422; TWI Kaynak Enstitüsü, su altında ark kaynağı teknik notu; Çalışma ve Sosyal Güvenlik Bakanlığı, Evde Güvenlik kitapçığı.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#sualtı #kaynak #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s25-sualti-aksam",
+  "zaman": "2026-12-24T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada25_aksam.mp4",
+  "ai_etiketi": true
  }
 ]
