@@ -996,8 +996,12 @@
   "zaman": "2026-12-17T15:01:11.462763+00:00"
  },
  "s18-ekmek:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-17T15:01:13.058483+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122113395099568018"
+  },
+  "zaman": "2026-12-17T15:01:20.082481+00:00"
  }
 }
