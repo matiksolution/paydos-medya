@@ -994,5 +994,75 @@
   ],
   "medya": "videos/story_sahada25_aksam.mp4",
   "ai_etiketi": true
+ },
+ {
+  "id": "s26-kanal-sabah",
+  "zaman": "2026-12-25T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada26_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s26-kanal",
+  "zaman": "2026-12-25T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada26_kanal_v1.mp4",
+  "kapak_ms": 1602,
+  "ai_etiketi": true,
+  "metin": "Rögarın altına inen usta önce havayı ölçer, fanla durmadan temiz hava basar, ipe bağlı iner; yukarıda biri hep bekler. Kuyuya ya da foseptiğe düşen birini görürsen arkasından inme, 112'yi ara. Kanal ustalarına selam olsun.\n\nKaynak: ABD İş Güvenliği ve Sağlığı İdaresi (OSHA), kapalı alan standardı 29 CFR 1910.146; ABD Ulusal İş Güvenliği ve Sağlığı Enstitüsü (NIOSH), Yayın 86-110 (kapalı alan ölümlerinin yüzde 60'tan fazlası kurtarmaya girenlerde); Diyarbakır Valiliği açıklaması (30 Eylül 2025, kuyu temizliğinde karbonmonoksit).\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#işgüvenliği #kanalizasyon #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s26-kanal-aksam",
+  "zaman": "2026-12-25T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada26_v2_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s27-palamut-sabah",
+  "zaman": "2026-12-26T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada27_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s27-palamut",
+  "zaman": "2026-12-26T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada27_palamut_v1.mp4",
+  "kapak_ms": 2090,
+  "ai_etiketi": true,
+  "metin": "İstanbul balık haline eylülün ilk haftası geçen yıl 9 ton palamut geldi, bu yıl 904 ton: yüz kat. Büyük gemi sürüyü ekranda bulup gırgır ağıyla çevirir, küçük tekne ağı suya perde gibi uzatır. Tezgahta çok küçük palamut görürsen alma; balıkçılara selam olsun.\n\nKaynak: Gürpınar Su Ürünleri Hali verisi, 1-7 Eylül 2026 (ANKA, 16 Eylül 2026) ve İBB Gürpınar Hali 2025 tablosu; uzman görüşü (İHA, 27 Ekim 2026); Tarım ve Orman Bakanlığı, 6/1 Numaralı Ticari Amaçlı Su Ürünleri Avcılığı Tebliği (gırgır ağı tanımı) ve palamut-torik sezonu açıklaması; ABD Ulusal Okyanus ve Atmosfer İdaresi (NOAA), gırgır ağının çalışma biçimi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#palamut #balıkçılık #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s27-palamut-aksam",
+  "zaman": "2026-12-26T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada27_v2_aksam.mp4",
+  "ai_etiketi": true
  }
 ]
