@@ -1092,8 +1092,12 @@
   "zaman": "2026-12-19T15:01:19.877882+00:00"
  },
  "s20-ruzgar:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-19T15:01:21.565313+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122114168775568018"
+  },
+  "zaman": "2026-12-19T15:01:30.368043+00:00"
  }
 }
