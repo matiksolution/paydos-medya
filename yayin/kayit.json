@@ -1124,8 +1124,12 @@
   "zaman": "2026-12-20T07:30:52.319730+00:00"
  },
  "s21-makinist-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-20T07:30:53.883485+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1567953825143349"
+  },
+  "zaman": "2026-12-20T07:31:01.103017+00:00"
  }
 }
