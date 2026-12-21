@@ -1204,8 +1204,12 @@
   "zaman": "2026-12-21T15:15:54.332951+00:00"
  },
  "s22-kilavuz-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-21T15:15:56.002643+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1838949540500246"
+  },
+  "zaman": "2026-12-21T15:16:05.448790+00:00"
  }
 }
