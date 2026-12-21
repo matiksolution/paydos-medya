@@ -52,3 +52,11 @@ Elektrik: ilk 3,5 saatte reklamsız 6.874 izlenme; 13 saatte 24.645 izlenme · 7
 Takipçi 961 (7 Aralık: 578, +383; ara hedef 31 Ocak 10 bin). Beğeni: Elektrik 1.063 · Yıkım 76 · Maden 45 · Uçak 42 · Tuz 40 · Takograf 34 · Tünel 31 · Köprü 25 · Çay 20 · Asansör 16 · Doğal gaz 11 · Merdiven 7 (2 gün) · Bulaşık 7 (1 gün).
 - Elektrik'ten sonra hiçbir reel 50 beğeniyi geçmedi. Makine anlatan "nasıl çalışır" (merdiven, bulaşık, doğal gaz) en altta; tehlikeli usta işi + kişisel güvenlik cümlesi (Elektrik, Takograf) üstte. Yeni konular bu çizgide seçiliyor (itfaiye, su altı kaynakçısı).
 - Meta izlenme izni yine kapandı: 14 Aralık'ta reel izlenmesi "(#10) uygulamanın izni yok" hatası verdi; yalnızca beğeni ve takipçi okunabiliyor. İzin düzelene kadar karşılaştırma beğeniye göre.
+
+## Haftalık analiz (21 Aralık 2026)
+Takipçi 971 (14 Aralık: 961, +10; reklamsız hafta, ara hedef 31 Ocak 10 bin). Haftanın yeni reel'leri, beğeni: Makinist 15 (1 gün) · Vinç 11 · Pompa 11 · Cam 11 · Rüzgar 8 · Ekmek 4 · Depo 0. Elektrik 1.141 (+78, hala beğeni alıyor).
+- Reklamsız haftada büyüme durdu: 7 yeni reel toplam 60 beğeni, haftada 10 takipçi. 10 bine yetişmek için haftada ~1.500 takipçi gerekiyor.
+- Elektrik çizgisi (tehlikeli usta işi) tek başına yetmedi: Cam ve Rüzgar 8-11'de kaldı. En iyisi Makinist; izleyicinin kendine sorduğu korku sorusu ("uyuyakalırsa?").
+- Üretim/makine anlatan (Ekmek, Depo, Pompa, Vinç) yine en altta. Konu "bu benim hayatımda ne değiştirir" sorusuna cevap vermeli.
+- Sahibin isteğiyle yeni yön sınanıyor: herkesin elindeki şeyin sırrı (sahte para, 28 Aralık) ve polis çevirmesi (30 Aralık).
+- İzlenme izni hala kapalı (#10); karşılaştırma beğeniye göre.
