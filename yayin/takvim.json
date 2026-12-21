@@ -1064,5 +1064,40 @@
   ],
   "medya": "videos/story_sahada27_v2_aksam.mp4",
   "ai_etiketi": true
+ },
+ {
+  "id": "s28-buzcozme-sabah",
+  "zaman": "2026-12-27T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada28_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s28-buzcozme",
+  "zaman": "2026-12-27T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada28_buzcozme_v1.mp4",
+  "kapak_ms": 1517,
+  "ai_etiketi": true,
+  "metin": "Kanadında buz olan uçak kalkmaz. Buz çözme ekibi önce sıcak sıvıyla buzu eritir, sonra kar tutmasın diye koruyucu sıvı sıkar; süre dolarsa kanada yeniden bakılır. Buz çözme ekiplerine selam olsun.\n\nKaynak: ABD Federal Havacılık İdaresi (FAA), 14 CFR 121.629 (kanatta buz, kar ya da kırağı varken kalkış yasağı ve koruma süresi); FAA AC 120-58 (zımpara pürüzlülüğündeki buz kaldırmayı yüzde 30'a kadar düşürür; sıcak sıvı memede en az 60 derece); FAA buz çözme koruma süresi rehberi.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#havacılık #uçak #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s28-buzcozme-aksam",
+  "zaman": "2026-12-27T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada28_aksam.mp4",
+  "ai_etiketi": true
  }
 ]
