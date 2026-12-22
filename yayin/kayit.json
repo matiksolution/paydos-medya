@@ -1252,8 +1252,12 @@
   "zaman": "2026-12-22T15:15:59.084554+00:00"
  },
  "s23-haritaci-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-22T15:16:00.673071+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2247509165973711"
+  },
+  "zaman": "2026-12-22T15:16:14.143162+00:00"
  }
 }
