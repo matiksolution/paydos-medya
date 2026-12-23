@@ -1300,8 +1300,12 @@
   "zaman": "2026-12-23T15:15:52.191054+00:00"
  },
  "s24-itfaiye-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-23T15:15:53.884708+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2199820434743278"
+  },
+  "zaman": "2026-12-23T15:16:03.181365+00:00"
  }
 }
