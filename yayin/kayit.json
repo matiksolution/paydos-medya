@@ -1348,8 +1348,12 @@
   "zaman": "2026-12-24T15:16:06.740884+00:00"
  },
  "s25-sualti-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-24T15:16:09.008683+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1224791366787719"
+  },
+  "zaman": "2026-12-24T15:16:18.532049+00:00"
  }
 }
