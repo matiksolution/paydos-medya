@@ -1364,8 +1364,12 @@
   "zaman": "2026-12-25T07:30:43.062657+00:00"
  },
  "s26-kanal-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-25T07:30:44.751696+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1497900235650402"
+  },
+  "zaman": "2026-12-25T07:30:54.407215+00:00"
  }
 }
