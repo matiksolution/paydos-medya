@@ -1412,8 +1412,12 @@
   "zaman": "2026-12-26T07:31:10.619709+00:00"
  },
  "s27-palamut-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-26T07:31:12.121388+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "30442182572034078"
+  },
+  "zaman": "2026-12-26T07:31:26.139800+00:00"
  }
 }
