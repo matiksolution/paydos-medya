@@ -1476,8 +1476,12 @@
   "zaman": "2026-12-27T15:00:54.689186+00:00"
  },
  "s28-buzcozme:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-27T15:00:56.489296+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+   "post_id": "122117577141568018"
+  },
+  "zaman": "2026-12-27T15:01:04.763679+00:00"
  }
 }
