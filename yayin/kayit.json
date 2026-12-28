@@ -1508,8 +1508,12 @@
   "zaman": "2026-12-28T07:31:25.063602+00:00"
  },
  "s29-para-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-28T07:31:27.168496+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "2700745873718212"
+  },
+  "zaman": "2026-12-28T07:31:37.334064+00:00"
  }
 }
