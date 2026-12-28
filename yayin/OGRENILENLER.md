@@ -60,3 +60,11 @@ Takipçi 971 (14 Aralık: 961, +10; reklamsız hafta, ara hedef 31 Ocak 10 bin).
 - Üretim/makine anlatan (Ekmek, Depo, Pompa, Vinç) yine en altta. Konu "bu benim hayatımda ne değiştirir" sorusuna cevap vermeli.
 - Sahibin isteğiyle yeni yön sınanıyor: herkesin elindeki şeyin sırrı (sahte para, 28 Aralık) ve polis çevirmesi (30 Aralık).
 - İzlenme izni hala kapalı (#10); karşılaştırma beğeniye göre.
+
+## Haftalık analiz (28 Aralık 2026)
+Takipçi 973 (21 Aralık: 971, +2; reklamsız ikinci hafta, ara hedef 31 Ocak 10 bin). Haftanın yeni reel'leri, beğeni: Haritacı 46 · Palamut 18 (2 gün) · Su altı 17 · İtfaiye 11 · Buz çözme 9 (1 gün) · Kanal 7. Elektrik 1.164 (+23).
+- Haftanın en iyisi Haritacı: takipçi sorusuyla açıldı ("bunu bir takipçimiz sordu"); Elektrik dışında son üç haftanın en yüksek beğenisi. Takipçi sorusu biçimi yeniden sınanacak.
+- Tehlikeli usta işi (İtfaiye, Su altı, Kanal) bu hafta da 20 beğeninin altında; tek başına yetmiyor. Sahibin yönü (herkesin elindeki şeyin sırrı: para, yumurta kodu) 28 Aralık'tan itibaren ölçülecek.
+- Reklamsız iki haftada toplam +12 takipçi. 10 bin hedefi reklamsız tutmuyor.
+- İzlenme izni hala kapalı (#10); karşılaştırma beğeniye göre.
+
