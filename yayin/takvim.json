@@ -1099,5 +1099,215 @@
   ],
   "medya": "videos/story_sahada28_aksam.mp4",
   "ai_etiketi": true
+ },
+ {
+  "id": "s29-para-sabah",
+  "zaman": "2026-12-28T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada29_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s29-para",
+  "zaman": "2026-12-28T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada29_para_v1.mp4",
+  "kapak_ms": 1503,
+  "ai_etiketi": true,
+  "metin": "Sahte parayı anlamak için makine gerekmez. Ön yüzdeki kabartmaya dokun, ışığa tut, sonra göz hizasında yatay bak: yedi köşeli rozette paranın değeri çıkar. Kasiyerlere selam olsun.\n\nKaynak: Türkiye Cumhuriyet Merkez Bankası, Sahte Türk Lirası Banknotların Özellikleri (kabartma baskı, filigran, gizli görüntü); TCMB ve EBA, Paralarımızı Tanıyor musun (aynı üç özellik). Videodaki banknot temsilidir.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#para #banknot #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s29-para-aksam",
+  "zaman": "2026-12-28T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada29_v2_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s31-kan-sabah",
+  "zaman": "2026-12-29T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada31_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s31-kan",
+  "zaman": "2026-12-29T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada31_kan_v2.mp4",
+  "kapak_ms": 4470,
+  "ai_etiketi": true,
+  "metin": "Bağışlanan kan, kan merkezinde üçe ayrılır: alyuvar 42 gün, plazma 3 yıl dayanır, trombosit ise yalnızca 5 gün. Yani bir torba üç hastaya gider. Kan merkezi çalışanlarına selam olsun.\n\nKaynak: Sağlık Bakanlığı ve Türk Kızılay, Kan Hizmet Birimleri İçin Ulusal Standartlar Rehberi (2016): eritrosit +2/+6 derecede ek solüsyonla 42 gün; trombosit +20/+24 derecede sürekli çalkalamayla en fazla 5 gün (bakteri taramasıyla 7 gün); taze donmuş plazma -25 derecenin altında 36 ay. Bağış aralığı (erkek 3, kadın 4 ayda bir): TRT Haber, 30.10.2025; CNN Türk, 14.06.2023.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#kanbağışı #sağlık #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s31-kan-aksam",
+  "zaman": "2026-12-29T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada31_v2_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s30-polis-sabah",
+  "zaman": "2026-12-30T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada30_v2_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s30-polis",
+  "zaman": "2026-12-30T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada30_polis_v1.mp4",
+  "kapak_ms": 1610,
+  "ai_etiketi": true,
+  "metin": "Trafik denetiminde üç şeye bakılır: yanında taşıman gereken ehliyet, araçta olması gereken ruhsat ve plaka, bir de alkol. Sınırı aşanın ehliyeti ilk seferde altı ay alınır. Trafik polislerine selam olsun.\n\nKaynak: 2918 sayılı Karayolları Trafik Kanunu md. 44/b (sürücü belgesini yanında bulundurma ve gösterme), md. 23 (tescil belgesi ve plaka araç üzerinde ve uygun durumda), md. 48 (teknik cihazla alkol denetimi; sınırın üzerinde ilk ihlalde sürücü belgesi 6 ay geri alınır); Milliyet, 08.01.2026.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#trafik #polis #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s30-polis-aksam",
+  "zaman": "2026-12-30T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada30_v2_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s32-saat-sabah",
+  "zaman": "2026-12-31T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada32_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s32-saat",
+  "zaman": "2026-12-31T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada32_saat_v1.mp4",
+  "kapak_ms": 22490,
+  "ai_etiketi": true,
+  "metin": "Türkiye'nin ulusal saati Gebze'deki bir laboratuvarda tutulur; orada beş sezyum atom saati var. Sezyum atomunun ışıması 9.192.631.770 kez titreşince bir saniye geçer. Türkiye'nin saatini tutanlara selam olsun.\n\nKaynak: TÜBİTAK Ulusal Metroloji Enstitüsü, Zaman, Frekans ve Dalgaboyu Laboratuvarı (UTC(UME) ulusal zaman, sezyum atom saatleri, time.ume.tubitak.gov.tr ile ücretsiz saat ayarı); TÜBİTAK UME SI birimleri posteri (saniyenin tanımı); BIPM, SI saniye tanımı.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#yılbaşı #atomsaati #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s32-saat-aksam",
+  "zaman": "2026-12-31T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada32_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s33-tarih-sabah",
+  "zaman": "2027-01-01T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada33_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s33-tarih",
+  "zaman": "2027-01-01T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada33_tarih_v1.mp4",
+  "kapak_ms": 5477,
+  "ai_etiketi": true,
+  "metin": "Paketlerde iki çeşit tarih var. Son tüketim tarihi geçen gıda yenmez; tavsiye edilen tüketim tarihi geçen ürün, paketi sağlam ve iyi saklanmışsa zararlı demek değildir, yalnızca tadı ve gevrekliği azalabilir. Gıda denetçilerine selam olsun.\n\nKaynak: Türk Gıda Kodeksi Gıda Etiketleme ve Tüketicileri Bilgilendirme Yönetmeliği (Resmi Gazete 26.01.2017, 29960 mükerrer) md. 4 ve md. 27; Tarım ve Orman Bakanlığı açıklaması, 5 Şubat 2026.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#gıda #israf #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s33-tarih-aksam",
+  "zaman": "2027-01-01T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada33_aksam.mp4",
+  "ai_etiketi": true
+ },
+ {
+  "id": "s34-acil-sabah",
+  "zaman": "2027-01-02T10:30:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada34_sabah.mp4",
+  "ai_etiketi": false
+ },
+ {
+  "id": "s34-acil",
+  "zaman": "2027-01-02T18:00:00+03:00",
+  "tur": "reel",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/paydos_sahada34_acil_v1.mp4",
+  "kapak_ms": 5470,
+  "ai_etiketi": true,
+  "metin": "Acilde sıra geliş saatine göre değil, renge göre. Kapıda bir sağlık çalışanı bakar: yeşil bekleyebilir, sarı ciddi, kırmızı hemen. Acil sağlık çalışanlarına selam olsun.\n\nKaynak: Yataklı Sağlık Tesislerinde Acil Servis Hizmetlerinin Uygulama Usul ve Esasları Hakkında Tebliğ (Resmi Gazete 13.09.2022, 31952) md. 4 ve md. 8; Sağlık Bakanlığı acil servis genelgesi (2018); acil başvuru sayısı Sağlık Bakanlığı verileri (2023); nüfus TÜİK ADNKS 2023.\nSeslendirme ve müzik yapay zeka ile üretilmiştir.\n\n#acilservis #sağlık #nasılçalışır #paydosmuhabbeti"
+ },
+ {
+  "id": "s34-acil-aksam",
+  "zaman": "2027-01-02T18:15:00+03:00",
+  "tur": "story",
+  "aglar": [
+   "instagram",
+   "facebook"
+  ],
+  "medya": "videos/story_sahada34_aksam.mp4",
+  "ai_etiketi": true
  }
 ]
