@@ -1588,8 +1588,12 @@
   "zaman": "2026-12-29T15:15:54.480190+00:00"
  },
  "s31-kan-aksam:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-29T15:15:56.024252+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1186077930699697"
+  },
+  "zaman": "2026-12-29T15:16:06.345144+00:00"
  }
 }
