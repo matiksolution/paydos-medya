@@ -1604,8 +1604,12 @@
   "zaman": "2026-12-30T07:30:52.356484+00:00"
  },
  "s30-polis-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2026-12-30T07:30:54.177431+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1211739998059822"
+  },
+  "zaman": "2026-12-30T07:31:02.701104+00:00"
  }
 }
