@@ -1748,8 +1748,12 @@
   "zaman": "2027-01-02T07:30:51.713958+00:00"
  },
  "s34-acil-sabah:facebook": {
-  "durum": "isleniyor",
-  "zaman": "2027-01-02T07:30:53.630710+00:00",
-  "deneme": 0
+  "durum": "yayinda",
+  "sonuc": {
+   "success": true,
+   "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+   "post_id": "1681897959475347"
+  },
+  "zaman": "2027-01-02T07:31:02.436593+00:00"
  }
 }
